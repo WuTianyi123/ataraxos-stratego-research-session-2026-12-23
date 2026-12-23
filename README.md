@@ -1,9 +1,3 @@
-> **GitHub repo:** https://github.com/WuTianyi123/ataraxos-stratego-research-session-2026-12-23 (private)
->
-> **Download the single ZIP:** [v1.0 release asset](https://github.com/WuTianyi123/ataraxos-stratego-research-session-2026-12-23/releases/download/v1.0/ataraxos_research_session_2026-12-23.zip), or [download from the repo](ataraxos_research_session_2026-12-23.zip).
->
-> SHA-256: `c32d7cf26073eee62c3a54aa815a5ab19b392eeea12c51f10d708837b221662f` · 18,079,295 bytes
-
 # Ataraxos / Stratego 研究 — 完整会话归档
 
 **打包日期：** 2026-12-23（Asia/Shanghai）  
