@@ -1,0 +1,134 @@
+{
+  "search_openbook": {
+    "n": 40,
+    "w": 8,
+    "d": 1,
+    "l": 31,
+    "score": 0.2125,
+    "mean_final_diff": -5.675,
+    "mean_best_diff": 21.9375,
+    "led5": 36,
+    "win5": 8,
+    "led10": 31,
+    "win10": 7,
+    "high_loss_total": 198,
+    "high_loss_causes": {
+      "own_attack_hidden": 30,
+      "own_attack_visible": 58,
+      "opponent_attack": 110
+    },
+    "attack_ours": {
+      "n": 991,
+      "win": 597,
+      "tie": 171,
+      "loss": 223
+    },
+    "attack_theirs": {
+      "n": 844,
+      "win": 621,
+      "tie": 27,
+      "loss": 196
+    },
+    "flag_captures_win": 6,
+    "flag_captures_loss": 21
+  },
+  "v1_generic": {
+    "n": 40,
+    "w": 1,
+    "d": 0,
+    "l": 39,
+    "score": 0.025,
+    "mean_final_diff": -34.8375,
+    "mean_best_diff": 9.5875,
+    "led5": 34,
+    "win5": 1,
+    "led10": 14,
+    "win10": 0,
+    "high_loss_total": 238,
+    "high_loss_causes": {
+      "own_attack_hidden": 101,
+      "own_attack_visible": 31,
+      "opponent_attack": 106
+    },
+    "attack_ours": {
+      "n": 1139,
+      "win": 541,
+      "tie": 138,
+      "loss": 460
+    },
+    "attack_theirs": {
+      "n": 842,
+      "win": 595,
+      "tie": 21,
+      "loss": 226
+    },
+    "flag_captures_win": 1,
+    "flag_captures_loss": 20
+  },
+  "v1_openbook": {
+    "n": 40,
+    "w": 11,
+    "d": 1,
+    "l": 28,
+    "score": 0.2875,
+    "mean_final_diff": -3.7875,
+    "mean_best_diff": 22.8875,
+    "led5": 37,
+    "win5": 11,
+    "led10": 29,
+    "win10": 8,
+    "high_loss_total": 181,
+    "high_loss_causes": {
+      "own_attack_hidden": 16,
+      "own_attack_visible": 42,
+      "opponent_attack": 123
+    },
+    "attack_ours": {
+      "n": 912,
+      "win": 638,
+      "tie": 137,
+      "loss": 137
+    },
+    "attack_theirs": {
+      "n": 898,
+      "win": 693,
+      "tie": 31,
+      "loss": 174
+    },
+    "flag_captures_win": 11,
+    "flag_captures_loss": 18
+  },
+  "v1_safety1": {
+    "n": 40,
+    "w": 0,
+    "d": 0,
+    "l": 40,
+    "score": 0.0,
+    "mean_final_diff": -30.1625,
+    "mean_best_diff": 10.9875,
+    "led5": 31,
+    "win5": 0,
+    "led10": 18,
+    "win10": 0,
+    "high_loss_total": 245,
+    "high_loss_causes": {
+      "own_attack_hidden": 116,
+      "own_attack_visible": 47,
+      "opponent_attack": 82
+    },
+    "attack_ours": {
+      "n": 1200,
+      "win": 510,
+      "tie": 161,
+      "loss": 529
+    },
+    "attack_theirs": {
+      "n": 790,
+      "win": 501,
+      "tie": 17,
+      "loss": 272
+    },
+    "flag_captures_win": 0,
+    "flag_captures_loss": 23
+  }
+}

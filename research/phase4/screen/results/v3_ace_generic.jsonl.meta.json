@@ -1,0 +1,28 @@
+{
+  "agent": "v3_ace_generic",
+  "agent_class": "v3",
+  "mode": "generic",
+  "preset": "v1",
+  "features": null,
+  "weights": null,
+  "v3_weights": {
+    "ace_risk": 1.0
+  },
+  "scenario_file": "experiments/scenarios/final.json",
+  "scenario_seed": 17115025433075270886,
+  "pair_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "out": "phase4/screen/results/v3_ace_generic.jsonl",
+  "started_at": "2026-12-23T19:05:31+0800",
+  "opponent": "ataraxos_ema_policy"
+}

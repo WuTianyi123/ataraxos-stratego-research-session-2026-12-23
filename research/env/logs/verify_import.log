@@ -1,0 +1,11 @@
+/home/wutianyi/micromamba/envs/torch/lib/python3.11/site-packages/torch/cuda/__init__.py:58: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[shim] wandb missing: ModuleNotFoundError No module named 'wandb'
+pystratego loaded from: /mnt/e/project/双陆棋研究/repos/ataraxos/build/pystratego.cpython-311-x86_64-linux-gnu.so
+NUM_ACTIONS: 1800
+NUM_PIECE_TYPES: 14
+NUM_BOARD_STATE_CHANNELS: 355
+ResetBehavior members: ['CUSTOM_ENV_STATE', 'FULLINFO_RANDOM_CUSTOM_INITIAL_ARRANGEMENT', 'FULLINFO_RANDOM_JB_BARRAGE_BOARD', 'FULLINFO_RANDOM_JB_CLASSIC_BOARD', 'FULLINFO_STEP_CUSTOM_INITIAL_ARRANGEMENT', 'RANDOM_CUSTOM_INITIAL_ARRANGEMENT', 'RANDOM_JB_BARRAGE_BOARD', 'RANDOM_JB_CLASSIC_BOARD', 'STEP_CUSTOM_INITIAL_ARRANGEMENT', 'name', 'value']
+has StrategoRolloutBuffer: True
+has PieceArrangementGenerator: True
+util funcs: ['abs_coordinates_to_actions', 'actions_to_abs_coordinates', 'arrangement_strings_from_tensor', 'arrangement_tensor_from_strings', 'assign_opponent_hidden_pieces', 'generate_initialization_boards', 'initialization_board_from_string', 'is_terminal_arrangement', 'legacy_assign_opponent_hidden_pieces']

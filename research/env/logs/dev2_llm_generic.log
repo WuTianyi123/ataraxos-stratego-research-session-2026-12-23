@@ -1,0 +1,30 @@
+/home/wutianyi/micromamba/envs/torch/lib/python3.11/site-packages/torch/cuda/__init__.py:58: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[run_eval] run_id=dev2_llm_generic_vs_ataraxos agent=llm_generic opponent=ataraxos_ema_policy pairs=4
+[dev2_llm_generic_vs_ataraxos] pair 0 color 0: outcome=-1 plies=436 term=wipe_out wall=27.6s think=18.2s err=None
+[dev2_llm_generic_vs_ataraxos] pair 0 color 1: outcome=-1 plies=309 term=wipe_out wall=20.5s think=13.5s err=None
+[dev2_llm_generic_vs_ataraxos] pair 1 color 0: outcome=-1 plies=440 term=wipe_out wall=26.7s think=17.3s err=None
+[dev2_llm_generic_vs_ataraxos] pair 1 color 1: outcome=-1 plies=505 term=wipe_out wall=37.7s think=24.0s err=None
+[dev2_llm_generic_vs_ataraxos] pair 2 color 0: outcome=-1 plies=408 term=wipe_out wall=26.7s think=17.3s err=None
+[dev2_llm_generic_vs_ataraxos] pair 2 color 1: outcome=-1 plies=193 term=flag_capture wall=11.8s think=7.6s err=None
+[dev2_llm_generic_vs_ataraxos] pair 3 color 0: outcome=-1 plies=250 term=wipe_out wall=15.0s think=9.8s err=None
+[dev2_llm_generic_vs_ataraxos] pair 3 color 1: outcome=-1 plies=333 term=wipe_out wall=20.8s think=13.6s err=None
+[run_eval] done in 187.0s; total records in memory=8
+[µstratego:1798012935.422|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 89526)
+[µstratego:1798012935.551|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798012935.667|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798012935.670|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798012963.505|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798012963.567|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798012983.909|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798012983.910|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798013010.557|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798013010.559|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798013048.280|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798013048.281|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798013074.992|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798013074.993|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798013086.962|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798013087.018|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798013102.003|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798013102.047|>INFO] [stratego_board.cu:550] ...done

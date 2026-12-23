@@ -1,0 +1,57 @@
+{
+  "tag": "v2risk",
+  "mode": "generic",
+  "name": "llm_heuristic_v2_generic_v2risk",
+  "scenario": "/mnt/e/project/双陆棋研究/experiments/scenarios/dev.json",
+  "scenario_seed": 20261224,
+  "n_games": 8,
+  "w": 0,
+  "d": 0,
+  "l": 8,
+  "score": 0.0,
+  "termination": {
+    "wipe_out": 7,
+    "flag_capture": 1
+  },
+  "outcome_by_color": {
+    "0": {
+      "-1": 4
+    },
+    "1": {
+      "-1": 4
+    }
+  },
+  "mean_plies": 487.0,
+  "mean_think_sec": 6.3771310991241705,
+  "mean_duration_sec": 12.065743283375014,
+  "errors": [],
+  "features": {
+    "flag_prior_strong": true,
+    "advance_cap": true,
+    "safety_prob": true,
+    "reach_threat": true,
+    "bfs_flag_distance": true,
+    "tie_break": true
+  },
+  "weights": {
+    "material": 1.0,
+    "terminal": 500.0,
+    "info": 0.25,
+    "reveal": 0.1,
+    "advance": 1.2,
+    "safety": 1.0,
+    "defense": 0.15,
+    "noise": 0.0,
+    "temperature": 0.0,
+    "advance_max_delta": 1.0,
+    "risk": 1.0,
+    "risk_high": 0.0,
+    "risk_high_threshold": 5.5,
+    "bomb_risk": 0.0,
+    "bomb_hunt": 0.0
+  },
+  "features_overrides": null,
+  "weights_overrides": null,
+  "wall_sec": 96.5967322030001,
+  "out": "/mnt/e/project/双陆棋研究/phase2/patches/results/dev_v2risk.jsonl"
+}

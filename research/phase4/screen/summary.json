@@ -1,0 +1,116 @@
+{
+  "schema": "phase4-v3-screen-summary-v1",
+  "scenario": "experiments/scenarios/final.json pairs0-9",
+  "games_per_arm": 20,
+  "baseline": {
+    "generic": {
+      "n": 20,
+      "w": 1,
+      "d": 0,
+      "l": 19,
+      "score": 0.05,
+      "wins": [
+        "p0007_B"
+      ]
+    },
+    "openbook": {
+      "n": 20,
+      "w": 3,
+      "d": 0,
+      "l": 17,
+      "score": 0.15,
+      "wins": [
+        "p0006_A",
+        "p0007_A",
+        "p0007_B"
+      ]
+    }
+  },
+  "arms": {
+    "v3_tie": {
+      "generic": {
+        "n": 20,
+        "w": 2,
+        "d": 0,
+        "l": 18,
+        "score": 0.1,
+        "wins": [
+          "p0007_A",
+          "p0007_B"
+        ]
+      },
+      "openbook": {
+        "n": 20,
+        "w": 2,
+        "d": 0,
+        "l": 18,
+        "score": 0.1,
+        "wins": [
+          "p0007_A",
+          "p0007_B"
+        ]
+      }
+    },
+    "v3_ace": {
+      "generic": {
+        "n": 20,
+        "w": 1,
+        "d": 0,
+        "l": 19,
+        "score": 0.05,
+        "wins": [
+          "p0007_B"
+        ]
+      },
+      "openbook": {
+        "n": 20,
+        "w": 3,
+        "d": 0,
+        "l": 17,
+        "score": 0.15,
+        "wins": [
+          "p0006_A",
+          "p0007_A",
+          "p0007_B"
+        ]
+      }
+    },
+    "v3_miner": {
+      "generic": {
+        "n": 20,
+        "w": 0,
+        "d": 0,
+        "l": 20,
+        "score": 0,
+        "wins": []
+      },
+      "openbook": {
+        "n": 20,
+        "w": 0,
+        "d": 0,
+        "l": 20,
+        "score": 0,
+        "wins": []
+      }
+    },
+    "v3_all": {
+      "generic": {
+        "n": 20,
+        "w": 0,
+        "d": 0,
+        "l": 20,
+        "score": 0,
+        "wins": []
+      },
+      "openbook": {
+        "n": 20,
+        "w": 0,
+        "d": 0,
+        "l": 20,
+        "score": 0,
+        "wins": []
+      }
+    }
+  },
+  "note": "exploratory screen; identical 20-pair dev set as phase-2 screen. v3 weights: tie={tie_aversion:0.3}; ace={ace_risk:1.0}; miner={miner_discipline:1.0,bomb_hunt:0.5}; all=their union. All use feature_preset=v1."
+}

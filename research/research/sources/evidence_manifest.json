@@ -1,0 +1,70 @@
+{
+  "nature_paper.pdf": {
+    "bytes": 3014122,
+    "sha256": "aa54309bf216c04708f0319c38ebfe2b89ade93bc375ab300e5a2073cd08763b"
+  },
+  "nature_MOESM1_ESM.pdf": {
+    "bytes": 1559376,
+    "sha256": "74f217e942cd824140dd5221c02d8c36821a715664f47aee6f489f0ca6932a08"
+  },
+  "nature_MOESM2_ESM.pdf": {
+    "bytes": 140136,
+    "sha256": "d392329a76e2a14ffd33d2e47a231329d48eadb054802dde533f2a5a538b7be4"
+  },
+  "arxiv_2511.07312.pdf": {
+    "bytes": 1802953,
+    "sha256": "ee133e8e5237e56dfdc8aef0386092f14812b472604b9f9c8c26792745f367a8"
+  },
+  "ataraxos_games.json": {
+    "bytes": 83736,
+    "sha256": "9d580c1b69aeaef6f8fd3154b0811f42d33ca8f0c4b420698b5c244ab170b115"
+  },
+  "stratego_tree.json": {
+    "bytes": 178115,
+    "sha256": "90d4062de45f0fef7aabea0dfd8e69c9b6db6fa81bd7f3d884f317cc963cea0d"
+  },
+  "ataraxosai_site_tree.json": {
+    "bytes": 1648231,
+    "sha256": "c7efe03d99895e05ca9faa1f49fdafbdf38fd39f126d53f4fd63b7b09675a966"
+  },
+  "ataraxos_site_summary.csv": {
+    "bytes": 1187,
+    "sha256": "ad0660ab554826e811778dbdfba70d7f782cc0710b79c9e1fa71bd54efde2910"
+  },
+  "ataraxos_site_index.html": {
+    "bytes": 6740,
+    "sha256": "6414ce7d4d0d6b89fa855e58ca220b0a0e34ec703916200cbb2b416d8ef84b3d"
+  },
+  "downloads/ataraxos-master.zip": {
+    "bytes": 209153191,
+    "sha256": "abf22cb69c11a77544c97bde0272e9f6d7ea8af592f25e9b93805523bca6ed5f"
+  },
+  "stratego-master/pretrained/final_run/arrangements42400.pkl": {
+    "bytes": 86031,
+    "sha256": "b2d03d4eca154c1d2a710b4f61a05bc23e5eadf5133ba7b1d31eb0cf11cef013"
+  },
+  "stratego-master/pretrained/final_run/ema_arrangements42400.pkl": {
+    "bytes": 43020,
+    "sha256": "c2b19274f0b7a08cb8ad36cefc978ce4498b88ac932001590d13edaba95cf6b7"
+  },
+  "stratego-master/pretrained/final_run/init_model42400.pthm": {
+    "bytes": 50614557,
+    "sha256": "4abbc8426f69ea78aeae601b34b561bf0de76bf494967becf21417c59b92bd3c"
+  },
+  "stratego-master/pretrained/final_run/init_model42400.pthw": {
+    "bytes": 50614557,
+    "sha256": "35b3362dbe0bf8d308ed42759df0dbcaaa848c72e5cdeec436f963a948c1a6a6"
+  },
+  "stratego-master/pretrained/final_run/model42400.pthm": {
+    "bytes": 59145319,
+    "sha256": "7815ed65145642cdd08efbcda0271935f75be33ac4a807d391e7ce2c005f8fe8"
+  },
+  "stratego-master/pretrained/final_run/model42400.pthw": {
+    "bytes": 59145319,
+    "sha256": "8a490d1afe14c0a105c725a71e80ea517c98d9dcf332b3d68a3acbd503d2f52f"
+  },
+  "stratego-master/pretrained/final_run/train.log": {
+    "bytes": 559,
+    "sha256": "2896fadecc5c024ba09c14d86156baaf220d2715219cdff29379db593a767d9e"
+  }
+}

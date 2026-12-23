@@ -1,0 +1,12 @@
+/home/wutianyi/micromamba/envs/torch/lib/python3.11/site-packages/torch/cuda/__init__.py:58: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[dev_generic] pair 0 color 0: outcome=-1 plies=384 term=wipe_out wall=14.8s think=10.1s err=None
+[dev_generic] pair 0 color 1: outcome=-1 plies=407 term=flag_capture wall=18.8s think=11.0s err=None
+{'pair_id': 0, 'challenger_color': 0, 'outcome': -1, 'plies': 384, 'termination': 'wipe_out', 'duration_sec': 14.764962393000133, 'think_sec': 10.13150676599821, 'error': None}
+{'pair_id': 0, 'challenger_color': 1, 'outcome': -1, 'plies': 407, 'termination': 'flag_capture', 'duration_sec': 18.78167379399997, 'think_sec': 11.020277544999999, 'error': None}
+[µstratego:1798012732.136|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 89526)
+[µstratego:1798012732.297|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798012733.190|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798012733.192|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798012747.966|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798012747.969|>INFO] [stratego_board.cu:550] ...done

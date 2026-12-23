@@ -1,0 +1,77 @@
+[
+  {
+    "file": "llm_generic_vs_ataraxos_s0.jsonl",
+    "game_id": "p0007_B",
+    "agent": "llm_generic",
+    "pair_id": 7,
+    "challenger_color": 1,
+    "seed": 2847926885,
+    "recorded_plies": 60,
+    "replayed_plies": 60,
+    "replayed_wall_sec": 4.7,
+    "matches": {
+      "actions": true,
+      "n_actions": true,
+      "outcome": true,
+      "reward_pl0": true,
+      "plies": true,
+      "termination": true,
+      "seed": true,
+      "game_id": true,
+      "error": true,
+      "all": true
+    },
+    "first_difference": null,
+    "replayed_termination": "wipe_out"
+  },
+  {
+    "file": "llm_openbook_vs_ataraxos_s0.jsonl",
+    "game_id": "p0006_A",
+    "agent": "llm_openbook",
+    "pair_id": 6,
+    "challenger_color": 0,
+    "seed": 2847917957,
+    "recorded_plies": 73,
+    "replayed_plies": 73,
+    "replayed_wall_sec": 0.9,
+    "matches": {
+      "actions": true,
+      "n_actions": true,
+      "outcome": true,
+      "reward_pl0": true,
+      "plies": true,
+      "termination": true,
+      "seed": true,
+      "game_id": true,
+      "error": true,
+      "all": true
+    },
+    "first_difference": null,
+    "replayed_termination": "flag_capture"
+  },
+  {
+    "file": "llm_oracle_vs_ataraxos_s0.jsonl",
+    "game_id": "p0014_A",
+    "agent": "llm_heuristic_oracle",
+    "pair_id": 14,
+    "challenger_color": 0,
+    "seed": 2847981309,
+    "recorded_plies": 75,
+    "replayed_plies": 75,
+    "replayed_wall_sec": 0.8,
+    "matches": {
+      "actions": true,
+      "n_actions": true,
+      "outcome": true,
+      "reward_pl0": true,
+      "plies": true,
+      "termination": true,
+      "seed": true,
+      "game_id": true,
+      "error": true,
+      "all": true
+    },
+    "first_difference": null,
+    "replayed_termination": "flag_capture"
+  }
+]

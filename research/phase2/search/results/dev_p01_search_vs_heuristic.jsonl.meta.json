@@ -1,0 +1,20 @@
+{
+  "run_id": "dev_p01_search_vs_heuristic",
+  "agent": "llm_search_generic",
+  "opponent": "llm_generic",
+  "scenario_file": "/mnt/e/project/双陆棋研究/experiments/scenarios/dev.json",
+  "scenario_seed": 20261224,
+  "pairs": [
+    0,
+    1
+  ],
+  "search": {
+    "n_worlds": 16,
+    "top_k": 8,
+    "search_weight": 1.0,
+    "terminal_value": 100.0,
+    "seed": 0,
+    "mode": "generic"
+  },
+  "started_at": "2026-12-23T17:28:04+0800"
+}

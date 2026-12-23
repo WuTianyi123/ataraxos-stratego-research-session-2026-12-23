@@ -1,0 +1,172 @@
+{
+  "generated_at": "2026-12-23T16:25:29+0800",
+  "n_states_traced": 31,
+  "n_illegal_actions": {},
+  "public_whitelist": [
+    "current_infostate_tensor",
+    "current_legal_action_mask",
+    "current_piece_ids",
+    "current_player",
+    "current_unknown_piece_counts"
+  ],
+  "access_counts": {
+    "heuristic_generic": {
+      "current_infostate_tensor": 31,
+      "current_legal_action_mask": 62,
+      "current_piece_ids": 31,
+      "current_unknown_piece_counts": 31,
+      "current_player": 31
+    },
+    "heuristic_openbook": {
+      "current_infostate_tensor": 31,
+      "current_legal_action_mask": 62,
+      "current_piece_ids": 31,
+      "current_unknown_piece_counts": 31,
+      "current_player": 31
+    },
+    "greedy": {
+      "current_legal_action_mask": 31,
+      "current_infostate_tensor": 31
+    },
+    "random": {
+      "sample_random_legal_action": 31
+    },
+    "heuristic_oracle": {
+      "current_infostate_tensor": 31,
+      "current_legal_action_mask": 62,
+      "current_piece_ids": 31,
+      "current_unknown_piece_counts": 31,
+      "current_player": 31,
+      "current_step": 31,
+      "snapshot_state": 31
+    },
+    "oracle_greedy": {
+      "current_legal_action_mask": 31,
+      "current_player": 31,
+      "env": 31,
+      "current_step": 31,
+      "current_infostate_tensor": 31
+    }
+  },
+  "violations": {},
+  "truth_surfaces_accessible_from_raw_env": {
+    "current_board_strs": {
+      "accessible": true,
+      "type": "list",
+      "len": 1
+    },
+    "current_piece_type_onehot": {
+      "accessible": true,
+      "type": "Tensor",
+      "shape": [
+        1,
+        10,
+        10,
+        14
+      ]
+    },
+    "current_unknown_piece_type_onehot": {
+      "accessible": true,
+      "type": "Tensor",
+      "shape": [
+        1,
+        40,
+        14
+      ]
+    },
+    "current_zero_boards": {
+      "accessible": true,
+      "type": "Tensor",
+      "shape": [
+        1,
+        1920
+      ]
+    },
+    "current_zero_board_strs": {
+      "accessible": true,
+      "type": "list",
+      "len": 1
+    },
+    "current_zero_arrangements": {
+      "accessible": true,
+      "type": "tuple",
+      "len": 2
+    },
+    "current_unknown_piece_position_onehot": {
+      "accessible": true,
+      "type": "Tensor",
+      "shape": [
+        1,
+        40,
+        100
+      ]
+    },
+    "current_unknown_piece_has_moved": {
+      "accessible": true,
+      "type": "Tensor",
+      "shape": [
+        1,
+        40
+      ]
+    },
+    "snapshot_state(step).boards": {
+      "accessible": true,
+      "shape": [
+        1,
+        1920
+      ]
+    },
+    "env.conf.initial_arrangements": {
+      "accessible": true,
+      "type": "tuple",
+      "n_sides": 2,
+      "side_lens": [
+        1,
+        1
+      ],
+      "matches_p0_setup": true,
+      "matches_p1_setup": true
+    }
+  },
+  "board_strs_uppercase_leak_demo": {
+    "n_uppercase_hidden": 80,
+    "n_mapped_to_true_type": 80,
+    "n_type_match": 80,
+    "n_color_match": 80,
+    "uppercase_matches_truth": true,
+    "mismatch_examples": []
+  },
+  "parse_board_string_pov_ignores_uppercase": true,
+  "files_opened_by_generic_act": [],
+  "generic_with_sabotaged_arrangement_loader": true,
+  "sanitized_infostate_equivalence": {
+    "generic": {
+      "real_action": 721,
+      "sanitized_action": 721,
+      "equal": true
+    },
+    "openbook": {
+      "real_action": 521,
+      "sanitized_action": 521,
+      "equal": true
+    }
+  },
+  "openbook_diagnostics": {
+    "sources": {
+      "openbook": 10
+    },
+    "n_kept": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "elapsed_sec": 2.0
+}

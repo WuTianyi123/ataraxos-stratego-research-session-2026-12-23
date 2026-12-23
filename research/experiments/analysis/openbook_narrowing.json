@@ -1,0 +1,86 @@
+{
+  "note": "Dev (pre-final) openbook run: seed 20261224 pair 2; P0 openbook turns; from agent.last_diagnostics",
+  "observations": [
+    {
+      "ply": 0,
+      "n_kept": 1000
+    },
+    {
+      "ply": 2,
+      "n_kept": 193
+    },
+    {
+      "ply": 4,
+      "n_kept": 21
+    },
+    {
+      "ply": 6,
+      "n_kept": 4
+    },
+    {
+      "ply": 8,
+      "n_kept": 4
+    },
+    {
+      "ply": 10,
+      "n_kept": 4
+    },
+    {
+      "ply": 12,
+      "n_kept": 4
+    },
+    {
+      "ply": 14,
+      "n_kept": 4
+    },
+    {
+      "ply": 16,
+      "n_kept": 4
+    },
+    {
+      "ply": 18,
+      "n_kept": 4
+    },
+    {
+      "ply": 20,
+      "n_kept": 2
+    },
+    {
+      "ply": 22,
+      "n_kept": 2
+    },
+    {
+      "ply": 24,
+      "n_kept": 2
+    },
+    {
+      "ply": 26,
+      "n_kept": 2
+    },
+    {
+      "ply": 28,
+      "n_kept": 2
+    },
+    {
+      "ply": 30,
+      "n_kept": 2
+    },
+    {
+      "ply": 32,
+      "n_kept": 1
+    },
+    {
+      "ply": 34,
+      "n_kept": 1
+    },
+    {
+      "ply": 36,
+      "n_kept": 1
+    },
+    {
+      "ply": 38,
+      "n_kept": 1
+    }
+  ],
+  "source": "env/logs/debug_heuristic.log"
+}

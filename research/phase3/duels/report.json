@@ -1,0 +1,517 @@
+{
+  "meta": {
+    "title": "Stratego 本地实验 — 统计结果",
+    "generated_at": "2026-12-23T18:47:33+08:00",
+    "inputs": [
+      "phase3/duels/results/safety1_vs_generic_s0.jsonl",
+      "phase3/duels/results/safety1_vs_generic_s1.jsonl",
+      "phase3/duels/results/search_openbook_vs_v1openbook_s0.jsonl",
+      "phase3/duels/results/search_openbook_vs_v1openbook_s1.jsonl"
+    ],
+    "group_by": "matchup",
+    "level": 0.95,
+    "n_boot": 10000,
+    "n_perm": 20000,
+    "seed": 0,
+    "records_loaded": 80,
+    "records_analyzed": 80,
+    "records_error_total": 0,
+    "records_error_excluded": 0,
+    "records_error_included": 0,
+    "include_errors": false,
+    "agents": [
+      "search_openbook",
+      "v1_safety1"
+    ],
+    "opponents": [
+      "v1_generic",
+      "v1_openbook"
+    ],
+    "run_ids": [
+      "duel_safety1_vs_generic",
+      "duel_search_openbook_vs_v1openbook"
+    ],
+    "n_clusters": 40,
+    "n_records_missing_pair_id": 0,
+    "n_records_missing_color": 0
+  },
+  "overall": {
+    "n": 80,
+    "wins": 38,
+    "draws": 10,
+    "losses": 32,
+    "score": 0.5375,
+    "win_rate": 0.475,
+    "mean_outcome": 0.075,
+    "wilson_low": 0.36924733297407575,
+    "wilson_high": 0.5830435735027006,
+    "cp_upper": 0.5725776948872936,
+    "zero_win_cp_upper": null,
+    "level": 0.95,
+    "n_pairs": 40,
+    "pair_mean_score": 0.5375,
+    "bootstrap": {
+      "point": 0.5375,
+      "ci_low": 0.4125,
+      "ci_high": 0.65625,
+      "level": 0.95,
+      "n": 80,
+      "n_clusters": 40,
+      "n_boot": 10000,
+      "seed": 0,
+      "bootstrap_mean": 0.5374331250000001,
+      "bootstrap_sd": 0.06177591660891534
+    },
+    "permutation": {
+      "n": 40,
+      "n_nonzero": 32,
+      "null": 0.5,
+      "mean_value": 0.5375,
+      "mean_diff": 0.0375,
+      "alternative": "two-sided",
+      "p_value": 0.6249687515624219,
+      "p_two_sided": 0.6249687515624219,
+      "p_greater": 0.30703464826758664,
+      "p_less": 0.7583620818959053,
+      "exact": false,
+      "n_resamples": 20000,
+      "seed": 0
+    }
+  },
+  "groups": [
+    {
+      "label": "search_openbook vs v1_openbook",
+      "summary": {
+        "n": 40,
+        "wins": 20,
+        "draws": 6,
+        "losses": 14,
+        "score": 0.575,
+        "win_rate": 0.5,
+        "mean_outcome": 0.15,
+        "wilson_low": 0.35199526933465386,
+        "wilson_high": 0.6480047306653461,
+        "cp_upper": 0.6389083400016622,
+        "zero_win_cp_upper": null,
+        "level": 0.95,
+        "n_pairs": 20,
+        "pair_mean_score": 0.575,
+        "bootstrap": {
+          "point": 0.575,
+          "ci_low": 0.3875,
+          "ci_high": 0.75,
+          "level": 0.95,
+          "n": 40,
+          "n_clusters": 20,
+          "n_boot": 10000,
+          "seed": 0,
+          "bootstrap_mean": 0.5740924999999999,
+          "bootstrap_sd": 0.09415994001262064
+        },
+        "permutation": {
+          "n": 20,
+          "n_nonzero": 19,
+          "null": 0.5,
+          "mean_value": 0.575,
+          "mean_diff": 0.075,
+          "alternative": "two-sided",
+          "p_value": 0.5139243037848108,
+          "p_two_sided": 0.5139243037848108,
+          "p_greater": 0.25733713314334283,
+          "p_less": 0.8212089395530223,
+          "exact": false,
+          "n_resamples": 20000,
+          "seed": 0
+        }
+      }
+    },
+    {
+      "label": "v1_safety1 vs v1_generic",
+      "summary": {
+        "n": 40,
+        "wins": 18,
+        "draws": 4,
+        "losses": 18,
+        "score": 0.5,
+        "win_rate": 0.45,
+        "mean_outcome": 0.0,
+        "wilson_low": 0.30705307810904925,
+        "wilson_high": 0.6017090820106794,
+        "cp_upper": 0.591188179944719,
+        "zero_win_cp_upper": null,
+        "level": 0.95,
+        "n_pairs": 20,
+        "pair_mean_score": 0.5,
+        "bootstrap": {
+          "point": 0.5,
+          "ci_low": 0.3375,
+          "ci_high": 0.65,
+          "level": 0.95,
+          "n": 40,
+          "n_clusters": 20,
+          "n_boot": 10000,
+          "seed": 0,
+          "bootstrap_mean": 0.4997525,
+          "bootstrap_sd": 0.07874958027436933
+        },
+        "permutation": {
+          "n": 20,
+          "n_nonzero": 13,
+          "null": 0.5,
+          "mean_value": 0.5,
+          "mean_diff": 0.0,
+          "alternative": "two-sided",
+          "p_value": 1.0,
+          "p_two_sided": 1.0,
+          "p_greater": 0.5615234375,
+          "p_less": 0.5615234375,
+          "exact": true,
+          "n_resamples": 8192,
+          "seed": 0
+        }
+      }
+    }
+  ],
+  "color_strata": [
+    {
+      "group": "Overall (all valid games)",
+      "is_overall": true,
+      "color": 0,
+      "summary": {
+        "n": 40,
+        "wins": 20,
+        "draws": 5,
+        "losses": 15,
+        "score": 0.5625,
+        "win_rate": 0.5,
+        "mean_outcome": 0.125,
+        "wilson_low": 0.35199526933465386,
+        "wilson_high": 0.6480047306653461,
+        "cp_upper": 0.6389083400016622,
+        "zero_win_cp_upper": null,
+        "level": 0.95,
+        "n_pairs": 40,
+        "pair_mean_score": 0.5625,
+        "bootstrap": {
+          "point": 0.5625,
+          "ci_low": 0.4125,
+          "ci_high": 0.7125,
+          "level": 0.95,
+          "n": 40,
+          "n_clusters": 40,
+          "n_boot": 10000,
+          "seed": 0,
+          "bootstrap_mean": 0.56248625,
+          "bootstrap_sd": 0.07378323713788759
+        },
+        "permutation": {
+          "n": 40,
+          "n_nonzero": 35,
+          "null": 0.5,
+          "mean_value": 0.5625,
+          "mean_diff": 0.0625,
+          "alternative": "two-sided",
+          "p_value": 0.49782510874456276,
+          "p_two_sided": 0.49782510874456276,
+          "p_greater": 0.2462376881155942,
+          "p_less": 0.8487575621218939,
+          "exact": false,
+          "n_resamples": 20000,
+          "seed": 0
+        }
+      }
+    },
+    {
+      "group": "Overall (all valid games)",
+      "is_overall": true,
+      "color": 1,
+      "summary": {
+        "n": 40,
+        "wins": 18,
+        "draws": 5,
+        "losses": 17,
+        "score": 0.5125,
+        "win_rate": 0.45,
+        "mean_outcome": 0.025,
+        "wilson_low": 0.30705307810904925,
+        "wilson_high": 0.6017090820106794,
+        "cp_upper": 0.591188179944719,
+        "zero_win_cp_upper": null,
+        "level": 0.95,
+        "n_pairs": 40,
+        "pair_mean_score": 0.5125,
+        "bootstrap": {
+          "point": 0.5125,
+          "ci_low": 0.375,
+          "ci_high": 0.6625,
+          "level": 0.95,
+          "n": 40,
+          "n_clusters": 40,
+          "n_boot": 10000,
+          "seed": 0,
+          "bootstrap_mean": 0.51238,
+          "bootstrap_sd": 0.07410404672468365
+        },
+        "permutation": {
+          "n": 40,
+          "n_nonzero": 35,
+          "null": 0.5,
+          "mean_value": 0.5125,
+          "mean_diff": 0.0125,
+          "alternative": "two-sided",
+          "p_value": 1.0,
+          "p_two_sided": 1.0,
+          "p_greater": 0.4943252837358132,
+          "p_less": 0.6372681365931704,
+          "exact": false,
+          "n_resamples": 20000,
+          "seed": 0
+        }
+      }
+    },
+    {
+      "group": "search_openbook vs v1_openbook",
+      "is_overall": false,
+      "color": 0,
+      "summary": {
+        "n": 20,
+        "wins": 11,
+        "draws": 3,
+        "losses": 6,
+        "score": 0.625,
+        "win_rate": 0.55,
+        "mean_outcome": 0.25,
+        "wilson_low": 0.3420853424503424,
+        "wilson_high": 0.7418021417443758,
+        "cp_upper": 0.7413493902510877,
+        "zero_win_cp_upper": null,
+        "level": 0.95,
+        "n_pairs": 20,
+        "pair_mean_score": 0.625,
+        "bootstrap": {
+          "point": 0.625,
+          "ci_low": 0.425,
+          "ci_high": 0.825,
+          "level": 0.95,
+          "n": 20,
+          "n_clusters": 20,
+          "n_boot": 10000,
+          "seed": 0,
+          "bootstrap_mean": 0.62371,
+          "bootstrap_sd": 0.09955941496267831
+        },
+        "permutation": {
+          "n": 20,
+          "n_nonzero": 17,
+          "null": 0.5,
+          "mean_value": 0.625,
+          "mean_diff": 0.125,
+          "alternative": "two-sided",
+          "p_value": 0.332305908203125,
+          "p_two_sided": 0.332305908203125,
+          "p_greater": 0.1661529541015625,
+          "p_less": 0.9282684326171875,
+          "exact": true,
+          "n_resamples": 131072,
+          "seed": 0
+        }
+      }
+    },
+    {
+      "group": "search_openbook vs v1_openbook",
+      "is_overall": false,
+      "color": 1,
+      "summary": {
+        "n": 20,
+        "wins": 9,
+        "draws": 3,
+        "losses": 8,
+        "score": 0.525,
+        "win_rate": 0.45,
+        "mean_outcome": 0.05,
+        "wilson_low": 0.25819785825562425,
+        "wilson_high": 0.6579146575496576,
+        "cp_upper": 0.653068602356907,
+        "zero_win_cp_upper": null,
+        "level": 0.95,
+        "n_pairs": 20,
+        "pair_mean_score": 0.525,
+        "bootstrap": {
+          "point": 0.525,
+          "ci_low": 0.325,
+          "ci_high": 0.725,
+          "level": 0.95,
+          "n": 20,
+          "n_clusters": 20,
+          "n_boot": 10000,
+          "seed": 0,
+          "bootstrap_mean": 0.5244750000000001,
+          "bootstrap_sd": 0.10314086570713803
+        },
+        "permutation": {
+          "n": 20,
+          "n_nonzero": 17,
+          "null": 0.5,
+          "mean_value": 0.525,
+          "mean_diff": 0.025,
+          "alternative": "two-sided",
+          "p_value": 1.0,
+          "p_two_sided": 1.0,
+          "p_greater": 0.5,
+          "p_less": 0.6854705810546875,
+          "exact": true,
+          "n_resamples": 131072,
+          "seed": 0
+        }
+      }
+    },
+    {
+      "group": "v1_safety1 vs v1_generic",
+      "is_overall": false,
+      "color": 0,
+      "summary": {
+        "n": 20,
+        "wins": 9,
+        "draws": 2,
+        "losses": 9,
+        "score": 0.5,
+        "win_rate": 0.45,
+        "mean_outcome": 0.0,
+        "wilson_low": 0.25819785825562425,
+        "wilson_high": 0.6579146575496576,
+        "cp_upper": 0.653068602356907,
+        "zero_win_cp_upper": null,
+        "level": 0.95,
+        "n_pairs": 20,
+        "pair_mean_score": 0.5,
+        "bootstrap": {
+          "point": 0.5,
+          "ci_low": 0.3,
+          "ci_high": 0.7,
+          "level": 0.95,
+          "n": 20,
+          "n_clusters": 20,
+          "n_boot": 10000,
+          "seed": 0,
+          "bootstrap_mean": 0.5007050000000001,
+          "bootstrap_sd": 0.10533452668166846
+        },
+        "permutation": {
+          "n": 20,
+          "n_nonzero": 18,
+          "null": 0.5,
+          "mean_value": 0.5,
+          "mean_diff": 0.0,
+          "alternative": "two-sided",
+          "p_value": 1.0,
+          "p_two_sided": 1.0,
+          "p_greater": 0.5927352905273438,
+          "p_less": 0.5927352905273438,
+          "exact": true,
+          "n_resamples": 262144,
+          "seed": 0
+        }
+      }
+    },
+    {
+      "group": "v1_safety1 vs v1_generic",
+      "is_overall": false,
+      "color": 1,
+      "summary": {
+        "n": 20,
+        "wins": 9,
+        "draws": 2,
+        "losses": 9,
+        "score": 0.5,
+        "win_rate": 0.45,
+        "mean_outcome": 0.0,
+        "wilson_low": 0.25819785825562425,
+        "wilson_high": 0.6579146575496576,
+        "cp_upper": 0.653068602356907,
+        "zero_win_cp_upper": null,
+        "level": 0.95,
+        "n_pairs": 20,
+        "pair_mean_score": 0.5,
+        "bootstrap": {
+          "point": 0.5,
+          "ci_low": 0.3,
+          "ci_high": 0.7,
+          "level": 0.95,
+          "n": 20,
+          "n_clusters": 20,
+          "n_boot": 10000,
+          "seed": 0,
+          "bootstrap_mean": 0.4988,
+          "bootstrap_sd": 0.10607278229364192
+        },
+        "permutation": {
+          "n": 20,
+          "n_nonzero": 18,
+          "null": 0.5,
+          "mean_value": 0.5,
+          "mean_diff": 0.0,
+          "alternative": "two-sided",
+          "p_value": 1.0,
+          "p_two_sided": 1.0,
+          "p_greater": 0.5927352905273438,
+          "p_less": 0.5927352905273438,
+          "exact": true,
+          "n_resamples": 262144,
+          "seed": 0
+        }
+      }
+    }
+  ],
+  "comparisons": [],
+  "diagnostics": {
+    "terminations": [
+      {
+        "termination": "wipe_out",
+        "count": 37,
+        "share": 0.4625
+      },
+      {
+        "termination": "flag_capture",
+        "count": 33,
+        "share": 0.4125
+      },
+      {
+        "termination": "battle_timeout",
+        "count": 10,
+        "share": 0.125
+      }
+    ],
+    "plies": {
+      "n": 80,
+      "mean": 214.5,
+      "median": 205.5,
+      "min": 51.0,
+      "max": 510.0
+    },
+    "duration_sec": {
+      "n": 80,
+      "mean": 7.232376780875001,
+      "median": 5.7500962895,
+      "min": 1.7102147270000003,
+      "max": 24.90001715000001
+    },
+    "think_sec": {
+      "n": 80,
+      "mean": 4.611372543749974,
+      "median": 2.816177069999945,
+      "min": 0.7295702499999805,
+      "max": 18.848708600000066
+    },
+    "pairs": {
+      "n_clusters": 40,
+      "n_complete_color_pairs": 40,
+      "n_partial_pairs": 0
+    },
+    "setups": {
+      "n_unique_challenger": 20,
+      "n_unique_opponent": 20,
+      "n_unique_challenger_opponent_pairs": 20
+    }
+  },
+  "warnings": []
+}

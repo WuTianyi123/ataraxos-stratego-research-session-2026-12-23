@@ -1,0 +1,5762 @@
+[
+ {
+  "agent": "search_openbook",
+  "game_id": "p0000_A",
+  "pair_id": 0,
+  "color": 0,
+  "outcome": -1,
+  "plies": 496,
+  "start_my": 142.0,
+  "final_my": 15.0,
+  "final_opp": 33.5,
+  "final_diff": -18.5,
+  "best_diff": 20.5,
+  "best_ply": 161,
+  "worst_diff": -18.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 2,
+   "own_attack_visible": 2,
+   "opponent_attack": 3
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 34,
+   "win": 19,
+   "tie": 5,
+   "loss": 10
+  },
+  "attack_theirs": {
+   "n": 25,
+   "win": 18,
+   "tie": 1,
+   "loss": 6
+  },
+  "flag_capture": false,
+  "last_attacker": 8,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "search_openbook",
+  "game_id": "p0000_B",
+  "pair_id": 0,
+  "color": 1,
+  "outcome": -1,
+  "plies": 369,
+  "start_my": 142.0,
+  "final_my": 30.0,
+  "final_opp": 37.0,
+  "final_diff": -7.0,
+  "best_diff": 31.0,
+  "best_ply": 118,
+  "worst_diff": -7.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 1,
+   "own_attack_visible": 2,
+   "opponent_attack": 4
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 31,
+   "win": 18,
+   "tie": 7,
+   "loss": 6
+  },
+  "attack_theirs": {
+   "n": 19,
+   "win": 16,
+   "tie": 1,
+   "loss": 2
+  },
+  "flag_capture": true,
+  "last_attacker": 1,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "search_openbook",
+  "game_id": "p0001_A",
+  "pair_id": 1,
+  "color": 0,
+  "outcome": -1,
+  "plies": 368,
+  "start_my": 142.0,
+  "final_my": 47.5,
+  "final_opp": 65.0,
+  "final_diff": -17.5,
+  "best_diff": 13.0,
+  "best_ply": 102,
+  "worst_diff": -17.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 2,
+   "own_attack_visible": 1,
+   "opponent_attack": 2
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 20,
+   "win": 9,
+   "tie": 4,
+   "loss": 7
+  },
+  "attack_theirs": {
+   "n": 22,
+   "win": 14,
+   "tie": 1,
+   "loss": 7
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "search_openbook",
+  "game_id": "p0001_B",
+  "pair_id": 1,
+  "color": 1,
+  "outcome": 1,
+  "plies": 164,
+  "start_my": 142.0,
+  "final_my": 120.5,
+  "final_opp": 73.0,
+  "final_diff": 47.5,
+  "best_diff": 47.5,
+  "best_ply": 162,
+  "worst_diff": 0.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 1,
+   "own_attack_visible": 0,
+   "opponent_attack": 1
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 23,
+   "win": 19,
+   "tie": 1,
+   "loss": 3
+  },
+  "attack_theirs": {
+   "n": 4,
+   "win": 2,
+   "tie": 0,
+   "loss": 2
+  },
+  "flag_capture": true,
+  "last_attacker": 9,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "search_openbook",
+  "game_id": "p0002_A",
+  "pair_id": 2,
+  "color": 0,
+  "outcome": -1,
+  "plies": 428,
+  "start_my": 142.0,
+  "final_my": 54.5,
+  "final_opp": 84.5,
+  "final_diff": -30.0,
+  "best_diff": 6.0,
+  "best_ply": 17,
+  "worst_diff": -30.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 0,
+   "own_attack_visible": 1,
+   "opponent_attack": 3
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 16,
+   "win": 4,
+   "tie": 7,
+   "loss": 5
+  },
+  "attack_theirs": {
+   "n": 21,
+   "win": 14,
+   "tie": 0,
+   "loss": 7
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "search_openbook",
+  "game_id": "p0002_B",
+  "pair_id": 2,
+  "color": 1,
+  "outcome": -1,
+  "plies": 695,
+  "start_my": 142.0,
+  "final_my": 38.5,
+  "final_opp": 60.0,
+  "final_diff": -21.5,
+  "best_diff": 6.0,
+  "best_ply": 36,
+  "worst_diff": -28.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 0,
+   "own_attack_visible": 2,
+   "opponent_attack": 4
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 18,
+   "win": 8,
+   "tie": 3,
+   "loss": 7
+  },
+  "attack_theirs": {
+   "n": 31,
+   "win": 19,
+   "tie": 0,
+   "loss": 12
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "search_openbook",
+  "game_id": "p0003_A",
+  "pair_id": 3,
+  "color": 0,
+  "outcome": -1,
+  "plies": 288,
+  "start_my": 142.0,
+  "final_my": 18.0,
+  "final_opp": 28.5,
+  "final_diff": -10.5,
+  "best_diff": 12.5,
+  "best_ply": 57,
+  "worst_diff": -10.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 2,
+   "own_attack_visible": 0,
+   "opponent_attack": 5
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 27,
+   "win": 20,
+   "tie": 4,
+   "loss": 3
+  },
+  "attack_theirs": {
+   "n": 29,
+   "win": 22,
+   "tie": 4,
+   "loss": 3
+  },
+  "flag_capture": false,
+  "last_attacker": 8,
+  "last_attack_hidden": false
+ },
+ {
+  "agent": "search_openbook",
+  "game_id": "p0003_B",
+  "pair_id": 3,
+  "color": 1,
+  "outcome": -1,
+  "plies": 321,
+  "start_my": 142.0,
+  "final_my": 18.0,
+  "final_opp": 30.5,
+  "final_diff": -12.5,
+  "best_diff": 40.0,
+  "best_ply": 142,
+  "worst_diff": -12.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 1,
+   "own_attack_visible": 3,
+   "opponent_attack": 3
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 33,
+   "win": 22,
+   "tie": 5,
+   "loss": 6
+  },
+  "attack_theirs": {
+   "n": 27,
+   "win": 22,
+   "tie": 0,
+   "loss": 5
+  },
+  "flag_capture": false,
+  "last_attacker": 8,
+  "last_attack_hidden": false
+ },
+ {
+  "agent": "search_openbook",
+  "game_id": "p0004_A",
+  "pair_id": 4,
+  "color": 0,
+  "outcome": -1,
+  "plies": 416,
+  "start_my": 142.0,
+  "final_my": 20.5,
+  "final_opp": 36.0,
+  "final_diff": -15.5,
+  "best_diff": 9.0,
+  "best_ply": 67,
+  "worst_diff": -32.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 1,
+   "own_attack_visible": 3,
+   "opponent_attack": 2
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 35,
+   "win": 16,
+   "tie": 9,
+   "loss": 10
+  },
+  "attack_theirs": {
+   "n": 18,
+   "win": 14,
+   "tie": 1,
+   "loss": 3
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "search_openbook",
+  "game_id": "p0004_B",
+  "pair_id": 4,
+  "color": 1,
+  "outcome": -1,
+  "plies": 329,
+  "start_my": 142.0,
+  "final_my": 22.5,
+  "final_opp": 53.0,
+  "final_diff": -30.5,
+  "best_diff": 4.5,
+  "best_ply": 82,
+  "worst_diff": -30.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 0,
+   "own_attack_visible": 1,
+   "opponent_attack": 4
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 22,
+   "win": 10,
+   "tie": 5,
+   "loss": 7
+  },
+  "attack_theirs": {
+   "n": 33,
+   "win": 22,
+   "tie": 2,
+   "loss": 9
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "search_openbook",
+  "game_id": "p0005_A",
+  "pair_id": 5,
+  "color": 0,
+  "outcome": 1,
+  "plies": 57,
+  "start_my": 142.0,
+  "final_my": 127.0,
+  "final_opp": 115.5,
+  "final_diff": 11.5,
+  "best_diff": 11.5,
+  "best_ply": 55,
+  "worst_diff": -1.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 1,
+   "own_attack_visible": 0,
+   "opponent_attack": 0
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 8,
+   "win": 5,
+   "tie": 3,
+   "loss": 0
+  },
+  "attack_theirs": {
+   "n": 5,
+   "win": 3,
+   "tie": 0,
+   "loss": 2
+  },
+  "flag_capture": true,
+  "last_attacker": 7,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "search_openbook",
+  "game_id": "p0005_B",
+  "pair_id": 5,
+  "color": 1,
+  "outcome": -1,
+  "plies": 275,
+  "start_my": 142.0,
+  "final_my": 63.5,
+  "final_opp": 76.5,
+  "final_diff": -13.0,
+  "best_diff": 11.0,
+  "best_ply": 56,
+  "worst_diff": -20.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 1,
+   "own_attack_visible": 1,
+   "opponent_attack": 3
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 19,
+   "win": 13,
+   "tie": 4,
+   "loss": 2
+  },
+  "attack_theirs": {
+   "n": 20,
+   "win": 17,
+   "tie": 0,
+   "loss": 3
+  },
+  "flag_capture": true,
+  "last_attacker": 3,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "search_openbook",
+  "game_id": "p0006_A",
+  "pair_id": 6,
+  "color": 0,
+  "outcome": -1,
+  "plies": 451,
+  "start_my": 142.0,
+  "final_my": 18.0,
+  "final_opp": 43.0,
+  "final_diff": -25.0,
+  "best_diff": 15.0,
+  "best_ply": 101,
+  "worst_diff": -25.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 0,
+   "own_attack_visible": 3,
+   "opponent_attack": 4
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 29,
+   "win": 15,
+   "tie": 8,
+   "loss": 6
+  },
+  "attack_theirs": {
+   "n": 24,
+   "win": 19,
+   "tie": 0,
+   "loss": 5
+  },
+  "flag_capture": false,
+  "last_attacker": 4,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "search_openbook",
+  "game_id": "p0006_B",
+  "pair_id": 6,
+  "color": 1,
+  "outcome": -1,
+  "plies": 267,
+  "start_my": 142.0,
+  "final_my": 48.5,
+  "final_opp": 70.0,
+  "final_diff": -21.5,
+  "best_diff": 3.5,
+  "best_ply": 21,
+  "worst_diff": -25.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 0,
+   "own_attack_visible": 3,
+   "opponent_attack": 2
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 19,
+   "win": 9,
+   "tie": 8,
+   "loss": 2
+  },
+  "attack_theirs": {
+   "n": 22,
+   "win": 18,
+   "tie": 0,
+   "loss": 4
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "search_openbook",
+  "game_id": "p0007_A",
+  "pair_id": 7,
+  "color": 0,
+  "outcome": -1,
+  "plies": 342,
+  "start_my": 142.0,
+  "final_my": 38.0,
+  "final_opp": 49.5,
+  "final_diff": -11.5,
+  "best_diff": 27.5,
+  "best_ply": 75,
+  "worst_diff": -11.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 1,
+   "own_attack_visible": 1,
+   "opponent_attack": 4
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 28,
+   "win": 18,
+   "tie": 5,
+   "loss": 5
+  },
+  "attack_theirs": {
+   "n": 21,
+   "win": 18,
+   "tie": 0,
+   "loss": 3
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "search_openbook",
+  "game_id": "p0007_B",
+  "pair_id": 7,
+  "color": 1,
+  "outcome": -1,
+  "plies": 583,
+  "start_my": 142.0,
+  "final_my": 34.0,
+  "final_opp": 52.0,
+  "final_diff": -18.0,
+  "best_diff": 1.5,
+  "best_ply": 29,
+  "worst_diff": -32.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 1,
+   "own_attack_visible": 3,
+   "opponent_attack": 2
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 22,
+   "win": 7,
+   "tie": 5,
+   "loss": 10
+  },
+  "attack_theirs": {
+   "n": 27,
+   "win": 15,
+   "tie": 0,
+   "loss": 12
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "search_openbook",
+  "game_id": "p0008_A",
+  "pair_id": 8,
+  "color": 0,
+  "outcome": 1,
+  "plies": 145,
+  "start_my": 142.0,
+  "final_my": 103.0,
+  "final_opp": 83.0,
+  "final_diff": 20.0,
+  "best_diff": 20.0,
+  "best_ply": 143,
+  "worst_diff": -2.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 0,
+   "own_attack_visible": 0,
+   "opponent_attack": 0
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 21,
+   "win": 14,
+   "tie": 4,
+   "loss": 3
+  },
+  "attack_theirs": {
+   "n": 5,
+   "win": 5,
+   "tie": 0,
+   "loss": 0
+  },
+  "flag_capture": true,
+  "last_attacker": 9,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "search_openbook",
+  "game_id": "p0008_B",
+  "pair_id": 8,
+  "color": 1,
+  "outcome": 1,
+  "plies": 92,
+  "start_my": 142.0,
+  "final_my": 96.5,
+  "final_opp": 93.0,
+  "final_diff": 3.5,
+  "best_diff": 9.0,
+  "best_ply": 90,
+  "worst_diff": -16.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 0,
+   "own_attack_visible": 0,
+   "opponent_attack": 2
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 18,
+   "win": 10,
+   "tie": 3,
+   "loss": 5
+  },
+  "attack_theirs": {
+   "n": 8,
+   "win": 6,
+   "tie": 0,
+   "loss": 2
+  },
+  "flag_capture": true,
+  "last_attacker": 9,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "search_openbook",
+  "game_id": "p0009_A",
+  "pair_id": 9,
+  "color": 0,
+  "outcome": -1,
+  "plies": 452,
+  "start_my": 142.0,
+  "final_my": 39.0,
+  "final_opp": 53.0,
+  "final_diff": -14.0,
+  "best_diff": 15.5,
+  "best_ply": 76,
+  "worst_diff": -15.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 2,
+   "own_attack_visible": 1,
+   "opponent_attack": 3
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 27,
+   "win": 15,
+   "tie": 3,
+   "loss": 9
+  },
+  "attack_theirs": {
+   "n": 21,
+   "win": 16,
+   "tie": 0,
+   "loss": 5
+  },
+  "flag_capture": true,
+  "last_attacker": 5,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "search_openbook",
+  "game_id": "p0009_B",
+  "pair_id": 9,
+  "color": 1,
+  "outcome": -1,
+  "plies": 265,
+  "start_my": 142.0,
+  "final_my": 68.5,
+  "final_opp": 74.0,
+  "final_diff": -5.5,
+  "best_diff": 15.0,
+  "best_ply": 72,
+  "worst_diff": -5.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 0,
+   "own_attack_visible": 1,
+   "opponent_attack": 2
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 19,
+   "win": 12,
+   "tie": 2,
+   "loss": 5
+  },
+  "attack_theirs": {
+   "n": 19,
+   "win": 15,
+   "tie": 0,
+   "loss": 4
+  },
+  "flag_capture": true,
+  "last_attacker": 1,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "search_openbook",
+  "game_id": "p0010_A",
+  "pair_id": 10,
+  "color": 0,
+  "outcome": 1,
+  "plies": 167,
+  "start_my": 142.0,
+  "final_my": 92.5,
+  "final_opp": 80.5,
+  "final_diff": 12.0,
+  "best_diff": 24.0,
+  "best_ply": 126,
+  "worst_diff": -4.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 0,
+   "own_attack_visible": 1,
+   "opponent_attack": 2
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 21,
+   "win": 15,
+   "tie": 2,
+   "loss": 4
+  },
+  "attack_theirs": {
+   "n": 9,
+   "win": 5,
+   "tie": 1,
+   "loss": 3
+  },
+  "flag_capture": true,
+  "last_attacker": 7,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "search_openbook",
+  "game_id": "p0010_B",
+  "pair_id": 10,
+  "color": 1,
+  "outcome": 0,
+  "plies": 466,
+  "start_my": 142.0,
+  "final_my": 101.0,
+  "final_opp": 73.5,
+  "final_diff": 27.5,
+  "best_diff": 36.5,
+  "best_ply": 260,
+  "worst_diff": -3.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 0,
+   "own_attack_visible": 0,
+   "opponent_attack": 1
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 20,
+   "win": 15,
+   "tie": 2,
+   "loss": 3
+  },
+  "attack_theirs": {
+   "n": 13,
+   "win": 10,
+   "tie": 0,
+   "loss": 3
+  },
+  "flag_capture": false,
+  "last_attacker": 6,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "search_openbook",
+  "game_id": "p0011_A",
+  "pair_id": 11,
+  "color": 0,
+  "outcome": -1,
+  "plies": 494,
+  "start_my": 142.0,
+  "final_my": 18.0,
+  "final_opp": 40.0,
+  "final_diff": -22.0,
+  "best_diff": 27.5,
+  "best_ply": 69,
+  "worst_diff": -22.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 1,
+   "own_attack_visible": 1,
+   "opponent_attack": 5
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 32,
+   "win": 18,
+   "tie": 4,
+   "loss": 10
+  },
+  "attack_theirs": {
+   "n": 24,
+   "win": 17,
+   "tie": 2,
+   "loss": 5
+  },
+  "flag_capture": false,
+  "last_attacker": 6,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "search_openbook",
+  "game_id": "p0011_B",
+  "pair_id": 11,
+  "color": 1,
+  "outcome": -1,
+  "plies": 797,
+  "start_my": 142.0,
+  "final_my": 27.0,
+  "final_opp": 44.0,
+  "final_diff": -17.0,
+  "best_diff": 36.5,
+  "best_ply": 146,
+  "worst_diff": -17.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 1,
+   "own_attack_visible": 3,
+   "opponent_attack": 3
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 29,
+   "win": 20,
+   "tie": 4,
+   "loss": 5
+  },
+  "attack_theirs": {
+   "n": 27,
+   "win": 23,
+   "tie": 0,
+   "loss": 4
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "search_openbook",
+  "game_id": "p0012_A",
+  "pair_id": 12,
+  "color": 0,
+  "outcome": -1,
+  "plies": 408,
+  "start_my": 142.0,
+  "final_my": 30.0,
+  "final_opp": 53.0,
+  "final_diff": -23.0,
+  "best_diff": 12.5,
+  "best_ply": 145,
+  "worst_diff": -27.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 0,
+   "own_attack_visible": 1,
+   "opponent_attack": 5
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 23,
+   "win": 17,
+   "tie": 2,
+   "loss": 4
+  },
+  "attack_theirs": {
+   "n": 33,
+   "win": 26,
+   "tie": 1,
+   "loss": 6
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "search_openbook",
+  "game_id": "p0012_B",
+  "pair_id": 12,
+  "color": 1,
+  "outcome": 1,
+  "plies": 110,
+  "start_my": 142.0,
+  "final_my": 105.0,
+  "final_opp": 91.5,
+  "final_diff": 13.5,
+  "best_diff": 17.0,
+  "best_ply": 108,
+  "worst_diff": -9.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 0,
+   "own_attack_visible": 0,
+   "opponent_attack": 2
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 21,
+   "win": 13,
+   "tie": 2,
+   "loss": 6
+  },
+  "attack_theirs": {
+   "n": 6,
+   "win": 5,
+   "tie": 0,
+   "loss": 1
+  },
+  "flag_capture": true,
+  "last_attacker": 8,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "search_openbook",
+  "game_id": "p0013_A",
+  "pair_id": 13,
+  "color": 0,
+  "outcome": -1,
+  "plies": 452,
+  "start_my": 142.0,
+  "final_my": 54.5,
+  "final_opp": 58.0,
+  "final_diff": -3.5,
+  "best_diff": 13.0,
+  "best_ply": 293,
+  "worst_diff": -18.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 0,
+   "own_attack_visible": 2,
+   "opponent_attack": 1
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 26,
+   "win": 15,
+   "tie": 4,
+   "loss": 7
+  },
+  "attack_theirs": {
+   "n": 22,
+   "win": 16,
+   "tie": 1,
+   "loss": 5
+  },
+  "flag_capture": true,
+  "last_attacker": 6,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "search_openbook",
+  "game_id": "p0013_B",
+  "pair_id": 13,
+  "color": 1,
+  "outcome": -1,
+  "plies": 235,
+  "start_my": 142.0,
+  "final_my": 65.0,
+  "final_opp": 77.5,
+  "final_diff": -12.5,
+  "best_diff": 6.0,
+  "best_ply": 70,
+  "worst_diff": -21.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 1,
+   "own_attack_visible": 1,
+   "opponent_attack": 3
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 16,
+   "win": 8,
+   "tie": 5,
+   "loss": 3
+  },
+  "attack_theirs": {
+   "n": 18,
+   "win": 13,
+   "tie": 0,
+   "loss": 5
+  },
+  "flag_capture": true,
+  "last_attacker": 1,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "search_openbook",
+  "game_id": "p0014_A",
+  "pair_id": 14,
+  "color": 0,
+  "outcome": -1,
+  "plies": 546,
+  "start_my": 142.0,
+  "final_my": 18.0,
+  "final_opp": 38.5,
+  "final_diff": -20.5,
+  "best_diff": 10.5,
+  "best_ply": 55,
+  "worst_diff": -20.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 1,
+   "own_attack_visible": 1,
+   "opponent_attack": 5
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 30,
+   "win": 16,
+   "tie": 6,
+   "loss": 8
+  },
+  "attack_theirs": {
+   "n": 22,
+   "win": 16,
+   "tie": 3,
+   "loss": 3
+  },
+  "flag_capture": false,
+  "last_attacker": 7,
+  "last_attack_hidden": false
+ },
+ {
+  "agent": "search_openbook",
+  "game_id": "p0014_B",
+  "pair_id": 14,
+  "color": 1,
+  "outcome": -1,
+  "plies": 511,
+  "start_my": 142.0,
+  "final_my": 39.5,
+  "final_opp": 60.0,
+  "final_diff": -20.5,
+  "best_diff": 1.5,
+  "best_ply": 52,
+  "worst_diff": -33.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 0,
+   "own_attack_visible": 2,
+   "opponent_attack": 3
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 18,
+   "win": 7,
+   "tie": 6,
+   "loss": 5
+  },
+  "attack_theirs": {
+   "n": 29,
+   "win": 18,
+   "tie": 1,
+   "loss": 10
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "search_openbook",
+  "game_id": "p0015_A",
+  "pair_id": 15,
+  "color": 0,
+  "outcome": -1,
+  "plies": 1124,
+  "start_my": 142.0,
+  "final_my": 18.0,
+  "final_opp": 58.0,
+  "final_diff": -40.0,
+  "best_diff": 12.5,
+  "best_ply": 99,
+  "worst_diff": -40.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 0,
+   "own_attack_visible": 3,
+   "opponent_attack": 3
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 18,
+   "win": 9,
+   "tie": 4,
+   "loss": 5
+  },
+  "attack_theirs": {
+   "n": 37,
+   "win": 26,
+   "tie": 1,
+   "loss": 10
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "search_openbook",
+  "game_id": "p0015_B",
+  "pair_id": 15,
+  "color": 1,
+  "outcome": -1,
+  "plies": 613,
+  "start_my": 142.0,
+  "final_my": 20.5,
+  "final_opp": 48.0,
+  "final_diff": -27.5,
+  "best_diff": 11.5,
+  "best_ply": 53,
+  "worst_diff": -27.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 2,
+   "own_attack_visible": 2,
+   "opponent_attack": 3
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 24,
+   "win": 10,
+   "tie": 7,
+   "loss": 7
+  },
+  "attack_theirs": {
+   "n": 27,
+   "win": 18,
+   "tie": 1,
+   "loss": 8
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "search_openbook",
+  "game_id": "p0016_A",
+  "pair_id": 16,
+  "color": 0,
+  "outcome": -1,
+  "plies": 300,
+  "start_my": 142.0,
+  "final_my": 21.5,
+  "final_opp": 34.0,
+  "final_diff": -12.5,
+  "best_diff": 36.0,
+  "best_ply": 83,
+  "worst_diff": -12.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 1,
+   "own_attack_visible": 2,
+   "opponent_attack": 4
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 32,
+   "win": 20,
+   "tie": 4,
+   "loss": 8
+  },
+  "attack_theirs": {
+   "n": 22,
+   "win": 18,
+   "tie": 2,
+   "loss": 2
+  },
+  "flag_capture": false,
+  "last_attacker": 6,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "search_openbook",
+  "game_id": "p0016_B",
+  "pair_id": 16,
+  "color": 1,
+  "outcome": -1,
+  "plies": 301,
+  "start_my": 142.0,
+  "final_my": 21.5,
+  "final_opp": 52.5,
+  "final_diff": -31.0,
+  "best_diff": 37.0,
+  "best_ply": 73,
+  "worst_diff": -31.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 2,
+   "own_attack_visible": 1,
+   "opponent_attack": 4
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 27,
+   "win": 16,
+   "tie": 3,
+   "loss": 8
+  },
+  "attack_theirs": {
+   "n": 26,
+   "win": 20,
+   "tie": 1,
+   "loss": 5
+  },
+  "flag_capture": false,
+  "last_attacker": 8,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "search_openbook",
+  "game_id": "p0017_A",
+  "pair_id": 17,
+  "color": 0,
+  "outcome": -1,
+  "plies": 294,
+  "start_my": 142.0,
+  "final_my": 94.5,
+  "final_opp": 46.5,
+  "final_diff": 48.0,
+  "best_diff": 51.0,
+  "best_ply": 280,
+  "worst_diff": -6.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 0,
+   "own_attack_visible": 0,
+   "opponent_attack": 0
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 29,
+   "win": 24,
+   "tie": 1,
+   "loss": 4
+  },
+  "attack_theirs": {
+   "n": 19,
+   "win": 14,
+   "tie": 0,
+   "loss": 5
+  },
+  "flag_capture": true,
+  "last_attacker": 5,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "search_openbook",
+  "game_id": "p0017_B",
+  "pair_id": 17,
+  "color": 1,
+  "outcome": 1,
+  "plies": 303,
+  "start_my": 142.0,
+  "final_my": 89.0,
+  "final_opp": 12.0,
+  "final_diff": 77.0,
+  "best_diff": 77.0,
+  "best_ply": 303,
+  "worst_diff": -9.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 2,
+   "own_attack_visible": 0,
+   "opponent_attack": 0
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 36,
+   "win": 29,
+   "tie": 2,
+   "loss": 5
+  },
+  "attack_theirs": {
+   "n": 13,
+   "win": 9,
+   "tie": 0,
+   "loss": 4
+  },
+  "flag_capture": false,
+  "last_attacker": 9,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "search_openbook",
+  "game_id": "p0018_A",
+  "pair_id": 18,
+  "color": 0,
+  "outcome": -1,
+  "plies": 440,
+  "start_my": 142.0,
+  "final_my": 20.0,
+  "final_opp": 35.0,
+  "final_diff": -15.0,
+  "best_diff": 26.5,
+  "best_ply": 101,
+  "worst_diff": -15.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 1,
+   "own_attack_visible": 2,
+   "opponent_attack": 4
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 32,
+   "win": 21,
+   "tie": 5,
+   "loss": 6
+  },
+  "attack_theirs": {
+   "n": 28,
+   "win": 23,
+   "tie": 0,
+   "loss": 5
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "search_openbook",
+  "game_id": "p0018_B",
+  "pair_id": 18,
+  "color": 1,
+  "outcome": -1,
+  "plies": 481,
+  "start_my": 142.0,
+  "final_my": 18.0,
+  "final_opp": 28.0,
+  "final_diff": -10.0,
+  "best_diff": 18.0,
+  "best_ply": 142,
+  "worst_diff": -21.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 1,
+   "own_attack_visible": 2,
+   "opponent_attack": 4
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 32,
+   "win": 20,
+   "tie": 4,
+   "loss": 8
+  },
+  "attack_theirs": {
+   "n": 26,
+   "win": 19,
+   "tie": 2,
+   "loss": 5
+  },
+  "flag_capture": false,
+  "last_attacker": 6,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "search_openbook",
+  "game_id": "p0019_A",
+  "pair_id": 19,
+  "color": 0,
+  "outcome": 1,
+  "plies": 284,
+  "start_my": 142.0,
+  "final_my": 87.0,
+  "final_opp": 9.0,
+  "final_diff": 78.0,
+  "best_diff": 78.0,
+  "best_ply": 284,
+  "worst_diff": -1.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 1,
+   "own_attack_visible": 3,
+   "opponent_attack": 1
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 33,
+   "win": 27,
+   "tie": 4,
+   "loss": 2
+  },
+  "attack_theirs": {
+   "n": 11,
+   "win": 6,
+   "tie": 1,
+   "loss": 4
+  },
+  "flag_capture": false,
+  "last_attacker": 6,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "search_openbook",
+  "game_id": "p0019_B",
+  "pair_id": 19,
+  "color": 1,
+  "outcome": -1,
+  "plies": 765,
+  "start_my": 142.0,
+  "final_my": 18.0,
+  "final_opp": 56.5,
+  "final_diff": -38.5,
+  "best_diff": 25.5,
+  "best_ply": 80,
+  "worst_diff": -38.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 0,
+   "own_attack_visible": 3,
+   "opponent_attack": 4
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 23,
+   "win": 14,
+   "tie": 5,
+   "loss": 4
+  },
+  "attack_theirs": {
+   "n": 31,
+   "win": 24,
+   "tie": 0,
+   "loss": 7
+  },
+  "flag_capture": false,
+  "last_attacker": 8,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_generic",
+  "game_id": "p0000_A",
+  "pair_id": 0,
+  "color": 0,
+  "outcome": -1,
+  "plies": 342,
+  "start_my": 142.0,
+  "final_my": 37.5,
+  "final_opp": 89.0,
+  "final_diff": -51.5,
+  "best_diff": 6.0,
+  "best_ply": 39,
+  "worst_diff": -51.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 1,
+   "own_attack_visible": 0,
+   "opponent_attack": 5
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 26,
+   "win": 14,
+   "tie": 2,
+   "loss": 10
+  },
+  "attack_theirs": {
+   "n": 20,
+   "win": 17,
+   "tie": 0,
+   "loss": 3
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_generic",
+  "game_id": "p0000_B",
+  "pair_id": 0,
+  "color": 1,
+  "outcome": -1,
+  "plies": 615,
+  "start_my": 142.0,
+  "final_my": 15.0,
+  "final_opp": 59.0,
+  "final_diff": -44.0,
+  "best_diff": 0.0,
+  "best_ply": 0,
+  "worst_diff": -44.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 4,
+   "own_attack_visible": 0,
+   "opponent_attack": 3
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 30,
+   "win": 9,
+   "tie": 5,
+   "loss": 16
+  },
+  "attack_theirs": {
+   "n": 24,
+   "win": 12,
+   "tie": 1,
+   "loss": 11
+  },
+  "flag_capture": false,
+  "last_attacker": 8,
+  "last_attack_hidden": false
+ },
+ {
+  "agent": "v1_generic",
+  "game_id": "p0001_A",
+  "pair_id": 1,
+  "color": 0,
+  "outcome": -1,
+  "plies": 332,
+  "start_my": 142.0,
+  "final_my": 40.0,
+  "final_opp": 84.5,
+  "final_diff": -44.5,
+  "best_diff": 5.0,
+  "best_ply": 27,
+  "worst_diff": -44.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 3,
+   "own_attack_visible": 0,
+   "opponent_attack": 2
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 23,
+   "win": 9,
+   "tie": 4,
+   "loss": 10
+  },
+  "attack_theirs": {
+   "n": 21,
+   "win": 15,
+   "tie": 0,
+   "loss": 6
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_generic",
+  "game_id": "p0001_B",
+  "pair_id": 1,
+  "color": 1,
+  "outcome": -1,
+  "plies": 263,
+  "start_my": 142.0,
+  "final_my": 47.0,
+  "final_opp": 83.5,
+  "final_diff": -36.5,
+  "best_diff": 4.5,
+  "best_ply": 12,
+  "worst_diff": -36.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 1,
+   "own_attack_visible": 1,
+   "opponent_attack": 3
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 22,
+   "win": 10,
+   "tie": 4,
+   "loss": 8
+  },
+  "attack_theirs": {
+   "n": 19,
+   "win": 15,
+   "tie": 0,
+   "loss": 4
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_generic",
+  "game_id": "p0002_A",
+  "pair_id": 2,
+  "color": 0,
+  "outcome": -1,
+  "plies": 828,
+  "start_my": 142.0,
+  "final_my": 32.0,
+  "final_opp": 65.0,
+  "final_diff": -33.0,
+  "best_diff": 15.0,
+  "best_ply": 103,
+  "worst_diff": -33.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 3,
+   "own_attack_visible": 0,
+   "opponent_attack": 1
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 30,
+   "win": 16,
+   "tie": 1,
+   "loss": 13
+  },
+  "attack_theirs": {
+   "n": 27,
+   "win": 19,
+   "tie": 0,
+   "loss": 8
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_generic",
+  "game_id": "p0002_B",
+  "pair_id": 2,
+  "color": 1,
+  "outcome": -1,
+  "plies": 389,
+  "start_my": 142.0,
+  "final_my": 18.0,
+  "final_opp": 63.5,
+  "final_diff": -45.5,
+  "best_diff": 8.0,
+  "best_ply": 50,
+  "worst_diff": -54.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 3,
+   "own_attack_visible": 0,
+   "opponent_attack": 4
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 33,
+   "win": 16,
+   "tie": 0,
+   "loss": 17
+  },
+  "attack_theirs": {
+   "n": 23,
+   "win": 16,
+   "tie": 0,
+   "loss": 7
+  },
+  "flag_capture": false,
+  "last_attacker": 9,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_generic",
+  "game_id": "p0003_A",
+  "pair_id": 3,
+  "color": 0,
+  "outcome": -1,
+  "plies": 306,
+  "start_my": 142.0,
+  "final_my": 18.0,
+  "final_opp": 53.0,
+  "final_diff": -35.0,
+  "best_diff": 20.0,
+  "best_ply": 68,
+  "worst_diff": -35.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 1,
+   "own_attack_visible": 3,
+   "opponent_attack": 3
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 26,
+   "win": 11,
+   "tie": 5,
+   "loss": 10
+  },
+  "attack_theirs": {
+   "n": 26,
+   "win": 17,
+   "tie": 1,
+   "loss": 8
+  },
+  "flag_capture": false,
+  "last_attacker": 8,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_generic",
+  "game_id": "p0003_B",
+  "pair_id": 3,
+  "color": 1,
+  "outcome": -1,
+  "plies": 468,
+  "start_my": 142.0,
+  "final_my": 15.0,
+  "final_opp": 61.0,
+  "final_diff": -46.0,
+  "best_diff": 11.0,
+  "best_ply": 84,
+  "worst_diff": -47.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 2,
+   "own_attack_visible": 1,
+   "opponent_attack": 4
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 32,
+   "win": 17,
+   "tie": 3,
+   "loss": 12
+  },
+  "attack_theirs": {
+   "n": 24,
+   "win": 18,
+   "tie": 1,
+   "loss": 5
+  },
+  "flag_capture": false,
+  "last_attacker": 6,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_generic",
+  "game_id": "p0004_A",
+  "pair_id": 4,
+  "color": 0,
+  "outcome": -1,
+  "plies": 344,
+  "start_my": 142.0,
+  "final_my": 12.0,
+  "final_opp": 73.5,
+  "final_diff": -61.5,
+  "best_diff": 14.0,
+  "best_ply": 69,
+  "worst_diff": -61.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 5,
+   "own_attack_visible": 0,
+   "opponent_attack": 1
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 31,
+   "win": 14,
+   "tie": 3,
+   "loss": 14
+  },
+  "attack_theirs": {
+   "n": 25,
+   "win": 20,
+   "tie": 0,
+   "loss": 5
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_generic",
+  "game_id": "p0004_B",
+  "pair_id": 4,
+  "color": 1,
+  "outcome": -1,
+  "plies": 372,
+  "start_my": 142.0,
+  "final_my": 18.0,
+  "final_opp": 58.0,
+  "final_diff": -40.0,
+  "best_diff": 26.0,
+  "best_ply": 58,
+  "worst_diff": -41.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 4,
+   "own_attack_visible": 1,
+   "opponent_attack": 2
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 30,
+   "win": 14,
+   "tie": 4,
+   "loss": 12
+  },
+  "attack_theirs": {
+   "n": 25,
+   "win": 17,
+   "tie": 0,
+   "loss": 8
+  },
+  "flag_capture": false,
+  "last_attacker": 6,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_generic",
+  "game_id": "p0005_A",
+  "pair_id": 5,
+  "color": 0,
+  "outcome": -1,
+  "plies": 232,
+  "start_my": 142.0,
+  "final_my": 37.5,
+  "final_opp": 71.0,
+  "final_diff": -33.5,
+  "best_diff": 9.0,
+  "best_ply": 105,
+  "worst_diff": -33.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 2,
+   "own_attack_visible": 2,
+   "opponent_attack": 2
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 25,
+   "win": 13,
+   "tie": 5,
+   "loss": 7
+  },
+  "attack_theirs": {
+   "n": 20,
+   "win": 18,
+   "tie": 0,
+   "loss": 2
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_generic",
+  "game_id": "p0005_B",
+  "pair_id": 5,
+  "color": 1,
+  "outcome": -1,
+  "plies": 297,
+  "start_my": 142.0,
+  "final_my": 47.0,
+  "final_opp": 72.5,
+  "final_diff": -25.5,
+  "best_diff": 0.0,
+  "best_ply": 0,
+  "worst_diff": -28.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 3,
+   "own_attack_visible": 1,
+   "opponent_attack": 2
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 25,
+   "win": 10,
+   "tie": 6,
+   "loss": 9
+  },
+  "attack_theirs": {
+   "n": 16,
+   "win": 11,
+   "tie": 0,
+   "loss": 5
+  },
+  "flag_capture": true,
+  "last_attacker": 3,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_generic",
+  "game_id": "p0006_A",
+  "pair_id": 6,
+  "color": 0,
+  "outcome": -1,
+  "plies": 416,
+  "start_my": 142.0,
+  "final_my": 18.0,
+  "final_opp": 70.0,
+  "final_diff": -52.0,
+  "best_diff": 8.5,
+  "best_ply": 87,
+  "worst_diff": -52.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 1,
+   "own_attack_visible": 0,
+   "opponent_attack": 6
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 26,
+   "win": 14,
+   "tie": 2,
+   "loss": 10
+  },
+  "attack_theirs": {
+   "n": 30,
+   "win": 21,
+   "tie": 0,
+   "loss": 9
+  },
+  "flag_capture": false,
+  "last_attacker": 8,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_generic",
+  "game_id": "p0006_B",
+  "pair_id": 6,
+  "color": 1,
+  "outcome": -1,
+  "plies": 207,
+  "start_my": 142.0,
+  "final_my": 61.5,
+  "final_opp": 83.5,
+  "final_diff": -22.0,
+  "best_diff": 13.0,
+  "best_ply": 38,
+  "worst_diff": -22.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 2,
+   "own_attack_visible": 1,
+   "opponent_attack": 2
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 25,
+   "win": 14,
+   "tie": 2,
+   "loss": 9
+  },
+  "attack_theirs": {
+   "n": 17,
+   "win": 13,
+   "tie": 0,
+   "loss": 4
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_generic",
+  "game_id": "p0007_A",
+  "pair_id": 7,
+  "color": 0,
+  "outcome": -1,
+  "plies": 538,
+  "start_my": 142.0,
+  "final_my": 18.0,
+  "final_opp": 52.0,
+  "final_diff": -34.0,
+  "best_diff": 5.0,
+  "best_ply": 33,
+  "worst_diff": -39.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 2,
+   "own_attack_visible": 0,
+   "opponent_attack": 5
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 31,
+   "win": 12,
+   "tie": 5,
+   "loss": 14
+  },
+  "attack_theirs": {
+   "n": 23,
+   "win": 12,
+   "tie": 2,
+   "loss": 9
+  },
+  "flag_capture": false,
+  "last_attacker": 9,
+  "last_attack_hidden": false
+ },
+ {
+  "agent": "v1_generic",
+  "game_id": "p0007_B",
+  "pair_id": 7,
+  "color": 1,
+  "outcome": -1,
+  "plies": 363,
+  "start_my": 142.0,
+  "final_my": 18.0,
+  "final_opp": 53.0,
+  "final_diff": -35.0,
+  "best_diff": 9.5,
+  "best_ply": 112,
+  "worst_diff": -35.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 4,
+   "own_attack_visible": 1,
+   "opponent_attack": 2
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 34,
+   "win": 18,
+   "tie": 6,
+   "loss": 10
+  },
+  "attack_theirs": {
+   "n": 20,
+   "win": 17,
+   "tie": 0,
+   "loss": 3
+  },
+  "flag_capture": false,
+  "last_attacker": 7,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_generic",
+  "game_id": "p0008_A",
+  "pair_id": 8,
+  "color": 0,
+  "outcome": -1,
+  "plies": 376,
+  "start_my": 142.0,
+  "final_my": 18.0,
+  "final_opp": 57.5,
+  "final_diff": -39.5,
+  "best_diff": 4.0,
+  "best_ply": 31,
+  "worst_diff": -39.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 2,
+   "own_attack_visible": 3,
+   "opponent_attack": 2
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 29,
+   "win": 10,
+   "tie": 5,
+   "loss": 14
+  },
+  "attack_theirs": {
+   "n": 22,
+   "win": 13,
+   "tie": 1,
+   "loss": 8
+  },
+  "flag_capture": false,
+  "last_attacker": 7,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_generic",
+  "game_id": "p0008_B",
+  "pair_id": 8,
+  "color": 1,
+  "outcome": -1,
+  "plies": 481,
+  "start_my": 142.0,
+  "final_my": 18.0,
+  "final_opp": 60.0,
+  "final_diff": -42.0,
+  "best_diff": 1.5,
+  "best_ply": 24,
+  "worst_diff": -42.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 1,
+   "own_attack_visible": 2,
+   "opponent_attack": 4
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 33,
+   "win": 12,
+   "tie": 6,
+   "loss": 15
+  },
+  "attack_theirs": {
+   "n": 18,
+   "win": 12,
+   "tie": 0,
+   "loss": 6
+  },
+  "flag_capture": false,
+  "last_attacker": 9,
+  "last_attack_hidden": false
+ },
+ {
+  "agent": "v1_generic",
+  "game_id": "p0009_A",
+  "pair_id": 9,
+  "color": 0,
+  "outcome": -1,
+  "plies": 124,
+  "start_my": 142.0,
+  "final_my": 94.5,
+  "final_opp": 108.0,
+  "final_diff": -13.5,
+  "best_diff": 7.0,
+  "best_ply": 85,
+  "worst_diff": -13.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 0,
+   "own_attack_visible": 1,
+   "opponent_attack": 2
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 16,
+   "win": 10,
+   "tie": 1,
+   "loss": 5
+  },
+  "attack_theirs": {
+   "n": 7,
+   "win": 6,
+   "tie": 0,
+   "loss": 1
+  },
+  "flag_capture": true,
+  "last_attacker": 6,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_generic",
+  "game_id": "p0009_B",
+  "pair_id": 9,
+  "color": 1,
+  "outcome": -1,
+  "plies": 333,
+  "start_my": 142.0,
+  "final_my": 18.0,
+  "final_opp": 54.0,
+  "final_diff": -36.0,
+  "best_diff": 10.5,
+  "best_ply": 38,
+  "worst_diff": -36.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 2,
+   "own_attack_visible": 1,
+   "opponent_attack": 4
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 32,
+   "win": 15,
+   "tie": 5,
+   "loss": 12
+  },
+  "attack_theirs": {
+   "n": 20,
+   "win": 16,
+   "tie": 0,
+   "loss": 4
+  },
+  "flag_capture": false,
+  "last_attacker": 4,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_generic",
+  "game_id": "p0010_A",
+  "pair_id": 10,
+  "color": 0,
+  "outcome": 1,
+  "plies": 109,
+  "start_my": 142.0,
+  "final_my": 115.5,
+  "final_opp": 106.0,
+  "final_diff": 9.5,
+  "best_diff": 9.5,
+  "best_ply": 107,
+  "worst_diff": -4.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 0,
+   "own_attack_visible": 0,
+   "opponent_attack": 0
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 17,
+   "win": 9,
+   "tie": 3,
+   "loss": 5
+  },
+  "attack_theirs": {
+   "n": 4,
+   "win": 3,
+   "tie": 0,
+   "loss": 1
+  },
+  "flag_capture": true,
+  "last_attacker": 7,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_generic",
+  "game_id": "p0010_B",
+  "pair_id": 10,
+  "color": 1,
+  "outcome": -1,
+  "plies": 455,
+  "start_my": 142.0,
+  "final_my": 18.0,
+  "final_opp": 49.0,
+  "final_diff": -31.0,
+  "best_diff": 7.0,
+  "best_ply": 21,
+  "worst_diff": -36.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 2,
+   "own_attack_visible": 1,
+   "opponent_attack": 4
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 34,
+   "win": 17,
+   "tie": 2,
+   "loss": 15
+  },
+  "attack_theirs": {
+   "n": 25,
+   "win": 15,
+   "tie": 1,
+   "loss": 9
+  },
+  "flag_capture": false,
+  "last_attacker": 8,
+  "last_attack_hidden": false
+ },
+ {
+  "agent": "v1_generic",
+  "game_id": "p0011_A",
+  "pair_id": 11,
+  "color": 0,
+  "outcome": -1,
+  "plies": 220,
+  "start_my": 142.0,
+  "final_my": 35.5,
+  "final_opp": 60.5,
+  "final_diff": -25.0,
+  "best_diff": 5.5,
+  "best_ply": 31,
+  "worst_diff": -32.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 3,
+   "own_attack_visible": 2,
+   "opponent_attack": 2
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 28,
+   "win": 13,
+   "tie": 4,
+   "loss": 11
+  },
+  "attack_theirs": {
+   "n": 18,
+   "win": 12,
+   "tie": 2,
+   "loss": 4
+  },
+  "flag_capture": true,
+  "last_attacker": 5,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_generic",
+  "game_id": "p0011_B",
+  "pair_id": 11,
+  "color": 1,
+  "outcome": -1,
+  "plies": 233,
+  "start_my": 142.0,
+  "final_my": 46.0,
+  "final_opp": 74.5,
+  "final_diff": -28.5,
+  "best_diff": 5.0,
+  "best_ply": 34,
+  "worst_diff": -29.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 3,
+   "own_attack_visible": 2,
+   "opponent_attack": 1
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 31,
+   "win": 17,
+   "tie": 2,
+   "loss": 12
+  },
+  "attack_theirs": {
+   "n": 16,
+   "win": 13,
+   "tie": 0,
+   "loss": 3
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_generic",
+  "game_id": "p0012_A",
+  "pair_id": 12,
+  "color": 0,
+  "outcome": -1,
+  "plies": 366,
+  "start_my": 142.0,
+  "final_my": 27.0,
+  "final_opp": 54.0,
+  "final_diff": -27.0,
+  "best_diff": 23.5,
+  "best_ply": 47,
+  "worst_diff": -27.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 4,
+   "own_attack_visible": 0,
+   "opponent_attack": 1
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 30,
+   "win": 18,
+   "tie": 1,
+   "loss": 11
+  },
+  "attack_theirs": {
+   "n": 27,
+   "win": 19,
+   "tie": 2,
+   "loss": 6
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_generic",
+  "game_id": "p0012_B",
+  "pair_id": 12,
+  "color": 1,
+  "outcome": -1,
+  "plies": 325,
+  "start_my": 142.0,
+  "final_my": 17.5,
+  "final_opp": 67.5,
+  "final_diff": -50.0,
+  "best_diff": 7.5,
+  "best_ply": 48,
+  "worst_diff": -50.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 3,
+   "own_attack_visible": 1,
+   "opponent_attack": 2
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 29,
+   "win": 13,
+   "tie": 5,
+   "loss": 11
+  },
+  "attack_theirs": {
+   "n": 24,
+   "win": 19,
+   "tie": 0,
+   "loss": 5
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_generic",
+  "game_id": "p0013_A",
+  "pair_id": 13,
+  "color": 0,
+  "outcome": -1,
+  "plies": 302,
+  "start_my": 142.0,
+  "final_my": 18.0,
+  "final_opp": 54.5,
+  "final_diff": -36.5,
+  "best_diff": 9.5,
+  "best_ply": 193,
+  "worst_diff": -36.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 6,
+   "own_attack_visible": 1,
+   "opponent_attack": 0
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 35,
+   "win": 14,
+   "tie": 8,
+   "loss": 13
+  },
+  "attack_theirs": {
+   "n": 15,
+   "win": 12,
+   "tie": 0,
+   "loss": 3
+  },
+  "flag_capture": false,
+  "last_attacker": 9,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_generic",
+  "game_id": "p0013_B",
+  "pair_id": 13,
+  "color": 1,
+  "outcome": -1,
+  "plies": 385,
+  "start_my": 142.0,
+  "final_my": 33.5,
+  "final_opp": 60.0,
+  "final_diff": -26.5,
+  "best_diff": 6.0,
+  "best_ply": 58,
+  "worst_diff": -29.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 1,
+   "own_attack_visible": 1,
+   "opponent_attack": 3
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 26,
+   "win": 11,
+   "tie": 5,
+   "loss": 10
+  },
+  "attack_theirs": {
+   "n": 23,
+   "win": 15,
+   "tie": 2,
+   "loss": 6
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_generic",
+  "game_id": "p0014_A",
+  "pair_id": 14,
+  "color": 0,
+  "outcome": -1,
+  "plies": 334,
+  "start_my": 142.0,
+  "final_my": 18.0,
+  "final_opp": 53.0,
+  "final_diff": -35.0,
+  "best_diff": 8.5,
+  "best_ply": 37,
+  "worst_diff": -35.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 5,
+   "own_attack_visible": 0,
+   "opponent_attack": 2
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 31,
+   "win": 13,
+   "tie": 7,
+   "loss": 11
+  },
+  "attack_theirs": {
+   "n": 19,
+   "win": 13,
+   "tie": 2,
+   "loss": 4
+  },
+  "flag_capture": false,
+  "last_attacker": 8,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_generic",
+  "game_id": "p0014_B",
+  "pair_id": 14,
+  "color": 1,
+  "outcome": -1,
+  "plies": 305,
+  "start_my": 142.0,
+  "final_my": 18.0,
+  "final_opp": 50.5,
+  "final_diff": -32.5,
+  "best_diff": 2.5,
+  "best_ply": 88,
+  "worst_diff": -35.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 4,
+   "own_attack_visible": 1,
+   "opponent_attack": 2
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 33,
+   "win": 14,
+   "tie": 6,
+   "loss": 13
+  },
+  "attack_theirs": {
+   "n": 19,
+   "win": 13,
+   "tie": 1,
+   "loss": 5
+  },
+  "flag_capture": false,
+  "last_attacker": 7,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_generic",
+  "game_id": "p0015_A",
+  "pair_id": 15,
+  "color": 0,
+  "outcome": -1,
+  "plies": 458,
+  "start_my": 142.0,
+  "final_my": 18.0,
+  "final_opp": 76.5,
+  "final_diff": -58.5,
+  "best_diff": 5.5,
+  "best_ply": 65,
+  "worst_diff": -58.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 2,
+   "own_attack_visible": 0,
+   "opponent_attack": 5
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 31,
+   "win": 13,
+   "tie": 2,
+   "loss": 16
+  },
+  "attack_theirs": {
+   "n": 23,
+   "win": 15,
+   "tie": 0,
+   "loss": 8
+  },
+  "flag_capture": false,
+  "last_attacker": 9,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_generic",
+  "game_id": "p0015_B",
+  "pair_id": 15,
+  "color": 1,
+  "outcome": -1,
+  "plies": 389,
+  "start_my": 142.0,
+  "final_my": 22.5,
+  "final_opp": 84.0,
+  "final_diff": -61.5,
+  "best_diff": 7.5,
+  "best_ply": 33,
+  "worst_diff": -61.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 4,
+   "own_attack_visible": 0,
+   "opponent_attack": 1
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 20,
+   "win": 9,
+   "tie": 1,
+   "loss": 10
+  },
+  "attack_theirs": {
+   "n": 35,
+   "win": 24,
+   "tie": 0,
+   "loss": 11
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_generic",
+  "game_id": "p0016_A",
+  "pair_id": 16,
+  "color": 0,
+  "outcome": -1,
+  "plies": 284,
+  "start_my": 142.0,
+  "final_my": 45.5,
+  "final_opp": 80.5,
+  "final_diff": -35.0,
+  "best_diff": 11.5,
+  "best_ply": 57,
+  "worst_diff": -35.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 1,
+   "own_attack_visible": 0,
+   "opponent_attack": 4
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 27,
+   "win": 15,
+   "tie": 1,
+   "loss": 11
+  },
+  "attack_theirs": {
+   "n": 18,
+   "win": 15,
+   "tie": 0,
+   "loss": 3
+  },
+  "flag_capture": true,
+  "last_attacker": 8,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_generic",
+  "game_id": "p0016_B",
+  "pair_id": 16,
+  "color": 1,
+  "outcome": -1,
+  "plies": 293,
+  "start_my": 142.0,
+  "final_my": 35.5,
+  "final_opp": 59.0,
+  "final_diff": -23.5,
+  "best_diff": 25.0,
+  "best_ply": 83,
+  "worst_diff": -23.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 2,
+   "own_attack_visible": 2,
+   "opponent_attack": 2
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 26,
+   "win": 13,
+   "tie": 4,
+   "loss": 9
+  },
+  "attack_theirs": {
+   "n": 22,
+   "win": 16,
+   "tie": 0,
+   "loss": 6
+  },
+  "flag_capture": true,
+  "last_attacker": 6,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_generic",
+  "game_id": "p0017_A",
+  "pair_id": 17,
+  "color": 0,
+  "outcome": -1,
+  "plies": 359,
+  "start_my": 142.0,
+  "final_my": 15.0,
+  "final_opp": 47.0,
+  "final_diff": -32.0,
+  "best_diff": 12.0,
+  "best_ply": 67,
+  "worst_diff": -32.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 5,
+   "own_attack_visible": 0,
+   "opponent_attack": 2
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 33,
+   "win": 15,
+   "tie": 4,
+   "loss": 14
+  },
+  "attack_theirs": {
+   "n": 26,
+   "win": 16,
+   "tie": 0,
+   "loss": 10
+  },
+  "flag_capture": false,
+  "last_attacker": 6,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_generic",
+  "game_id": "p0017_B",
+  "pair_id": 17,
+  "color": 1,
+  "outcome": -1,
+  "plies": 389,
+  "start_my": 142.0,
+  "final_my": 21.5,
+  "final_opp": 48.0,
+  "final_diff": -26.5,
+  "best_diff": 15.5,
+  "best_ply": 80,
+  "worst_diff": -30.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 3,
+   "own_attack_visible": 0,
+   "opponent_attack": 4
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 34,
+   "win": 20,
+   "tie": 1,
+   "loss": 13
+  },
+  "attack_theirs": {
+   "n": 22,
+   "win": 16,
+   "tie": 2,
+   "loss": 4
+  },
+  "flag_capture": false,
+  "last_attacker": 8,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_generic",
+  "game_id": "p0018_A",
+  "pair_id": 18,
+  "color": 0,
+  "outcome": -1,
+  "plies": 280,
+  "start_my": 142.0,
+  "final_my": 43.0,
+  "final_opp": 73.0,
+  "final_diff": -30.0,
+  "best_diff": 7.5,
+  "best_ply": 35,
+  "worst_diff": -30.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 2,
+   "own_attack_visible": 0,
+   "opponent_attack": 3
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 30,
+   "win": 15,
+   "tie": 3,
+   "loss": 12
+  },
+  "attack_theirs": {
+   "n": 18,
+   "win": 14,
+   "tie": 0,
+   "loss": 4
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_generic",
+  "game_id": "p0018_B",
+  "pair_id": 18,
+  "color": 1,
+  "outcome": -1,
+  "plies": 507,
+  "start_my": 142.0,
+  "final_my": 18.0,
+  "final_opp": 41.5,
+  "final_diff": -23.5,
+  "best_diff": 16.5,
+  "best_ply": 92,
+  "worst_diff": -31.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 3,
+   "own_attack_visible": 1,
+   "opponent_attack": 3
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 37,
+   "win": 18,
+   "tie": 2,
+   "loss": 17
+  },
+  "attack_theirs": {
+   "n": 23,
+   "win": 13,
+   "tie": 1,
+   "loss": 9
+  },
+  "flag_capture": false,
+  "last_attacker": 6,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_generic",
+  "game_id": "p0019_A",
+  "pair_id": 19,
+  "color": 0,
+  "outcome": -1,
+  "plies": 316,
+  "start_my": 142.0,
+  "final_my": 45.5,
+  "final_opp": 74.5,
+  "final_diff": -29.0,
+  "best_diff": 11.0,
+  "best_ply": 69,
+  "worst_diff": -29.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 1,
+   "own_attack_visible": 0,
+   "opponent_attack": 4
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 25,
+   "win": 14,
+   "tie": 2,
+   "loss": 9
+  },
+  "attack_theirs": {
+   "n": 19,
+   "win": 14,
+   "tie": 2,
+   "loss": 3
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_generic",
+  "game_id": "p0019_B",
+  "pair_id": 19,
+  "color": 1,
+  "outcome": -1,
+  "plies": 221,
+  "start_my": 142.0,
+  "final_my": 57.5,
+  "final_opp": 78.5,
+  "final_diff": -21.0,
+  "best_diff": 9.5,
+  "best_ply": 38,
+  "worst_diff": -21.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 1,
+   "own_attack_visible": 1,
+   "opponent_attack": 2
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 23,
+   "win": 12,
+   "tie": 1,
+   "loss": 10
+  },
+  "attack_theirs": {
+   "n": 19,
+   "win": 13,
+   "tie": 0,
+   "loss": 6
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_openbook",
+  "game_id": "p0000_A",
+  "pair_id": 0,
+  "color": 0,
+  "outcome": -1,
+  "plies": 350,
+  "start_my": 142.0,
+  "final_my": 20.5,
+  "final_opp": 40.0,
+  "final_diff": -19.5,
+  "best_diff": 11.0,
+  "best_ply": 101,
+  "worst_diff": -24.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 0,
+   "own_attack_visible": 1,
+   "opponent_attack": 6
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 24,
+   "win": 18,
+   "tie": 2,
+   "loss": 4
+  },
+  "attack_theirs": {
+   "n": 30,
+   "win": 22,
+   "tie": 4,
+   "loss": 4
+  },
+  "flag_capture": false,
+  "last_attacker": 9,
+  "last_attack_hidden": false
+ },
+ {
+  "agent": "v1_openbook",
+  "game_id": "p0000_B",
+  "pair_id": 0,
+  "color": 1,
+  "outcome": -1,
+  "plies": 273,
+  "start_my": 142.0,
+  "final_my": 78.0,
+  "final_opp": 41.0,
+  "final_diff": 37.0,
+  "best_diff": 55.0,
+  "best_ply": 253,
+  "worst_diff": -3.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 0,
+   "own_attack_visible": 1,
+   "opponent_attack": 2
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 26,
+   "win": 22,
+   "tie": 3,
+   "loss": 1
+  },
+  "attack_theirs": {
+   "n": 18,
+   "win": 14,
+   "tie": 1,
+   "loss": 3
+  },
+  "flag_capture": true,
+  "last_attacker": 7,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_openbook",
+  "game_id": "p0001_A",
+  "pair_id": 1,
+  "color": 0,
+  "outcome": -1,
+  "plies": 618,
+  "start_my": 142.0,
+  "final_my": 22.0,
+  "final_opp": 45.0,
+  "final_diff": -23.0,
+  "best_diff": 16.0,
+  "best_ply": 137,
+  "worst_diff": -29.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 0,
+   "own_attack_visible": 3,
+   "opponent_attack": 4
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 22,
+   "win": 13,
+   "tie": 6,
+   "loss": 3
+  },
+  "attack_theirs": {
+   "n": 30,
+   "win": 23,
+   "tie": 0,
+   "loss": 7
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_openbook",
+  "game_id": "p0001_B",
+  "pair_id": 1,
+  "color": 1,
+  "outcome": 1,
+  "plies": 144,
+  "start_my": 142.0,
+  "final_my": 103.5,
+  "final_opp": 73.5,
+  "final_diff": 30.0,
+  "best_diff": 30.0,
+  "best_ply": 142,
+  "worst_diff": -5.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 0,
+   "own_attack_visible": 2,
+   "opponent_attack": 1
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 22,
+   "win": 17,
+   "tie": 3,
+   "loss": 2
+  },
+  "attack_theirs": {
+   "n": 6,
+   "win": 5,
+   "tie": 0,
+   "loss": 1
+  },
+  "flag_capture": true,
+  "last_attacker": 9,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_openbook",
+  "game_id": "p0002_A",
+  "pair_id": 2,
+  "color": 0,
+  "outcome": 1,
+  "plies": 173,
+  "start_my": 142.0,
+  "final_my": 100.0,
+  "final_opp": 35.5,
+  "final_diff": 64.5,
+  "best_diff": 64.5,
+  "best_ply": 171,
+  "worst_diff": -2.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 1,
+   "own_attack_visible": 0,
+   "opponent_attack": 0
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 24,
+   "win": 20,
+   "tie": 2,
+   "loss": 2
+  },
+  "attack_theirs": {
+   "n": 18,
+   "win": 10,
+   "tie": 1,
+   "loss": 7
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_openbook",
+  "game_id": "p0002_B",
+  "pair_id": 2,
+  "color": 1,
+  "outcome": -1,
+  "plies": 289,
+  "start_my": 142.0,
+  "final_my": 51.0,
+  "final_opp": 25.5,
+  "final_diff": 25.5,
+  "best_diff": 44.5,
+  "best_ply": 125,
+  "worst_diff": -4.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 0,
+   "own_attack_visible": 2,
+   "opponent_attack": 2
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 30,
+   "win": 19,
+   "tie": 5,
+   "loss": 6
+  },
+  "attack_theirs": {
+   "n": 22,
+   "win": 16,
+   "tie": 0,
+   "loss": 6
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_openbook",
+  "game_id": "p0003_A",
+  "pair_id": 3,
+  "color": 0,
+  "outcome": -1,
+  "plies": 248,
+  "start_my": 142.0,
+  "final_my": 51.5,
+  "final_opp": 57.5,
+  "final_diff": -6.0,
+  "best_diff": 13.0,
+  "best_ply": 157,
+  "worst_diff": -17.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 0,
+   "own_attack_visible": 0,
+   "opponent_attack": 3
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 25,
+   "win": 17,
+   "tie": 4,
+   "loss": 4
+  },
+  "attack_theirs": {
+   "n": 25,
+   "win": 20,
+   "tie": 1,
+   "loss": 4
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_openbook",
+  "game_id": "p0003_B",
+  "pair_id": 3,
+  "color": 1,
+  "outcome": -1,
+  "plies": 341,
+  "start_my": 142.0,
+  "final_my": 18.0,
+  "final_opp": 34.0,
+  "final_diff": -16.0,
+  "best_diff": 10.5,
+  "best_ply": 46,
+  "worst_diff": -34.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 1,
+   "own_attack_visible": 0,
+   "opponent_attack": 6
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 24,
+   "win": 20,
+   "tie": 2,
+   "loss": 2
+  },
+  "attack_theirs": {
+   "n": 34,
+   "win": 26,
+   "tie": 3,
+   "loss": 5
+  },
+  "flag_capture": false,
+  "last_attacker": 8,
+  "last_attack_hidden": false
+ },
+ {
+  "agent": "v1_openbook",
+  "game_id": "p0004_A",
+  "pair_id": 4,
+  "color": 0,
+  "outcome": -1,
+  "plies": 316,
+  "start_my": 142.0,
+  "final_my": 18.0,
+  "final_opp": 34.0,
+  "final_diff": -16.0,
+  "best_diff": 5.5,
+  "best_ply": 17,
+  "worst_diff": -32.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 1,
+   "own_attack_visible": 4,
+   "opponent_attack": 2
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 21,
+   "win": 12,
+   "tie": 7,
+   "loss": 2
+  },
+  "attack_theirs": {
+   "n": 29,
+   "win": 20,
+   "tie": 4,
+   "loss": 5
+  },
+  "flag_capture": false,
+  "last_attacker": 6,
+  "last_attack_hidden": false
+ },
+ {
+  "agent": "v1_openbook",
+  "game_id": "p0004_B",
+  "pair_id": 4,
+  "color": 1,
+  "outcome": -1,
+  "plies": 255,
+  "start_my": 142.0,
+  "final_my": 18.0,
+  "final_opp": 37.5,
+  "final_diff": -19.5,
+  "best_diff": 4.5,
+  "best_ply": 82,
+  "worst_diff": -33.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 0,
+   "own_attack_visible": 1,
+   "opponent_attack": 6
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 26,
+   "win": 16,
+   "tie": 7,
+   "loss": 3
+  },
+  "attack_theirs": {
+   "n": 28,
+   "win": 22,
+   "tie": 1,
+   "loss": 5
+  },
+  "flag_capture": false,
+  "last_attacker": 9,
+  "last_attack_hidden": false
+ },
+ {
+  "agent": "v1_openbook",
+  "game_id": "p0005_A",
+  "pair_id": 5,
+  "color": 0,
+  "outcome": 1,
+  "plies": 61,
+  "start_my": 142.0,
+  "final_my": 122.0,
+  "final_opp": 108.5,
+  "final_diff": 13.5,
+  "best_diff": 13.5,
+  "best_ply": 59,
+  "worst_diff": -5.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 0,
+   "own_attack_visible": 0,
+   "opponent_attack": 0
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 11,
+   "win": 9,
+   "tie": 1,
+   "loss": 1
+  },
+  "attack_theirs": {
+   "n": 8,
+   "win": 6,
+   "tie": 0,
+   "loss": 2
+  },
+  "flag_capture": true,
+  "last_attacker": 7,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_openbook",
+  "game_id": "p0005_B",
+  "pair_id": 5,
+  "color": 1,
+  "outcome": -1,
+  "plies": 261,
+  "start_my": 142.0,
+  "final_my": 55.0,
+  "final_opp": 77.0,
+  "final_diff": -22.0,
+  "best_diff": 11.0,
+  "best_ply": 56,
+  "worst_diff": -25.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 1,
+   "own_attack_visible": 1,
+   "opponent_attack": 3
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 18,
+   "win": 14,
+   "tie": 4,
+   "loss": 0
+  },
+  "attack_theirs": {
+   "n": 24,
+   "win": 22,
+   "tie": 0,
+   "loss": 2
+  },
+  "flag_capture": true,
+  "last_attacker": 3,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_openbook",
+  "game_id": "p0006_A",
+  "pair_id": 6,
+  "color": 0,
+  "outcome": -1,
+  "plies": 334,
+  "start_my": 142.0,
+  "final_my": 41.5,
+  "final_opp": 69.0,
+  "final_diff": -27.5,
+  "best_diff": 17.5,
+  "best_ply": 55,
+  "worst_diff": -27.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 0,
+   "own_attack_visible": 1,
+   "opponent_attack": 4
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 17,
+   "win": 15,
+   "tie": 1,
+   "loss": 1
+  },
+  "attack_theirs": {
+   "n": 34,
+   "win": 28,
+   "tie": 0,
+   "loss": 6
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_openbook",
+  "game_id": "p0006_B",
+  "pair_id": 6,
+  "color": 1,
+  "outcome": -1,
+  "plies": 361,
+  "start_my": 142.0,
+  "final_my": 18.0,
+  "final_opp": 37.0,
+  "final_diff": -19.0,
+  "best_diff": 26.5,
+  "best_ply": 78,
+  "worst_diff": -19.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 0,
+   "own_attack_visible": 4,
+   "opponent_attack": 3
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 25,
+   "win": 14,
+   "tie": 6,
+   "loss": 5
+  },
+  "attack_theirs": {
+   "n": 29,
+   "win": 21,
+   "tie": 1,
+   "loss": 7
+  },
+  "flag_capture": false,
+  "last_attacker": 6,
+  "last_attack_hidden": false
+ },
+ {
+  "agent": "v1_openbook",
+  "game_id": "p0007_A",
+  "pair_id": 7,
+  "color": 0,
+  "outcome": -1,
+  "plies": 336,
+  "start_my": 142.0,
+  "final_my": 25.0,
+  "final_opp": 59.0,
+  "final_diff": -34.0,
+  "best_diff": 15.5,
+  "best_ply": 45,
+  "worst_diff": -37.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 0,
+   "own_attack_visible": 0,
+   "opponent_attack": 7
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 24,
+   "win": 17,
+   "tie": 2,
+   "loss": 5
+  },
+  "attack_theirs": {
+   "n": 30,
+   "win": 24,
+   "tie": 0,
+   "loss": 6
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_openbook",
+  "game_id": "p0007_B",
+  "pair_id": 7,
+  "color": 1,
+  "outcome": 1,
+  "plies": 188,
+  "start_my": 142.0,
+  "final_my": 73.0,
+  "final_opp": 51.0,
+  "final_diff": 22.0,
+  "best_diff": 23.5,
+  "best_ply": 186,
+  "worst_diff": -7.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 1,
+   "own_attack_visible": 1,
+   "opponent_attack": 2
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 31,
+   "win": 23,
+   "tie": 4,
+   "loss": 4
+  },
+  "attack_theirs": {
+   "n": 11,
+   "win": 10,
+   "tie": 0,
+   "loss": 1
+  },
+  "flag_capture": true,
+  "last_attacker": 6,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_openbook",
+  "game_id": "p0008_A",
+  "pair_id": 8,
+  "color": 0,
+  "outcome": 1,
+  "plies": 153,
+  "start_my": 142.0,
+  "final_my": 98.0,
+  "final_opp": 66.0,
+  "final_diff": 32.0,
+  "best_diff": 34.5,
+  "best_ply": 99,
+  "worst_diff": -3.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 0,
+   "own_attack_visible": 1,
+   "opponent_attack": 1
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 18,
+   "win": 12,
+   "tie": 4,
+   "loss": 2
+  },
+  "attack_theirs": {
+   "n": 10,
+   "win": 4,
+   "tie": 2,
+   "loss": 4
+  },
+  "flag_capture": true,
+  "last_attacker": 9,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_openbook",
+  "game_id": "p0008_B",
+  "pair_id": 8,
+  "color": 1,
+  "outcome": 1,
+  "plies": 148,
+  "start_my": 142.0,
+  "final_my": 94.0,
+  "final_opp": 97.0,
+  "final_diff": -3.0,
+  "best_diff": 10.5,
+  "best_ply": 72,
+  "worst_diff": -11.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 0,
+   "own_attack_visible": 1,
+   "opponent_attack": 0
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 15,
+   "win": 7,
+   "tie": 6,
+   "loss": 2
+  },
+  "attack_theirs": {
+   "n": 10,
+   "win": 8,
+   "tie": 0,
+   "loss": 2
+  },
+  "flag_capture": true,
+  "last_attacker": 7,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_openbook",
+  "game_id": "p0009_A",
+  "pair_id": 9,
+  "color": 0,
+  "outcome": -1,
+  "plies": 364,
+  "start_my": 142.0,
+  "final_my": 28.5,
+  "final_opp": 61.5,
+  "final_diff": -33.0,
+  "best_diff": 12.5,
+  "best_ply": 35,
+  "worst_diff": -34.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 0,
+   "own_attack_visible": 2,
+   "opponent_attack": 4
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 21,
+   "win": 14,
+   "tie": 2,
+   "loss": 5
+  },
+  "attack_theirs": {
+   "n": 32,
+   "win": 25,
+   "tie": 0,
+   "loss": 7
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_openbook",
+  "game_id": "p0009_B",
+  "pair_id": 9,
+  "color": 1,
+  "outcome": -1,
+  "plies": 457,
+  "start_my": 142.0,
+  "final_my": 28.0,
+  "final_opp": 39.5,
+  "final_diff": -11.5,
+  "best_diff": 31.0,
+  "best_ply": 186,
+  "worst_diff": -23.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 1,
+   "own_attack_visible": 2,
+   "opponent_attack": 3
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 29,
+   "win": 19,
+   "tie": 5,
+   "loss": 5
+  },
+  "attack_theirs": {
+   "n": 27,
+   "win": 22,
+   "tie": 0,
+   "loss": 5
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_openbook",
+  "game_id": "p0010_A",
+  "pair_id": 10,
+  "color": 0,
+  "outcome": -1,
+  "plies": 364,
+  "start_my": 142.0,
+  "final_my": 18.0,
+  "final_opp": 69.5,
+  "final_diff": -51.5,
+  "best_diff": 10.0,
+  "best_ply": 107,
+  "worst_diff": -51.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 1,
+   "own_attack_visible": 1,
+   "opponent_attack": 5
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 21,
+   "win": 9,
+   "tie": 3,
+   "loss": 9
+  },
+  "attack_theirs": {
+   "n": 27,
+   "win": 17,
+   "tie": 4,
+   "loss": 6
+  },
+  "flag_capture": false,
+  "last_attacker": 5,
+  "last_attack_hidden": false
+ },
+ {
+  "agent": "v1_openbook",
+  "game_id": "p0010_B",
+  "pair_id": 10,
+  "color": 1,
+  "outcome": 1,
+  "plies": 98,
+  "start_my": 142.0,
+  "final_my": 124.5,
+  "final_opp": 94.0,
+  "final_diff": 30.5,
+  "best_diff": 30.5,
+  "best_ply": 96,
+  "worst_diff": -2.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 0,
+   "own_attack_visible": 0,
+   "opponent_attack": 1
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 16,
+   "win": 15,
+   "tie": 0,
+   "loss": 1
+  },
+  "attack_theirs": {
+   "n": 5,
+   "win": 4,
+   "tie": 0,
+   "loss": 1
+  },
+  "flag_capture": true,
+  "last_attacker": 5,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_openbook",
+  "game_id": "p0011_A",
+  "pair_id": 11,
+  "color": 0,
+  "outcome": 1,
+  "plies": 273,
+  "start_my": 142.0,
+  "final_my": 40.0,
+  "final_opp": 23.5,
+  "final_diff": 16.5,
+  "best_diff": 21.0,
+  "best_ply": 225,
+  "worst_diff": -5.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 1,
+   "own_attack_visible": 1,
+   "opponent_attack": 3
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 36,
+   "win": 29,
+   "tie": 5,
+   "loss": 2
+  },
+  "attack_theirs": {
+   "n": 23,
+   "win": 22,
+   "tie": 0,
+   "loss": 1
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_openbook",
+  "game_id": "p0011_B",
+  "pair_id": 11,
+  "color": 1,
+  "outcome": 1,
+  "plies": 140,
+  "start_my": 142.0,
+  "final_my": 100.0,
+  "final_opp": 92.0,
+  "final_diff": 8.0,
+  "best_diff": 9.0,
+  "best_ply": 114,
+  "worst_diff": -8.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 0,
+   "own_attack_visible": 0,
+   "opponent_attack": 1
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 17,
+   "win": 12,
+   "tie": 3,
+   "loss": 2
+  },
+  "attack_theirs": {
+   "n": 11,
+   "win": 8,
+   "tie": 1,
+   "loss": 2
+  },
+  "flag_capture": true,
+  "last_attacker": 7,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_openbook",
+  "game_id": "p0012_A",
+  "pair_id": 12,
+  "color": 0,
+  "outcome": -1,
+  "plies": 560,
+  "start_my": 142.0,
+  "final_my": 15.0,
+  "final_opp": 43.5,
+  "final_diff": -28.5,
+  "best_diff": 4.0,
+  "best_ply": 25,
+  "worst_diff": -44.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 0,
+   "own_attack_visible": 1,
+   "opponent_attack": 6
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 23,
+   "win": 12,
+   "tie": 2,
+   "loss": 9
+  },
+  "attack_theirs": {
+   "n": 36,
+   "win": 21,
+   "tie": 2,
+   "loss": 13
+  },
+  "flag_capture": false,
+  "last_attacker": 8,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_openbook",
+  "game_id": "p0012_B",
+  "pair_id": 12,
+  "color": 1,
+  "outcome": 1,
+  "plies": 42,
+  "start_my": 142.0,
+  "final_my": 123.0,
+  "final_opp": 115.5,
+  "final_diff": 7.5,
+  "best_diff": 7.5,
+  "best_ply": 40,
+  "worst_diff": -3.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 0,
+   "own_attack_visible": 0,
+   "opponent_attack": 0
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 10,
+   "win": 6,
+   "tie": 2,
+   "loss": 2
+  },
+  "attack_theirs": {
+   "n": 2,
+   "win": 2,
+   "tie": 0,
+   "loss": 0
+  },
+  "flag_capture": true,
+  "last_attacker": 7,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_openbook",
+  "game_id": "p0013_A",
+  "pair_id": 13,
+  "color": 0,
+  "outcome": -1,
+  "plies": 218,
+  "start_my": 142.0,
+  "final_my": 42.0,
+  "final_opp": 61.0,
+  "final_diff": -19.0,
+  "best_diff": 8.5,
+  "best_ply": 69,
+  "worst_diff": -19.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 2,
+   "own_attack_visible": 1,
+   "opponent_attack": 3
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 22,
+   "win": 11,
+   "tie": 6,
+   "loss": 5
+  },
+  "attack_theirs": {
+   "n": 19,
+   "win": 15,
+   "tie": 0,
+   "loss": 4
+  },
+  "flag_capture": true,
+  "last_attacker": 1,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_openbook",
+  "game_id": "p0013_B",
+  "pair_id": 13,
+  "color": 1,
+  "outcome": -1,
+  "plies": 235,
+  "start_my": 142.0,
+  "final_my": 45.5,
+  "final_opp": 63.5,
+  "final_diff": -18.0,
+  "best_diff": 9.5,
+  "best_ply": 72,
+  "worst_diff": -28.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 1,
+   "own_attack_visible": 1,
+   "opponent_attack": 3
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 22,
+   "win": 14,
+   "tie": 5,
+   "loss": 3
+  },
+  "attack_theirs": {
+   "n": 23,
+   "win": 21,
+   "tie": 0,
+   "loss": 2
+  },
+  "flag_capture": true,
+  "last_attacker": 1,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_openbook",
+  "game_id": "p0014_A",
+  "pair_id": 14,
+  "color": 0,
+  "outcome": -1,
+  "plies": 330,
+  "start_my": 142.0,
+  "final_my": 22.5,
+  "final_opp": 44.0,
+  "final_diff": -21.5,
+  "best_diff": 6.0,
+  "best_ply": 87,
+  "worst_diff": -22.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 0,
+   "own_attack_visible": 2,
+   "opponent_attack": 4
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 26,
+   "win": 18,
+   "tie": 6,
+   "loss": 2
+  },
+  "attack_theirs": {
+   "n": 31,
+   "win": 26,
+   "tie": 0,
+   "loss": 5
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_openbook",
+  "game_id": "p0014_B",
+  "pair_id": 14,
+  "color": 1,
+  "outcome": -1,
+  "plies": 237,
+  "start_my": 142.0,
+  "final_my": 64.5,
+  "final_opp": 81.0,
+  "final_diff": -16.5,
+  "best_diff": 3.0,
+  "best_ply": 34,
+  "worst_diff": -30.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 0,
+   "own_attack_visible": 1,
+   "opponent_attack": 3
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 15,
+   "win": 9,
+   "tie": 3,
+   "loss": 3
+  },
+  "attack_theirs": {
+   "n": 22,
+   "win": 17,
+   "tie": 0,
+   "loss": 5
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_openbook",
+  "game_id": "p0015_A",
+  "pair_id": 15,
+  "color": 0,
+  "outcome": 1,
+  "plies": 99,
+  "start_my": 142.0,
+  "final_my": 110.5,
+  "final_opp": 102.0,
+  "final_diff": 8.5,
+  "best_diff": 8.5,
+  "best_ply": 97,
+  "worst_diff": -5.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 0,
+   "own_attack_visible": 0,
+   "opponent_attack": 1
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 16,
+   "win": 11,
+   "tie": 1,
+   "loss": 4
+  },
+  "attack_theirs": {
+   "n": 8,
+   "win": 6,
+   "tie": 0,
+   "loss": 2
+  },
+  "flag_capture": true,
+  "last_attacker": 8,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_openbook",
+  "game_id": "p0015_B",
+  "pair_id": 15,
+  "color": 1,
+  "outcome": -1,
+  "plies": 483,
+  "start_my": 142.0,
+  "final_my": 11.5,
+  "final_opp": 41.0,
+  "final_diff": -29.5,
+  "best_diff": 14.0,
+  "best_ply": 118,
+  "worst_diff": -29.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 2,
+   "own_attack_visible": 2,
+   "opponent_attack": 3
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 23,
+   "win": 14,
+   "tie": 5,
+   "loss": 4
+  },
+  "attack_theirs": {
+   "n": 35,
+   "win": 26,
+   "tie": 1,
+   "loss": 8
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_openbook",
+  "game_id": "p0016_A",
+  "pair_id": 16,
+  "color": 0,
+  "outcome": -1,
+  "plies": 186,
+  "start_my": 142.0,
+  "final_my": 95.0,
+  "final_opp": 40.0,
+  "final_diff": 55.0,
+  "best_diff": 64.0,
+  "best_ply": 175,
+  "worst_diff": -4.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 0,
+   "own_attack_visible": 0,
+   "opponent_attack": 2
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 25,
+   "win": 20,
+   "tie": 3,
+   "loss": 2
+  },
+  "attack_theirs": {
+   "n": 15,
+   "win": 10,
+   "tie": 1,
+   "loss": 4
+  },
+  "flag_capture": true,
+  "last_attacker": 8,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_openbook",
+  "game_id": "p0016_B",
+  "pair_id": 16,
+  "color": 1,
+  "outcome": -1,
+  "plies": 391,
+  "start_my": 142.0,
+  "final_my": 36.5,
+  "final_opp": 57.0,
+  "final_diff": -20.5,
+  "best_diff": 36.5,
+  "best_ply": 99,
+  "worst_diff": -20.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 1,
+   "own_attack_visible": 0,
+   "opponent_attack": 4
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 23,
+   "win": 15,
+   "tie": 5,
+   "loss": 3
+  },
+  "attack_theirs": {
+   "n": 30,
+   "win": 24,
+   "tie": 0,
+   "loss": 6
+  },
+  "flag_capture": true,
+  "last_attacker": 7,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_openbook",
+  "game_id": "p0017_A",
+  "pair_id": 17,
+  "color": 0,
+  "outcome": -1,
+  "plies": 330,
+  "start_my": 142.0,
+  "final_my": 34.5,
+  "final_opp": 48.0,
+  "final_diff": -13.5,
+  "best_diff": 16.0,
+  "best_ply": 71,
+  "worst_diff": -15.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 2,
+   "own_attack_visible": 1,
+   "opponent_attack": 2
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 24,
+   "win": 17,
+   "tie": 4,
+   "loss": 3
+  },
+  "attack_theirs": {
+   "n": 30,
+   "win": 24,
+   "tie": 1,
+   "loss": 5
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_openbook",
+  "game_id": "p0017_B",
+  "pair_id": 17,
+  "color": 1,
+  "outcome": -1,
+  "plies": 283,
+  "start_my": 142.0,
+  "final_my": 21.5,
+  "final_opp": 35.0,
+  "final_diff": -13.5,
+  "best_diff": 71.5,
+  "best_ply": 112,
+  "worst_diff": -13.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 0,
+   "own_attack_visible": 1,
+   "opponent_attack": 6
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 35,
+   "win": 25,
+   "tie": 2,
+   "loss": 8
+  },
+  "attack_theirs": {
+   "n": 24,
+   "win": 21,
+   "tie": 1,
+   "loss": 2
+  },
+  "flag_capture": false,
+  "last_attacker": 4,
+  "last_attack_hidden": false
+ },
+ {
+  "agent": "v1_openbook",
+  "game_id": "p0018_A",
+  "pair_id": 18,
+  "color": 0,
+  "outcome": -1,
+  "plies": 350,
+  "start_my": 142.0,
+  "final_my": 18.0,
+  "final_opp": 54.0,
+  "final_diff": -36.0,
+  "best_diff": 36.5,
+  "best_ply": 81,
+  "worst_diff": -36.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 0,
+   "own_attack_visible": 1,
+   "opponent_attack": 6
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 30,
+   "win": 22,
+   "tie": 1,
+   "loss": 7
+  },
+  "attack_theirs": {
+   "n": 29,
+   "win": 25,
+   "tie": 0,
+   "loss": 4
+  },
+  "flag_capture": false,
+  "last_attacker": 8,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_openbook",
+  "game_id": "p0018_B",
+  "pair_id": 18,
+  "color": 1,
+  "outcome": -1,
+  "plies": 479,
+  "start_my": 142.0,
+  "final_my": 18.0,
+  "final_opp": 47.0,
+  "final_diff": -29.0,
+  "best_diff": 5.0,
+  "best_ply": 30,
+  "worst_diff": -29.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 0,
+   "own_attack_visible": 1,
+   "opponent_attack": 6
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 28,
+   "win": 20,
+   "tie": 3,
+   "loss": 5
+  },
+  "attack_theirs": {
+   "n": 31,
+   "win": 25,
+   "tie": 0,
+   "loss": 6
+  },
+  "flag_capture": false,
+  "last_attacker": 7,
+  "last_attack_hidden": false
+ },
+ {
+  "agent": "v1_openbook",
+  "game_id": "p0019_A",
+  "pair_id": 19,
+  "color": 0,
+  "outcome": -1,
+  "plies": 394,
+  "start_my": 142.0,
+  "final_my": 31.5,
+  "final_opp": 59.5,
+  "final_diff": -28.0,
+  "best_diff": 28.5,
+  "best_ply": 69,
+  "worst_diff": -28.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 0,
+   "own_attack_visible": 1,
+   "opponent_attack": 4
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 22,
+   "win": 18,
+   "tie": 1,
+   "loss": 3
+  },
+  "attack_theirs": {
+   "n": 32,
+   "win": 26,
+   "tie": 2,
+   "loss": 4
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_openbook",
+  "game_id": "p0019_B",
+  "pair_id": 19,
+  "color": 1,
+  "outcome": 0,
+  "plies": 426,
+  "start_my": 142.0,
+  "final_my": 123.5,
+  "final_opp": 50.5,
+  "final_diff": 73.0,
+  "best_diff": 75.5,
+  "best_ply": 160,
+  "worst_diff": -1.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 0,
+   "own_attack_visible": 0,
+   "opponent_attack": 1
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 25,
+   "win": 23,
+   "tie": 1,
+   "loss": 1
+  },
+  "attack_theirs": {
+   "n": 10,
+   "win": 5,
+   "tie": 0,
+   "loss": 5
+  },
+  "flag_capture": false,
+  "last_attacker": 4,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_safety1",
+  "game_id": "p0000_A",
+  "pair_id": 0,
+  "color": 0,
+  "outcome": -1,
+  "plies": 388,
+  "start_my": 142.0,
+  "final_my": 29.5,
+  "final_opp": 57.0,
+  "final_diff": -27.5,
+  "best_diff": 18.5,
+  "best_ply": 99,
+  "worst_diff": -36.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 2,
+   "own_attack_visible": 2,
+   "opponent_attack": 2
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 29,
+   "win": 12,
+   "tie": 5,
+   "loss": 12
+  },
+  "attack_theirs": {
+   "n": 20,
+   "win": 15,
+   "tie": 0,
+   "loss": 5
+  },
+  "flag_capture": true,
+  "last_attacker": 1,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_safety1",
+  "game_id": "p0000_B",
+  "pair_id": 0,
+  "color": 1,
+  "outcome": -1,
+  "plies": 471,
+  "start_my": 142.0,
+  "final_my": 15.0,
+  "final_opp": 48.5,
+  "final_diff": -33.5,
+  "best_diff": 12.5,
+  "best_ply": 62,
+  "worst_diff": -38.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 3,
+   "own_attack_visible": 3,
+   "opponent_attack": 1
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 36,
+   "win": 15,
+   "tie": 5,
+   "loss": 16
+  },
+  "attack_theirs": {
+   "n": 21,
+   "win": 13,
+   "tie": 0,
+   "loss": 8
+  },
+  "flag_capture": false,
+  "last_attacker": 5,
+  "last_attack_hidden": false
+ },
+ {
+  "agent": "v1_safety1",
+  "game_id": "p0001_A",
+  "pair_id": 1,
+  "color": 0,
+  "outcome": -1,
+  "plies": 568,
+  "start_my": 142.0,
+  "final_my": 24.0,
+  "final_opp": 63.5,
+  "final_diff": -39.5,
+  "best_diff": 6.5,
+  "best_ply": 13,
+  "worst_diff": -40.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 3,
+   "own_attack_visible": 0,
+   "opponent_attack": 3
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 35,
+   "win": 15,
+   "tie": 4,
+   "loss": 16
+  },
+  "attack_theirs": {
+   "n": 20,
+   "win": 14,
+   "tie": 0,
+   "loss": 6
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_safety1",
+  "game_id": "p0001_B",
+  "pair_id": 1,
+  "color": 1,
+  "outcome": -1,
+  "plies": 389,
+  "start_my": 142.0,
+  "final_my": 15.0,
+  "final_opp": 47.0,
+  "final_diff": -32.0,
+  "best_diff": 7.0,
+  "best_ply": 33,
+  "worst_diff": -37.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 4,
+   "own_attack_visible": 2,
+   "opponent_attack": 1
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 33,
+   "win": 11,
+   "tie": 6,
+   "loss": 16
+  },
+  "attack_theirs": {
+   "n": 20,
+   "win": 10,
+   "tie": 2,
+   "loss": 8
+  },
+  "flag_capture": false,
+  "last_attacker": 2,
+  "last_attack_hidden": false
+ },
+ {
+  "agent": "v1_safety1",
+  "game_id": "p0002_A",
+  "pair_id": 2,
+  "color": 0,
+  "outcome": -1,
+  "plies": 734,
+  "start_my": 142.0,
+  "final_my": 56.0,
+  "final_opp": 72.5,
+  "final_diff": -16.5,
+  "best_diff": 4.5,
+  "best_ply": 16,
+  "worst_diff": -32.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 2,
+   "own_attack_visible": 0,
+   "opponent_attack": 3
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 24,
+   "win": 12,
+   "tie": 2,
+   "loss": 10
+  },
+  "attack_theirs": {
+   "n": 22,
+   "win": 13,
+   "tie": 0,
+   "loss": 9
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_safety1",
+  "game_id": "p0002_B",
+  "pair_id": 2,
+  "color": 1,
+  "outcome": -1,
+  "plies": 463,
+  "start_my": 142.0,
+  "final_my": 40.5,
+  "final_opp": 71.5,
+  "final_diff": -31.0,
+  "best_diff": 11.5,
+  "best_ply": 50,
+  "worst_diff": -31.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 3,
+   "own_attack_visible": 0,
+   "opponent_attack": 3
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 31,
+   "win": 14,
+   "tie": 2,
+   "loss": 15
+  },
+  "attack_theirs": {
+   "n": 17,
+   "win": 11,
+   "tie": 0,
+   "loss": 6
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_safety1",
+  "game_id": "p0003_A",
+  "pair_id": 3,
+  "color": 0,
+  "outcome": -1,
+  "plies": 638,
+  "start_my": 142.0,
+  "final_my": 18.0,
+  "final_opp": 48.0,
+  "final_diff": -30.0,
+  "best_diff": 19.5,
+  "best_ply": 43,
+  "worst_diff": -30.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 1,
+   "own_attack_visible": 1,
+   "opponent_attack": 5
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 36,
+   "win": 18,
+   "tie": 4,
+   "loss": 14
+  },
+  "attack_theirs": {
+   "n": 23,
+   "win": 15,
+   "tie": 0,
+   "loss": 8
+  },
+  "flag_capture": false,
+  "last_attacker": 7,
+  "last_attack_hidden": false
+ },
+ {
+  "agent": "v1_safety1",
+  "game_id": "p0003_B",
+  "pair_id": 3,
+  "color": 1,
+  "outcome": -1,
+  "plies": 473,
+  "start_my": 142.0,
+  "final_my": 25.5,
+  "final_opp": 56.0,
+  "final_diff": -30.5,
+  "best_diff": 9.5,
+  "best_ply": 84,
+  "worst_diff": -36.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 1,
+   "own_attack_visible": 1,
+   "opponent_attack": 4
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 25,
+   "win": 15,
+   "tie": 3,
+   "loss": 7
+  },
+  "attack_theirs": {
+   "n": 29,
+   "win": 22,
+   "tie": 1,
+   "loss": 6
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_safety1",
+  "game_id": "p0004_A",
+  "pair_id": 4,
+  "color": 0,
+  "outcome": -1,
+  "plies": 312,
+  "start_my": 142.0,
+  "final_my": 18.0,
+  "final_opp": 60.0,
+  "final_diff": -42.0,
+  "best_diff": 6.0,
+  "best_ply": 21,
+  "worst_diff": -43.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 3,
+   "own_attack_visible": 2,
+   "opponent_attack": 2
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 28,
+   "win": 7,
+   "tie": 8,
+   "loss": 13
+  },
+  "attack_theirs": {
+   "n": 20,
+   "win": 11,
+   "tie": 1,
+   "loss": 8
+  },
+  "flag_capture": false,
+  "last_attacker": 6,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_safety1",
+  "game_id": "p0004_B",
+  "pair_id": 4,
+  "color": 1,
+  "outcome": -1,
+  "plies": 635,
+  "start_my": 142.0,
+  "final_my": 18.0,
+  "final_opp": 54.5,
+  "final_diff": -36.5,
+  "best_diff": 15.0,
+  "best_ply": 84,
+  "worst_diff": -36.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 4,
+   "own_attack_visible": 1,
+   "opponent_attack": 2
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 28,
+   "win": 11,
+   "tie": 5,
+   "loss": 12
+  },
+  "attack_theirs": {
+   "n": 27,
+   "win": 16,
+   "tie": 0,
+   "loss": 11
+  },
+  "flag_capture": false,
+  "last_attacker": 9,
+  "last_attack_hidden": false
+ },
+ {
+  "agent": "v1_safety1",
+  "game_id": "p0005_A",
+  "pair_id": 5,
+  "color": 0,
+  "outcome": -1,
+  "plies": 138,
+  "start_my": 142.0,
+  "final_my": 109.5,
+  "final_opp": 112.0,
+  "final_diff": -2.5,
+  "best_diff": 6.5,
+  "best_ply": 97,
+  "worst_diff": -8.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 1,
+   "own_attack_visible": 1,
+   "opponent_attack": 0
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 14,
+   "win": 4,
+   "tie": 4,
+   "loss": 6
+  },
+  "attack_theirs": {
+   "n": 4,
+   "win": 2,
+   "tie": 0,
+   "loss": 2
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_safety1",
+  "game_id": "p0005_B",
+  "pair_id": 5,
+  "color": 1,
+  "outcome": -1,
+  "plies": 237,
+  "start_my": 142.0,
+  "final_my": 58.5,
+  "final_opp": 79.0,
+  "final_diff": -20.5,
+  "best_diff": 10.0,
+  "best_ply": 36,
+  "worst_diff": -20.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 3,
+   "own_attack_visible": 1,
+   "opponent_attack": 1
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 22,
+   "win": 9,
+   "tie": 6,
+   "loss": 7
+  },
+  "attack_theirs": {
+   "n": 14,
+   "win": 11,
+   "tie": 0,
+   "loss": 3
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_safety1",
+  "game_id": "p0006_A",
+  "pair_id": 6,
+  "color": 0,
+  "outcome": -1,
+  "plies": 540,
+  "start_my": 142.0,
+  "final_my": 19.5,
+  "final_opp": 44.5,
+  "final_diff": -25.0,
+  "best_diff": 13.0,
+  "best_ply": 67,
+  "worst_diff": -25.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 2,
+   "own_attack_visible": 3,
+   "opponent_attack": 2
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 34,
+   "win": 13,
+   "tie": 8,
+   "loss": 13
+  },
+  "attack_theirs": {
+   "n": 19,
+   "win": 13,
+   "tie": 0,
+   "loss": 6
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_safety1",
+  "game_id": "p0006_B",
+  "pair_id": 6,
+  "color": 1,
+  "outcome": -1,
+  "plies": 727,
+  "start_my": 142.0,
+  "final_my": 18.0,
+  "final_opp": 57.5,
+  "final_diff": -39.5,
+  "best_diff": 13.0,
+  "best_ply": 38,
+  "worst_diff": -39.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 3,
+   "own_attack_visible": 0,
+   "opponent_attack": 4
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 32,
+   "win": 13,
+   "tie": 5,
+   "loss": 14
+  },
+  "attack_theirs": {
+   "n": 22,
+   "win": 13,
+   "tie": 1,
+   "loss": 8
+  },
+  "flag_capture": false,
+  "last_attacker": 7,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_safety1",
+  "game_id": "p0007_A",
+  "pair_id": 7,
+  "color": 0,
+  "outcome": -1,
+  "plies": 610,
+  "start_my": 142.0,
+  "final_my": 74.5,
+  "final_opp": 92.5,
+  "final_diff": -18.0,
+  "best_diff": 6.5,
+  "best_ply": 67,
+  "worst_diff": -22.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 1,
+   "own_attack_visible": 0,
+   "opponent_attack": 2
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 22,
+   "win": 8,
+   "tie": 3,
+   "loss": 11
+  },
+  "attack_theirs": {
+   "n": 14,
+   "win": 7,
+   "tie": 0,
+   "loss": 7
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_safety1",
+  "game_id": "p0007_B",
+  "pair_id": 7,
+  "color": 1,
+  "outcome": -1,
+  "plies": 436,
+  "start_my": 142.0,
+  "final_my": 18.0,
+  "final_opp": 53.0,
+  "final_diff": -35.0,
+  "best_diff": 13.0,
+  "best_ply": 118,
+  "worst_diff": -35.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 3,
+   "own_attack_visible": 1,
+   "opponent_attack": 3
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 34,
+   "win": 16,
+   "tie": 6,
+   "loss": 12
+  },
+  "attack_theirs": {
+   "n": 20,
+   "win": 15,
+   "tie": 0,
+   "loss": 5
+  },
+  "flag_capture": false,
+  "last_attacker": 3,
+  "last_attack_hidden": false
+ },
+ {
+  "agent": "v1_safety1",
+  "game_id": "p0008_A",
+  "pair_id": 8,
+  "color": 0,
+  "outcome": -1,
+  "plies": 618,
+  "start_my": 142.0,
+  "final_my": 29.0,
+  "final_opp": 60.5,
+  "final_diff": -31.5,
+  "best_diff": 4.0,
+  "best_ply": 31,
+  "worst_diff": -31.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 2,
+   "own_attack_visible": 2,
+   "opponent_attack": 2
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 28,
+   "win": 9,
+   "tie": 7,
+   "loss": 12
+  },
+  "attack_theirs": {
+   "n": 18,
+   "win": 12,
+   "tie": 1,
+   "loss": 5
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_safety1",
+  "game_id": "p0008_B",
+  "pair_id": 8,
+  "color": 1,
+  "outcome": -1,
+  "plies": 535,
+  "start_my": 142.0,
+  "final_my": 52.5,
+  "final_opp": 75.5,
+  "final_diff": -23.0,
+  "best_diff": 1.5,
+  "best_ply": 24,
+  "worst_diff": -23.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 0,
+   "own_attack_visible": 1,
+   "opponent_attack": 3
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 26,
+   "win": 7,
+   "tie": 4,
+   "loss": 15
+  },
+  "attack_theirs": {
+   "n": 14,
+   "win": 6,
+   "tie": 1,
+   "loss": 7
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_safety1",
+  "game_id": "p0009_A",
+  "pair_id": 9,
+  "color": 0,
+  "outcome": -1,
+  "plies": 228,
+  "start_my": 142.0,
+  "final_my": 47.5,
+  "final_opp": 81.0,
+  "final_diff": -33.5,
+  "best_diff": 8.5,
+  "best_ply": 62,
+  "worst_diff": -36.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 2,
+   "own_attack_visible": 1,
+   "opponent_attack": 2
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 24,
+   "win": 14,
+   "tie": 2,
+   "loss": 8
+  },
+  "attack_theirs": {
+   "n": 19,
+   "win": 15,
+   "tie": 1,
+   "loss": 3
+  },
+  "flag_capture": true,
+  "last_attacker": 8,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_safety1",
+  "game_id": "p0009_B",
+  "pair_id": 9,
+  "color": 1,
+  "outcome": -1,
+  "plies": 281,
+  "start_my": 142.0,
+  "final_my": 52.5,
+  "final_opp": 83.5,
+  "final_diff": -31.0,
+  "best_diff": 15.0,
+  "best_ply": 44,
+  "worst_diff": -31.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 2,
+   "own_attack_visible": 3,
+   "opponent_attack": 0
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 24,
+   "win": 9,
+   "tie": 2,
+   "loss": 13
+  },
+  "attack_theirs": {
+   "n": 14,
+   "win": 9,
+   "tie": 1,
+   "loss": 4
+  },
+  "flag_capture": true,
+  "last_attacker": 6,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_safety1",
+  "game_id": "p0010_A",
+  "pair_id": 10,
+  "color": 0,
+  "outcome": -1,
+  "plies": 462,
+  "start_my": 142.0,
+  "final_my": 30.5,
+  "final_opp": 58.0,
+  "final_diff": -27.5,
+  "best_diff": 10.0,
+  "best_ply": 101,
+  "worst_diff": -27.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 1,
+   "own_attack_visible": 2,
+   "opponent_attack": 3
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 32,
+   "win": 15,
+   "tie": 3,
+   "loss": 14
+  },
+  "attack_theirs": {
+   "n": 22,
+   "win": 14,
+   "tie": 1,
+   "loss": 7
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_safety1",
+  "game_id": "p0010_B",
+  "pair_id": 10,
+  "color": 1,
+  "outcome": -1,
+  "plies": 559,
+  "start_my": 142.0,
+  "final_my": 33.5,
+  "final_opp": 63.5,
+  "final_diff": -30.0,
+  "best_diff": 9.0,
+  "best_ply": 20,
+  "worst_diff": -38.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 3,
+   "own_attack_visible": 2,
+   "opponent_attack": 1
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 28,
+   "win": 10,
+   "tie": 4,
+   "loss": 14
+  },
+  "attack_theirs": {
+   "n": 24,
+   "win": 13,
+   "tie": 0,
+   "loss": 11
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_safety1",
+  "game_id": "p0011_A",
+  "pair_id": 11,
+  "color": 0,
+  "outcome": -1,
+  "plies": 206,
+  "start_my": 142.0,
+  "final_my": 56.0,
+  "final_opp": 89.5,
+  "final_diff": -33.5,
+  "best_diff": 3.5,
+  "best_ply": 27,
+  "worst_diff": -33.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 3,
+   "own_attack_visible": 0,
+   "opponent_attack": 2
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 26,
+   "win": 14,
+   "tie": 1,
+   "loss": 11
+  },
+  "attack_theirs": {
+   "n": 15,
+   "win": 13,
+   "tie": 0,
+   "loss": 2
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_safety1",
+  "game_id": "p0011_B",
+  "pair_id": 11,
+  "color": 1,
+  "outcome": -1,
+  "plies": 469,
+  "start_my": 142.0,
+  "final_my": 25.0,
+  "final_opp": 61.5,
+  "final_diff": -36.5,
+  "best_diff": 5.0,
+  "best_ply": 34,
+  "worst_diff": -36.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 3,
+   "own_attack_visible": 2,
+   "opponent_attack": 2
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 36,
+   "win": 15,
+   "tie": 5,
+   "loss": 16
+  },
+  "attack_theirs": {
+   "n": 16,
+   "win": 11,
+   "tie": 0,
+   "loss": 5
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_safety1",
+  "game_id": "p0012_A",
+  "pair_id": 12,
+  "color": 0,
+  "outcome": -1,
+  "plies": 1238,
+  "start_my": 142.0,
+  "final_my": 28.0,
+  "final_opp": 56.0,
+  "final_diff": -28.0,
+  "best_diff": 1.5,
+  "best_ply": 13,
+  "worst_diff": -32.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 2,
+   "own_attack_visible": 2,
+   "opponent_attack": 3
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 27,
+   "win": 9,
+   "tie": 2,
+   "loss": 16
+  },
+  "attack_theirs": {
+   "n": 27,
+   "win": 13,
+   "tie": 0,
+   "loss": 14
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_safety1",
+  "game_id": "p0012_B",
+  "pair_id": 12,
+  "color": 1,
+  "outcome": -1,
+  "plies": 533,
+  "start_my": 142.0,
+  "final_my": 18.0,
+  "final_opp": 61.5,
+  "final_diff": -43.5,
+  "best_diff": 0.0,
+  "best_ply": 0,
+  "worst_diff": -43.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 4,
+   "own_attack_visible": 1,
+   "opponent_attack": 2
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 37,
+   "win": 16,
+   "tie": 3,
+   "loss": 18
+  },
+  "attack_theirs": {
+   "n": 19,
+   "win": 12,
+   "tie": 0,
+   "loss": 7
+  },
+  "flag_capture": false,
+  "last_attacker": 8,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_safety1",
+  "game_id": "p0013_A",
+  "pair_id": 13,
+  "color": 0,
+  "outcome": -1,
+  "plies": 494,
+  "start_my": 142.0,
+  "final_my": 45.0,
+  "final_opp": 75.0,
+  "final_diff": -30.0,
+  "best_diff": 2.5,
+  "best_ply": 22,
+  "worst_diff": -30.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 1,
+   "own_attack_visible": 2,
+   "opponent_attack": 3
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 27,
+   "win": 9,
+   "tie": 3,
+   "loss": 15
+  },
+  "attack_theirs": {
+   "n": 17,
+   "win": 7,
+   "tie": 1,
+   "loss": 9
+  },
+  "flag_capture": true,
+  "last_attacker": 6,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_safety1",
+  "game_id": "p0013_B",
+  "pair_id": 13,
+  "color": 1,
+  "outcome": -1,
+  "plies": 455,
+  "start_my": 142.0,
+  "final_my": 6.0,
+  "final_opp": 53.5,
+  "final_diff": -47.5,
+  "best_diff": 23.5,
+  "best_ply": 118,
+  "worst_diff": -47.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 5,
+   "own_attack_visible": 0,
+   "opponent_attack": 2
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 39,
+   "win": 17,
+   "tie": 5,
+   "loss": 17
+  },
+  "attack_theirs": {
+   "n": 20,
+   "win": 15,
+   "tie": 0,
+   "loss": 5
+  },
+  "flag_capture": false,
+  "last_attacker": 9,
+  "last_attack_hidden": false
+ },
+ {
+  "agent": "v1_safety1",
+  "game_id": "p0014_A",
+  "pair_id": 14,
+  "color": 0,
+  "outcome": -1,
+  "plies": 554,
+  "start_my": 142.0,
+  "final_my": 6.0,
+  "final_opp": 62.0,
+  "final_diff": -56.0,
+  "best_diff": 7.0,
+  "best_ply": 69,
+  "worst_diff": -56.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 5,
+   "own_attack_visible": 1,
+   "opponent_attack": 1
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 31,
+   "win": 8,
+   "tie": 7,
+   "loss": 16
+  },
+  "attack_theirs": {
+   "n": 22,
+   "win": 13,
+   "tie": 1,
+   "loss": 8
+  },
+  "flag_capture": false,
+  "last_attacker": 8,
+  "last_attack_hidden": false
+ },
+ {
+  "agent": "v1_safety1",
+  "game_id": "p0014_B",
+  "pair_id": 14,
+  "color": 1,
+  "outcome": -1,
+  "plies": 621,
+  "start_my": 142.0,
+  "final_my": 20.0,
+  "final_opp": 54.5,
+  "final_diff": -34.5,
+  "best_diff": 3.0,
+  "best_ply": 43,
+  "worst_diff": -34.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 5,
+   "own_attack_visible": 2,
+   "opponent_attack": 0
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 29,
+   "win": 10,
+   "tie": 6,
+   "loss": 13
+  },
+  "attack_theirs": {
+   "n": 24,
+   "win": 15,
+   "tie": 0,
+   "loss": 9
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_safety1",
+  "game_id": "p0015_A",
+  "pair_id": 15,
+  "color": 0,
+  "outcome": -1,
+  "plies": 520,
+  "start_my": 142.0,
+  "final_my": 58.0,
+  "final_opp": 73.5,
+  "final_diff": -15.5,
+  "best_diff": 6.0,
+  "best_ply": 71,
+  "worst_diff": -18.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 3,
+   "own_attack_visible": 0,
+   "opponent_attack": 1
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 26,
+   "win": 11,
+   "tie": 4,
+   "loss": 11
+  },
+  "attack_theirs": {
+   "n": 17,
+   "win": 9,
+   "tie": 0,
+   "loss": 8
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_safety1",
+  "game_id": "p0015_B",
+  "pair_id": 15,
+  "color": 1,
+  "outcome": -1,
+  "plies": 347,
+  "start_my": 142.0,
+  "final_my": 23.5,
+  "final_opp": 56.5,
+  "final_diff": -33.0,
+  "best_diff": 0.0,
+  "best_ply": 0,
+  "worst_diff": -33.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 5,
+   "own_attack_visible": 1,
+   "opponent_attack": 0
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 29,
+   "win": 8,
+   "tie": 7,
+   "loss": 14
+  },
+  "attack_theirs": {
+   "n": 22,
+   "win": 13,
+   "tie": 0,
+   "loss": 9
+  },
+  "flag_capture": true,
+  "last_attacker": 2,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_safety1",
+  "game_id": "p0016_A",
+  "pair_id": 16,
+  "color": 0,
+  "outcome": -1,
+  "plies": 152,
+  "start_my": 142.0,
+  "final_my": 68.0,
+  "final_opp": 92.5,
+  "final_diff": -24.5,
+  "best_diff": 15.0,
+  "best_ply": 81,
+  "worst_diff": -24.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 2,
+   "own_attack_visible": 1,
+   "opponent_attack": 3
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 20,
+   "win": 11,
+   "tie": 2,
+   "loss": 7
+  },
+  "attack_theirs": {
+   "n": 11,
+   "win": 9,
+   "tie": 0,
+   "loss": 2
+  },
+  "flag_capture": true,
+  "last_attacker": 8,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_safety1",
+  "game_id": "p0016_B",
+  "pair_id": 16,
+  "color": 1,
+  "outcome": -1,
+  "plies": 973,
+  "start_my": 142.0,
+  "final_my": 21.5,
+  "final_opp": 45.5,
+  "final_diff": -24.0,
+  "best_diff": 26.5,
+  "best_ply": 72,
+  "worst_diff": -28.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 5,
+   "own_attack_visible": 0,
+   "opponent_attack": 2
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 36,
+   "win": 18,
+   "tie": 4,
+   "loss": 14
+  },
+  "attack_theirs": {
+   "n": 20,
+   "win": 14,
+   "tie": 0,
+   "loss": 6
+  },
+  "flag_capture": false,
+  "last_attacker": 9,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_safety1",
+  "game_id": "p0017_A",
+  "pair_id": 17,
+  "color": 0,
+  "outcome": -1,
+  "plies": 342,
+  "start_my": 142.0,
+  "final_my": 21.5,
+  "final_opp": 52.5,
+  "final_diff": -31.0,
+  "best_diff": 33.5,
+  "best_ply": 109,
+  "worst_diff": -31.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 6,
+   "own_attack_visible": 0,
+   "opponent_attack": 1
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 41,
+   "win": 23,
+   "tie": 2,
+   "loss": 16
+  },
+  "attack_theirs": {
+   "n": 16,
+   "win": 14,
+   "tie": 0,
+   "loss": 2
+  },
+  "flag_capture": false,
+  "last_attacker": 8,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_safety1",
+  "game_id": "p0017_B",
+  "pair_id": 17,
+  "color": 1,
+  "outcome": -1,
+  "plies": 537,
+  "start_my": 142.0,
+  "final_my": 18.5,
+  "final_opp": 42.0,
+  "final_diff": -23.5,
+  "best_diff": 29.5,
+  "best_ply": 62,
+  "worst_diff": -23.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 6,
+   "own_attack_visible": 1,
+   "opponent_attack": 0
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 36,
+   "win": 19,
+   "tie": 1,
+   "loss": 16
+  },
+  "attack_theirs": {
+   "n": 25,
+   "win": 16,
+   "tie": 0,
+   "loss": 9
+  },
+  "flag_capture": false,
+  "last_attacker": 3,
+  "last_attack_hidden": false
+ },
+ {
+  "agent": "v1_safety1",
+  "game_id": "p0018_A",
+  "pair_id": 18,
+  "color": 0,
+  "outcome": -1,
+  "plies": 428,
+  "start_my": 142.0,
+  "final_my": 18.0,
+  "final_opp": 49.0,
+  "final_diff": -31.0,
+  "best_diff": 17.0,
+  "best_ply": 89,
+  "worst_diff": -31.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 2,
+   "own_attack_visible": 0,
+   "opponent_attack": 5
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 35,
+   "win": 18,
+   "tie": 4,
+   "loss": 13
+  },
+  "attack_theirs": {
+   "n": 21,
+   "win": 14,
+   "tie": 2,
+   "loss": 5
+  },
+  "flag_capture": false,
+  "last_attacker": 9,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_safety1",
+  "game_id": "p0018_B",
+  "pair_id": 18,
+  "color": 1,
+  "outcome": -1,
+  "plies": 639,
+  "start_my": 142.0,
+  "final_my": 18.0,
+  "final_opp": 45.5,
+  "final_diff": -27.5,
+  "best_diff": 6.0,
+  "best_ply": 62,
+  "worst_diff": -34.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 2,
+   "own_attack_visible": 2,
+   "opponent_attack": 3
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 32,
+   "win": 14,
+   "tie": 3,
+   "loss": 15
+  },
+  "attack_theirs": {
+   "n": 25,
+   "win": 14,
+   "tie": 1,
+   "loss": 10
+  },
+  "flag_capture": false,
+  "last_attacker": 7,
+  "last_attack_hidden": false
+ },
+ {
+  "agent": "v1_safety1",
+  "game_id": "p0019_A",
+  "pair_id": 19,
+  "color": 0,
+  "outcome": -1,
+  "plies": 1450,
+  "start_my": 142.0,
+  "final_my": 18.0,
+  "final_opp": 42.0,
+  "final_diff": -24.0,
+  "best_diff": 9.0,
+  "best_ply": 205,
+  "worst_diff": -24.0,
+  "high_loss_causes": {
+   "own_attack_hidden": 4,
+   "own_attack_visible": 3,
+   "opponent_attack": 0
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 34,
+   "win": 16,
+   "tie": 2,
+   "loss": 16
+  },
+  "attack_theirs": {
+   "n": 26,
+   "win": 14,
+   "tie": 1,
+   "loss": 11
+  },
+  "flag_capture": false,
+  "last_attacker": 6,
+  "last_attack_hidden": true
+ },
+ {
+  "agent": "v1_safety1",
+  "game_id": "p0019_B",
+  "pair_id": 19,
+  "color": 1,
+  "outcome": -1,
+  "plies": 633,
+  "start_my": 142.0,
+  "final_my": 18.0,
+  "final_opp": 45.0,
+  "final_diff": -27.0,
+  "best_diff": 30.5,
+  "best_ply": 64,
+  "worst_diff": -27.5,
+  "high_loss_causes": {
+   "own_attack_hidden": 4,
+   "own_attack_visible": 0,
+   "opponent_attack": 3
+  },
+  "other_high_loss": 0,
+  "attack_ours": {
+   "n": 34,
+   "win": 17,
+   "tie": 2,
+   "loss": 15
+  },
+  "attack_theirs": {
+   "n": 24,
+   "win": 15,
+   "tie": 1,
+   "loss": 8
+  },
+  "flag_capture": false,
+  "last_attacker": 8,
+  "last_attack_hidden": false
+ }
+]

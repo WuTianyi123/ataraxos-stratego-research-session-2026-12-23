@@ -1,0 +1,46 @@
+/home/wutianyi/micromamba/envs/torch/lib/python3.11/site-packages/torch/cuda/__init__.py:58: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+pool 1000 same? BELCBBBMBBDJFIEKDHFE DBBKDFEEBMEDIGDDEHFB
+generic action 530 legal True sec 0.0962 diag {'env': 0, 'player': 0, 'belief': 'generic', 'n_actions': 12, 'chosen': 530, 'chosen_score': 2.5926193766958043}
+openbook action 430 legal True sec 0.0181 diag {'env': 0, 'player': 0, 'belief': 'openbook', 'n_actions': 12, 'n_kept': 1000, 'pool': 1, 'chosen': 430, 'chosen_score': 1.816500000000002}
+oracle action 430 legal True sec 1.4121 diag {'env': 0, 'player': 0, 'belief': 'oracle', 'n_actions': 12, 'chosen': 430, 'chosen_score': 2.4}
+ply 0 P0 openbook diag {'env': 0, 'player': 0, 'belief': 'openbook', 'n_actions': 11, 'n_kept': 1000, 'pool': 1, 'chosen': 439, 'chosen_score': 1.791} t 0.0082
+ply 0 player 0 action 439 think 0.008
+ply 1 player 1 action 330 think 0.008
+ply 2 P0 openbook diag {'env': 0, 'player': 0, 'belief': 'openbook', 'n_actions': 13, 'n_kept': 193, 'pool': 1, 'chosen': 629, 'chosen_score': 4.380891692599485} t 0.0143
+ply 2 player 0 action 629 think 0.014
+ply 3 player 1 action 335 think 0.012
+ply 4 P0 openbook diag {'env': 0, 'player': 0, 'belief': 'openbook', 'n_actions': 9, 'n_kept': 21, 'pool': 1, 'chosen': 434, 'chosen_score': 1.8205281297312708} t 0.0272
+ply 4 player 0 action 434 think 0.027
+ply 5 player 1 action 220 think 0.013
+ply 6 P0 openbook diag {'env': 0, 'player': 0, 'belief': 'openbook', 'n_actions': 12, 'n_kept': 4, 'pool': 1, 'chosen': 424, 'chosen_score': 2.0399999999999996} t 0.0109
+ply 8 P0 openbook diag {'env': 0, 'player': 0, 'belief': 'openbook', 'n_actions': 11, 'n_kept': 4, 'pool': 1, 'chosen': 330, 'chosen_score': 1.2} t 0.0137
+ply 10 P0 openbook diag {'env': 0, 'player': 0, 'belief': 'openbook', 'n_actions': 15, 'n_kept': 4, 'pool': 1, 'chosen': 220, 'chosen_score': 1.2} t 0.0099
+ply 10 player 0 action 220 think 0.01
+ply 12 P0 openbook diag {'env': 0, 'player': 0, 'belief': 'openbook', 'n_actions': 13, 'n_kept': 4, 'pool': 1, 'chosen': 119, 'chosen_score': 0.825} t 0.0077
+ply 14 P0 openbook diag {'env': 0, 'player': 0, 'belief': 'openbook', 'n_actions': 14, 'n_kept': 4, 'pool': 1, 'chosen': 229, 'chosen_score': 1.2} t 0.0154
+ply 15 player 1 action 331 think 0.01
+ply 16 P0 openbook diag {'env': 0, 'player': 0, 'belief': 'openbook', 'n_actions': 15, 'n_kept': 4, 'pool': 1, 'chosen': 339, 'chosen_score': 1.2} t 0.0304
+ply 18 P0 openbook diag {'env': 0, 'player': 0, 'belief': 'openbook', 'n_actions': 16, 'n_kept': 4, 'pool': 1, 'chosen': 435, 'chosen_score': 1.0899999999999999} t 0.0199
+ply 20 P0 openbook diag {'env': 0, 'player': 0, 'belief': 'openbook', 'n_actions': 15, 'n_kept': 2, 'pool': 1, 'chosen': 225, 'chosen_score': 1.2} t 0.0337
+ply 20 player 0 action 225 think 0.034
+ply 22 P0 openbook diag {'env': 0, 'player': 0, 'belief': 'openbook', 'n_actions': 18, 'n_kept': 2, 'pool': 1, 'chosen': 115, 'chosen_score': 1.2} t 0.0121
+ply 24 P0 openbook diag {'env': 0, 'player': 0, 'belief': 'openbook', 'n_actions': 18, 'n_kept': 2, 'pool': 1, 'chosen': 5, 'chosen_score': 1.2} t 0.0189
+ply 25 player 1 action 114 think 0.016
+ply 26 P0 openbook diag {'env': 0, 'player': 0, 'belief': 'openbook', 'n_actions': 17, 'n_kept': 2, 'pool': 1, 'chosen': 1223, 'chosen_score': 0.0} t 0.0305
+ply 28 P0 openbook diag {'env': 0, 'player': 0, 'belief': 'openbook', 'n_actions': 19, 'n_kept': 2, 'pool': 1, 'chosen': 224, 'chosen_score': 1.2} t 0.0304
+ply 30 P0 openbook diag {'env': 0, 'player': 0, 'belief': 'openbook', 'n_actions': 18, 'n_kept': 2, 'pool': 1, 'chosen': 1122, 'chosen_score': 0.0} t 0.0073
+ply 30 player 0 action 1122 think 0.007
+ply 32 P0 openbook diag {'env': 0, 'player': 0, 'belief': 'openbook', 'n_actions': 21, 'n_kept': 1, 'pool': 1, 'chosen': 112, 'chosen_score': 1.2} t 0.0154
+ply 34 P0 openbook diag {'env': 0, 'player': 0, 'belief': 'openbook', 'n_actions': 20, 'n_kept': 1, 'pool': 1, 'chosen': 2, 'chosen_score': 1.2} t 0.0165
+ply 35 player 1 action 228 think 0.021
+ply 36 P0 openbook diag {'env': 0, 'player': 0, 'belief': 'openbook', 'n_actions': 20, 'n_kept': 1, 'pool': 1, 'chosen': 1001, 'chosen_score': 1.2} t 0.0147
+ply 38 P0 openbook diag {'env': 0, 'player': 0, 'belief': 'openbook', 'n_actions': 20, 'n_kept': 1, 'pool': 1, 'chosen': 900, 'chosen_score': 1.2} t 0.0095
+terminal False moves 40 term (tensor([False], device='cuda:0'), tensor([False], device='cuda:0'), tensor([False], device='cuda:0'), tensor([False], device='cuda:0'), tensor([0], device='cuda:0', dtype=torch.uint8), tensor([0], device='cuda:0', dtype=torch.uint8))
+reward [0.0]
+[µstratego:1798012711.218|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 89526)
+[µstratego:1798012711.358|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798012711.582|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798012711.584|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798012713.169|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798012713.170|>INFO] [stratego_board.cu:550] ...done

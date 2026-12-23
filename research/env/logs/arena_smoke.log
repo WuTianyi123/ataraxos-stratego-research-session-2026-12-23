@@ -1,0 +1,10 @@
+/home/wutianyi/micromamba/envs/torch/lib/python3.11/site-packages/torch/cuda/__init__.py:58: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[smoke] pair 0 color 0: outcome=-1 plies=404 term=wipe_out wall=7.0s think=3.9s err=None
+[smoke] pair 0 color 1: outcome=-1 plies=1075 term=flag_capture wall=14.8s think=7.3s err=None
+[µstratego:1798012616.017|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 89526)
+[µstratego:1798012616.182|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798012617.176|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798012617.179|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798012624.209|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798012624.210|>INFO] [stratego_board.cu:550] ...done

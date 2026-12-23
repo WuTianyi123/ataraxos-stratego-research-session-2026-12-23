@@ -1,0 +1,109 @@
+{
+  "schema": "strategro-study-scenarios-v1",
+  "created_at": "2026-12-23T17:53:58+0800",
+  "seed": 224203020566978968,
+  "n_pairs": 20,
+  "arrangement_pool": "repos/ataraxos/pretrained/final_run/ema_arrangements42400.pkl",
+  "pairs": [
+    {
+      "pair_id": 0,
+      "arr_challenger": "FEEMGBBFBCBKIGIGIBDGFJHDDDHDEHBEDFDEJLDH",
+      "arr_opponent": "EDDHBDFFBMBEKDHGHDLBGCHDDGEIBIJDFFGIJEBE"
+    },
+    {
+      "pair_id": 1,
+      "arr_challenger": "IBEGEDBEBMCDFFDDLFJBBGEDGHJDGBFHKDIDEHIH",
+      "arr_opponent": "BEHBIDBMBEBLHGIDKDDFBICGJDDEDHFFDEHFGGEJ"
+    },
+    {
+      "pair_id": 2,
+      "arr_challenger": "LBMBEEIEBFEDBGCDKDJHGDGJHFIGIHBHDFDFDEDB",
+      "arr_opponent": "EBMBFEDEBEICBDIDJHGFGIFELDBGJBFHKDDHDHDG"
+    },
+    {
+      "pair_id": 3,
+      "arr_challenger": "EGFEDEEBMBGHDFGDIEBIBHJDDCDLDDHKJFIFBBGH",
+      "arr_opponent": "MBBBDLIGFBBDIFDGKEEEHHDEDDJJHBDHGFIGCEFD"
+    },
+    {
+      "pair_id": 4,
+      "arr_challenger": "MBCEDBGDIBBDFIBDHDGBEDHGHGFKLFJEEJEDDIFH",
+      "arr_opponent": "EEIHFBCFBMBEEDDDFBIBGHGDKILGDDFHJBDGDJEH"
+    },
+    {
+      "pair_id": 5,
+      "arr_challenger": "EEBDBIBGBMCLFDDDDKBEHEGHDHFFIHJEGJDFBGID",
+      "arr_opponent": "BDHHBBBDMBDDBFJECEGGFGEKJGLDIHDIFHDDEEIF"
+    },
+    {
+      "pair_id": 6,
+      "arr_challenger": "HIBEDHEEBMJDBFDGKEFBDDDIDLEGGBFDGCHHJFIB",
+      "arr_opponent": "JGBBEDIDBMDEGGBDJFEBBFKEHIGEDLFHDCDDFHIH"
+    },
+    {
+      "pair_id": 7,
+      "arr_challenger": "MBEGBDDBBFBDCDBEDFDJDIFLEIDHHEIEFKHGGJHG",
+      "arr_opponent": "MGGDEEFBIBBDJGBDHEJFLHDDDHHDKBFIFEDGCIEB"
+    },
+    {
+      "pair_id": 8,
+      "arr_challenger": "IGBCDBBEBMFIDDDHGDFBFGJEDFEKJBDGDLHEHIEH",
+      "arr_opponent": "BDBBBJDEMDBGFLBDHEHCFGGDGDEFJEHKDIHFIIED"
+    },
+    {
+      "pair_id": 9,
+      "arr_challenger": "BBBFDEIHEMDGBJLEDCBEGGFDIHFDHDBKIEFDHJGD",
+      "arr_opponent": "HBBBEDGEBMFFDBKDCGLBEIJGDDHDDFIEDHEGIHFJ"
+    },
+    {
+      "pair_id": 10,
+      "arr_challenger": "HGBMBEGDEDBFEBEBGCIDIFJDIKLGDDBFDJDHEHHF",
+      "arr_opponent": "BBGDBEHBMBBKEDIDHDEEDLIJDGDFEJDFGCGHFFIH"
+    },
+    {
+      "pair_id": 11,
+      "arr_challenger": "JBDGBDDBMBEHBELDHFFBEDICEFHGDFGHEKIIDGDJ",
+      "arr_opponent": "BMBDEJFHBCFKBEEGLEEHFIDGDDGGJIDIHDHBDDFB"
+    },
+    {
+      "pair_id": 12,
+      "arr_challenger": "GGBMBEFBEEHDCBBBHIFDEDHIKDDEDFGJJFDHLGID",
+      "arr_opponent": "DEGDFHBEIMBDJGBFEDGBBEDEHDGLDKBJFCFHIDIH"
+    },
+    {
+      "pair_id": 13,
+      "arr_challenger": "MFJGEBBDBBJFHDIIDEBGEDHFLFDCEEBDIGGHKDHD",
+      "arr_opponent": "DBMBEEBIHFGKBEDDDJEFCGGDIJLHDBBHDEFDIGHF"
+    },
+    {
+      "pair_id": 14,
+      "arr_challenger": "JDBEEFDEBMEFDGBCJKFBBGHDDIDGGIFDILDHEHHB",
+      "arr_opponent": "BEFEDDBGBMFIEDJDBBCBHJEGGDDKDFHEFIHDLHGI"
+    },
+    {
+      "pair_id": 15,
+      "arr_challenger": "DIGBDEBEBMEFDFFDICDBIBDHFHHEHEDBJGDGKGLJ",
+      "arr_opponent": "BBFMEDJGEBFIBHCDEJIFBGDHDGDDKFEHELIHDGDB"
+    },
+    {
+      "pair_id": 16,
+      "arr_challenger": "EFBFIEHIFBEJDEGIMDBGLDGKDHDGDBJFECDDBBHH",
+      "arr_opponent": "FBGBMBEEIGDDBDBEFIHHHDEJJLFBDDGECKHGDIDF"
+    },
+    {
+      "pair_id": 17,
+      "arr_challenger": "BEBMBDDHFCGBEBLFEHBEDJDFJKDGDIGDEIDHHIGF",
+      "arr_opponent": "MBJGEEFFCBBGIEDDFHDELGKDIDJDGBHHDDIFBBEH"
+    },
+    {
+      "pair_id": 18,
+      "arr_challenger": "EBHBMBBFDHIDIBBFHDDFDLKGJEGFEDDJGGEDCIEH",
+      "arr_opponent": "DFCBMBHDEBIJKDBFDGIIDGDDJDEGEEFBHLHGHEFB"
+    },
+    {
+      "pair_id": 19,
+      "arr_challenger": "BBIEDCGEHMBHFGLGJDBBHDDEIDIDEFEKFBJDGFHD",
+      "arr_opponent": "EIBCBEJHBMFDHIJELFGBEDDDHFDDEBGGBKIDFGHD"
+    }
+  ]
+}

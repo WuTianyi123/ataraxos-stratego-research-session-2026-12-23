@@ -1,0 +1,680 @@
+{
+  "meta": {
+    "title": "Stratego 本地实验 — 统计结果",
+    "generated_at": "",
+    "inputs": [
+      "experiments/results/dev/dev2_llm_generic_vs_ataraxos.jsonl",
+      "experiments/results/dev/dev2_llm_openbook_vs_ataraxos.jsonl",
+      "experiments/results/dev/dev2_llm_oracle_vs_ataraxos.jsonl"
+    ],
+    "group_by": "matchup",
+    "level": 0.95,
+    "n_boot": 10000,
+    "n_perm": 20000,
+    "seed": 0,
+    "records_loaded": 24,
+    "records_analyzed": 24,
+    "records_error_total": 0,
+    "records_error_excluded": 0,
+    "records_error_included": 0,
+    "include_errors": false,
+    "agents": [
+      "llm_generic",
+      "llm_heuristic_oracle",
+      "llm_openbook"
+    ],
+    "opponents": [
+      "ataraxos_ema_policy"
+    ],
+    "run_ids": [
+      "dev2_llm_generic_vs_ataraxos",
+      "dev2_llm_openbook_vs_ataraxos",
+      "dev2_llm_oracle_vs_ataraxos"
+    ],
+    "n_clusters": 12,
+    "n_records_missing_pair_id": 0,
+    "n_records_missing_color": 0
+  },
+  "overall": {
+    "n": 24,
+    "wins": 1,
+    "draws": 0,
+    "losses": 23,
+    "score": 0.041666666666666664,
+    "win_rate": 0.041666666666666664,
+    "mean_outcome": -0.9166666666666666,
+    "wilson_low": 0.00739345616550581,
+    "wilson_high": 0.20241806478655933,
+    "cp_upper": 0.18289246975564633,
+    "zero_win_cp_upper": null,
+    "level": 0.95,
+    "n_pairs": 12,
+    "pair_mean_score": 0.041666666666666664,
+    "bootstrap": {
+      "point": 0.041666666666666664,
+      "ci_low": 0.0,
+      "ci_high": 0.125,
+      "level": 0.95,
+      "n": 24,
+      "n_clusters": 12,
+      "n_boot": 10000,
+      "seed": 0,
+      "bootstrap_mean": 0.041420833333333344,
+      "bootstrap_sd": 0.03942192321958444
+    },
+    "permutation": {
+      "n": 12,
+      "n_nonzero": 11,
+      "null": 0.5,
+      "mean_value": 0.041666666666666664,
+      "mean_diff": -0.4583333333333333,
+      "alternative": "two-sided",
+      "p_value": 0.0009765625,
+      "p_two_sided": 0.0009765625,
+      "p_greater": 1.0,
+      "p_less": 0.00048828125,
+      "exact": true,
+      "n_resamples": 2048,
+      "seed": 0
+    }
+  },
+  "groups": [
+    {
+      "label": "llm_generic vs ataraxos_ema_policy",
+      "summary": {
+        "n": 8,
+        "wins": 0,
+        "draws": 0,
+        "losses": 8,
+        "score": 0.0,
+        "win_rate": 0.0,
+        "mean_outcome": -1.0,
+        "wilson_low": 0.0,
+        "wilson_high": 0.3244075648838801,
+        "cp_upper": 0.3123439780663678,
+        "zero_win_cp_upper": 0.3123439780663678,
+        "level": 0.95,
+        "n_pairs": 4,
+        "pair_mean_score": 0.0,
+        "bootstrap": {
+          "point": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "level": 0.95,
+          "n": 8,
+          "n_clusters": 4,
+          "n_boot": 10000,
+          "seed": 0,
+          "bootstrap_mean": 0.0,
+          "bootstrap_sd": 0.0
+        },
+        "permutation": {
+          "n": 4,
+          "n_nonzero": 4,
+          "null": 0.5,
+          "mean_value": 0.0,
+          "mean_diff": -0.5,
+          "alternative": "two-sided",
+          "p_value": 0.125,
+          "p_two_sided": 0.125,
+          "p_greater": 1.0,
+          "p_less": 0.0625,
+          "exact": true,
+          "n_resamples": 16,
+          "seed": 0
+        }
+      }
+    },
+    {
+      "label": "llm_heuristic_oracle vs ataraxos_ema_policy",
+      "summary": {
+        "n": 8,
+        "wins": 0,
+        "draws": 0,
+        "losses": 8,
+        "score": 0.0,
+        "win_rate": 0.0,
+        "mean_outcome": -1.0,
+        "wilson_low": 0.0,
+        "wilson_high": 0.3244075648838801,
+        "cp_upper": 0.3123439780663678,
+        "zero_win_cp_upper": 0.3123439780663678,
+        "level": 0.95,
+        "n_pairs": 4,
+        "pair_mean_score": 0.0,
+        "bootstrap": {
+          "point": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "level": 0.95,
+          "n": 8,
+          "n_clusters": 4,
+          "n_boot": 10000,
+          "seed": 0,
+          "bootstrap_mean": 0.0,
+          "bootstrap_sd": 0.0
+        },
+        "permutation": {
+          "n": 4,
+          "n_nonzero": 4,
+          "null": 0.5,
+          "mean_value": 0.0,
+          "mean_diff": -0.5,
+          "alternative": "two-sided",
+          "p_value": 0.125,
+          "p_two_sided": 0.125,
+          "p_greater": 1.0,
+          "p_less": 0.0625,
+          "exact": true,
+          "n_resamples": 16,
+          "seed": 0
+        }
+      }
+    },
+    {
+      "label": "llm_openbook vs ataraxos_ema_policy",
+      "summary": {
+        "n": 8,
+        "wins": 1,
+        "draws": 0,
+        "losses": 7,
+        "score": 0.125,
+        "win_rate": 0.125,
+        "mean_outcome": -0.75,
+        "wilson_low": 0.02241749145005667,
+        "wilson_high": 0.47088818221285345,
+        "cp_upper": 0.47067940860113155,
+        "zero_win_cp_upper": null,
+        "level": 0.95,
+        "n_pairs": 4,
+        "pair_mean_score": 0.125,
+        "bootstrap": {
+          "point": 0.125,
+          "ci_low": 0.0,
+          "ci_high": 0.375,
+          "level": 0.95,
+          "n": 8,
+          "n_clusters": 4,
+          "n_boot": 10000,
+          "seed": 0,
+          "bootstrap_mean": 0.123675,
+          "bootstrap_sd": 0.10578274137985545
+        },
+        "permutation": {
+          "n": 4,
+          "n_nonzero": 3,
+          "null": 0.5,
+          "mean_value": 0.125,
+          "mean_diff": -0.375,
+          "alternative": "two-sided",
+          "p_value": 0.25,
+          "p_two_sided": 0.25,
+          "p_greater": 1.0,
+          "p_less": 0.125,
+          "exact": true,
+          "n_resamples": 8,
+          "seed": 0
+        }
+      }
+    }
+  ],
+  "color_strata": [
+    {
+      "group": "Overall (all valid games)",
+      "is_overall": true,
+      "color": 0,
+      "summary": {
+        "n": 12,
+        "wins": 1,
+        "draws": 0,
+        "losses": 11,
+        "score": 0.08333333333333333,
+        "win_rate": 0.08333333333333333,
+        "mean_outcome": -0.8333333333333334,
+        "wilson_low": 0.014865094404917123,
+        "wilson_high": 0.3538799111411169,
+        "cp_upper": 0.3386806684340324,
+        "zero_win_cp_upper": null,
+        "level": 0.95,
+        "n_pairs": 12,
+        "pair_mean_score": 0.08333333333333333,
+        "bootstrap": {
+          "point": 0.08333333333333333,
+          "ci_low": 0.0,
+          "ci_high": 0.25,
+          "level": 0.95,
+          "n": 12,
+          "n_clusters": 12,
+          "n_boot": 10000,
+          "seed": 0,
+          "bootstrap_mean": 0.08284166666666665,
+          "bootstrap_sd": 0.07884384643916889
+        },
+        "permutation": {
+          "n": 12,
+          "n_nonzero": 12,
+          "null": 0.5,
+          "mean_value": 0.08333333333333333,
+          "mean_diff": -0.4166666666666667,
+          "alternative": "two-sided",
+          "p_value": 0.00634765625,
+          "p_two_sided": 0.00634765625,
+          "p_greater": 0.999755859375,
+          "p_less": 0.003173828125,
+          "exact": true,
+          "n_resamples": 4096,
+          "seed": 0
+        }
+      }
+    },
+    {
+      "group": "Overall (all valid games)",
+      "is_overall": true,
+      "color": 1,
+      "summary": {
+        "n": 12,
+        "wins": 0,
+        "draws": 0,
+        "losses": 12,
+        "score": 0.0,
+        "win_rate": 0.0,
+        "mean_outcome": -1.0,
+        "wilson_low": 0.0,
+        "wilson_high": 0.2424940066552408,
+        "cp_upper": 0.22092219194555585,
+        "zero_win_cp_upper": 0.22092219194555585,
+        "level": 0.95,
+        "n_pairs": 12,
+        "pair_mean_score": 0.0,
+        "bootstrap": {
+          "point": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "level": 0.95,
+          "n": 12,
+          "n_clusters": 12,
+          "n_boot": 10000,
+          "seed": 0,
+          "bootstrap_mean": 0.0,
+          "bootstrap_sd": 0.0
+        },
+        "permutation": {
+          "n": 12,
+          "n_nonzero": 12,
+          "null": 0.5,
+          "mean_value": 0.0,
+          "mean_diff": -0.5,
+          "alternative": "two-sided",
+          "p_value": 0.00048828125,
+          "p_two_sided": 0.00048828125,
+          "p_greater": 1.0,
+          "p_less": 0.000244140625,
+          "exact": true,
+          "n_resamples": 4096,
+          "seed": 0
+        }
+      }
+    },
+    {
+      "group": "llm_generic vs ataraxos_ema_policy",
+      "is_overall": false,
+      "color": 0,
+      "summary": {
+        "n": 4,
+        "wins": 0,
+        "draws": 0,
+        "losses": 4,
+        "score": 0.0,
+        "win_rate": 0.0,
+        "mean_outcome": -1.0,
+        "wilson_low": 0.0,
+        "wilson_high": 0.4898908364545972,
+        "cp_upper": 0.527129195498412,
+        "zero_win_cp_upper": 0.527129195498412,
+        "level": 0.95,
+        "n_pairs": 4,
+        "pair_mean_score": 0.0,
+        "bootstrap": {
+          "point": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "level": 0.95,
+          "n": 4,
+          "n_clusters": 4,
+          "n_boot": 10000,
+          "seed": 0,
+          "bootstrap_mean": 0.0,
+          "bootstrap_sd": 0.0
+        },
+        "permutation": {
+          "n": 4,
+          "n_nonzero": 4,
+          "null": 0.5,
+          "mean_value": 0.0,
+          "mean_diff": -0.5,
+          "alternative": "two-sided",
+          "p_value": 0.125,
+          "p_two_sided": 0.125,
+          "p_greater": 1.0,
+          "p_less": 0.0625,
+          "exact": true,
+          "n_resamples": 16,
+          "seed": 0
+        }
+      }
+    },
+    {
+      "group": "llm_generic vs ataraxos_ema_policy",
+      "is_overall": false,
+      "color": 1,
+      "summary": {
+        "n": 4,
+        "wins": 0,
+        "draws": 0,
+        "losses": 4,
+        "score": 0.0,
+        "win_rate": 0.0,
+        "mean_outcome": -1.0,
+        "wilson_low": 0.0,
+        "wilson_high": 0.4898908364545972,
+        "cp_upper": 0.527129195498412,
+        "zero_win_cp_upper": 0.527129195498412,
+        "level": 0.95,
+        "n_pairs": 4,
+        "pair_mean_score": 0.0,
+        "bootstrap": {
+          "point": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "level": 0.95,
+          "n": 4,
+          "n_clusters": 4,
+          "n_boot": 10000,
+          "seed": 0,
+          "bootstrap_mean": 0.0,
+          "bootstrap_sd": 0.0
+        },
+        "permutation": {
+          "n": 4,
+          "n_nonzero": 4,
+          "null": 0.5,
+          "mean_value": 0.0,
+          "mean_diff": -0.5,
+          "alternative": "two-sided",
+          "p_value": 0.125,
+          "p_two_sided": 0.125,
+          "p_greater": 1.0,
+          "p_less": 0.0625,
+          "exact": true,
+          "n_resamples": 16,
+          "seed": 0
+        }
+      }
+    },
+    {
+      "group": "llm_heuristic_oracle vs ataraxos_ema_policy",
+      "is_overall": false,
+      "color": 0,
+      "summary": {
+        "n": 4,
+        "wins": 0,
+        "draws": 0,
+        "losses": 4,
+        "score": 0.0,
+        "win_rate": 0.0,
+        "mean_outcome": -1.0,
+        "wilson_low": 0.0,
+        "wilson_high": 0.4898908364545972,
+        "cp_upper": 0.527129195498412,
+        "zero_win_cp_upper": 0.527129195498412,
+        "level": 0.95,
+        "n_pairs": 4,
+        "pair_mean_score": 0.0,
+        "bootstrap": {
+          "point": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "level": 0.95,
+          "n": 4,
+          "n_clusters": 4,
+          "n_boot": 10000,
+          "seed": 0,
+          "bootstrap_mean": 0.0,
+          "bootstrap_sd": 0.0
+        },
+        "permutation": {
+          "n": 4,
+          "n_nonzero": 4,
+          "null": 0.5,
+          "mean_value": 0.0,
+          "mean_diff": -0.5,
+          "alternative": "two-sided",
+          "p_value": 0.125,
+          "p_two_sided": 0.125,
+          "p_greater": 1.0,
+          "p_less": 0.0625,
+          "exact": true,
+          "n_resamples": 16,
+          "seed": 0
+        }
+      }
+    },
+    {
+      "group": "llm_heuristic_oracle vs ataraxos_ema_policy",
+      "is_overall": false,
+      "color": 1,
+      "summary": {
+        "n": 4,
+        "wins": 0,
+        "draws": 0,
+        "losses": 4,
+        "score": 0.0,
+        "win_rate": 0.0,
+        "mean_outcome": -1.0,
+        "wilson_low": 0.0,
+        "wilson_high": 0.4898908364545972,
+        "cp_upper": 0.527129195498412,
+        "zero_win_cp_upper": 0.527129195498412,
+        "level": 0.95,
+        "n_pairs": 4,
+        "pair_mean_score": 0.0,
+        "bootstrap": {
+          "point": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "level": 0.95,
+          "n": 4,
+          "n_clusters": 4,
+          "n_boot": 10000,
+          "seed": 0,
+          "bootstrap_mean": 0.0,
+          "bootstrap_sd": 0.0
+        },
+        "permutation": {
+          "n": 4,
+          "n_nonzero": 4,
+          "null": 0.5,
+          "mean_value": 0.0,
+          "mean_diff": -0.5,
+          "alternative": "two-sided",
+          "p_value": 0.125,
+          "p_two_sided": 0.125,
+          "p_greater": 1.0,
+          "p_less": 0.0625,
+          "exact": true,
+          "n_resamples": 16,
+          "seed": 0
+        }
+      }
+    },
+    {
+      "group": "llm_openbook vs ataraxos_ema_policy",
+      "is_overall": false,
+      "color": 0,
+      "summary": {
+        "n": 4,
+        "wins": 1,
+        "draws": 0,
+        "losses": 3,
+        "score": 0.25,
+        "win_rate": 0.25,
+        "mean_outcome": -0.5,
+        "wilson_low": 0.0455872608097006,
+        "wilson_high": 0.699358157417598,
+        "cp_upper": 0.7513953742698181,
+        "zero_win_cp_upper": null,
+        "level": 0.95,
+        "n_pairs": 4,
+        "pair_mean_score": 0.25,
+        "bootstrap": {
+          "point": 0.25,
+          "ci_low": 0.0,
+          "ci_high": 0.75,
+          "level": 0.95,
+          "n": 4,
+          "n_clusters": 4,
+          "n_boot": 10000,
+          "seed": 0,
+          "bootstrap_mean": 0.24735,
+          "bootstrap_sd": 0.2115654827597109
+        },
+        "permutation": {
+          "n": 4,
+          "n_nonzero": 4,
+          "null": 0.5,
+          "mean_value": 0.25,
+          "mean_diff": -0.25,
+          "alternative": "two-sided",
+          "p_value": 0.625,
+          "p_two_sided": 0.625,
+          "p_greater": 0.9375,
+          "p_less": 0.3125,
+          "exact": true,
+          "n_resamples": 16,
+          "seed": 0
+        }
+      }
+    },
+    {
+      "group": "llm_openbook vs ataraxos_ema_policy",
+      "is_overall": false,
+      "color": 1,
+      "summary": {
+        "n": 4,
+        "wins": 0,
+        "draws": 0,
+        "losses": 4,
+        "score": 0.0,
+        "win_rate": 0.0,
+        "mean_outcome": -1.0,
+        "wilson_low": 0.0,
+        "wilson_high": 0.4898908364545972,
+        "cp_upper": 0.527129195498412,
+        "zero_win_cp_upper": 0.527129195498412,
+        "level": 0.95,
+        "n_pairs": 4,
+        "pair_mean_score": 0.0,
+        "bootstrap": {
+          "point": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0,
+          "level": 0.95,
+          "n": 4,
+          "n_clusters": 4,
+          "n_boot": 10000,
+          "seed": 0,
+          "bootstrap_mean": 0.0,
+          "bootstrap_sd": 0.0
+        },
+        "permutation": {
+          "n": 4,
+          "n_nonzero": 4,
+          "null": 0.5,
+          "mean_value": 0.0,
+          "mean_diff": -0.5,
+          "alternative": "two-sided",
+          "p_value": 0.125,
+          "p_two_sided": 0.125,
+          "p_greater": 1.0,
+          "p_less": 0.0625,
+          "exact": true,
+          "n_resamples": 16,
+          "seed": 0
+        }
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "agent_a": "llm_generic",
+      "agent_b": "llm_openbook",
+      "opponent": "ataraxos_ema_policy",
+      "n_pairs": 4,
+      "n_only_a": 0,
+      "n_only_b": 0,
+      "mean_a": 0.0,
+      "mean_b": 0.125,
+      "delta": -0.125,
+      "ci_low": -0.375,
+      "ci_high": 0.0,
+      "p_two_sided": 1.0,
+      "p_greater": 1.0,
+      "p_less": 0.5,
+      "permutation_exact": true,
+      "setup_checked": 4,
+      "setup_matched": 4
+    },
+    {
+      "agent_a": "llm_generic",
+      "agent_b": "llm_oracle",
+      "opponent": null,
+      "error": "no common opponent between the two selected agents"
+    }
+  ],
+  "diagnostics": {
+    "terminations": [
+      {
+        "termination": "wipe_out",
+        "count": 18,
+        "share": 0.75
+      },
+      {
+        "termination": "flag_capture",
+        "count": 6,
+        "share": 0.25
+      }
+    ],
+    "plies": {
+      "n": 24,
+      "mean": 380.5,
+      "median": 367.0,
+      "min": 141.0,
+      "max": 645.0
+    },
+    "duration_sec": {
+      "n": 24,
+      "mean": 24.466784969833338,
+      "median": 24.48529033500006,
+      "min": 9.334813940000004,
+      "max": 38.07162534600002
+    },
+    "think_sec": {
+      "n": 24,
+      "mean": 15.879605504499674,
+      "median": 15.742613951001204,
+      "min": 5.864244115997053,
+      "max": 24.615612193001425
+    },
+    "pairs": {
+      "n_clusters": 12,
+      "n_complete_color_pairs": 12,
+      "n_partial_pairs": 0
+    },
+    "setups": {
+      "n_unique_challenger": 4,
+      "n_unique_opponent": 4,
+      "n_unique_challenger_opponent_pairs": 4
+    }
+  },
+  "warnings": []
+}

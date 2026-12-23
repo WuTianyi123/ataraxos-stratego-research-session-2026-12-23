@@ -1,0 +1,54 @@
+{
+  "schema": "strategro-study-final-design-v1",
+  "frozen_code_manifest": "experiments/freeze_manifest.json",
+  "scenario_file": "experiments/scenarios/final.json",
+  "scenario_sha256": "5eb1f88ead230b2c47d6ec117601692d784f60ba0c070b64b97fb5302db966c8",
+  "scenario_seed": "17115025433075270886",
+  "n_pairs": 30,
+  "pair_rule": "pair k = (arr_challenger, arr_opponent), sampled without replacement from the 1000 EMA arrangements. Game A: challenger=P0 with arr_challenger, opponent=P1 with arr_opponent. Game B: challenger=P1 with arr_challenger, opponent=P0 with arr_opponent. Same two setups; colors swapped.",
+  "conditions": [
+    {
+      "agent_key": "llm_generic",
+      "agent_name": "llm_generic",
+      "opponent": "ataraxos_ema_policy",
+      "n_pairs": 30,
+      "games": 60,
+      "role": "primary; closed-book LLM heuristic (T0)"
+    },
+    {
+      "agent_key": "llm_openbook",
+      "agent_name": "llm_openbook",
+      "opponent": "ataraxos_ema_policy",
+      "n_pairs": 30,
+      "games": 60,
+      "role": "secondary; same heuristic + public EMA arrangement pool particle filter (T2)"
+    },
+    {
+      "agent_key": "llm_oracle",
+      "agent_name": "llm_heuristic_oracle",
+      "opponent": "ataraxos_ema_policy",
+      "n_pairs": 30,
+      "games": 60,
+      "role": "upper-bound ablation; same heuristic + true hidden types (not a legitimate agent)"
+    },
+    {
+      "agent_key": "random",
+      "agent_name": "random",
+      "opponent": "ataraxos_ema_policy",
+      "n_pairs": 30,
+      "games": 60,
+      "role": "floor baseline"
+    },
+    {
+      "agent_key": "greedy",
+      "agent_name": "greedy",
+      "opponent": "ataraxos_ema_policy",
+      "n_pairs": 30,
+      "games": 60,
+      "role": "simple public-info greedy baseline"
+    }
+  ],
+  "common_random_numbers": "All conditions use the same scenario and the same per-(pair,color) RNG seed; Ataraxos sampling is therefore paired across conditions.",
+  "runtime": "WSL2 Debian 12, RTX 2060 6GB, torch 2.4.1+cu124, OMP_NUM_THREADS=1; B=1; 2 shards per condition",
+  "notes": "Candidate/agent hashes were frozen before final scenario generation. A harness-only seed-normalization fix (64-bit scenario seed -> uint32 for numpy) landed before any final game; the freeze manifest was recomputed then. No final-result-dependent candidate changes."
+}

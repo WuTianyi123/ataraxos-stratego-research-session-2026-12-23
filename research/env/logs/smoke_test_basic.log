@@ -1,0 +1,80 @@
+/home/wutianyi/micromamba/envs/torch/lib/python3.11/site-packages/torch/cuda/__init__.py:58: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[smoke] wandb_shim_installed=True
+[smoke] pystratego=/mnt/e/project/双陆棋研究/repos/ataraxos/build/pystratego.cpython-311-x86_64-linux-gnu.so
+[smoke] torch=2.4.1 cuda=12.4 device=NVIDIA GeForce RTX 2060 capability=(7, 5)
+[smoke] loaded EMA model in 0.63s; arrangements: 2 lists x 1000 strings x len 40
+[smoke] model params=14,776,323 dtypes=['torch.float32'] training=True
+[µstratego:1798012523.519|>INFO] [stratego.cu:073] =========================================================
+[µstratego:1798012523.519|>INFO] [stratego.cu:074] =                        µSTRATEGO                      =
+[µstratego:1798012523.519|>INFO] [stratego.cu:075] =                      Rollout Buffer                   =
+[µstratego:1798012523.519|>INFO] [stratego.cu:076] =========================================================
+[µstratego:1798012523.519|>INFO] [stratego.cu:077] Env configuration
+[µstratego:1798012523.519|>INFO] [stratego.cu:078]   * Buffer size              : 296 rows  x  1 envs
+[µstratego:1798012523.519|>INFO] [stratego.cu:079]   * Float dtype              : Float
+[µstratego:1798012523.519|>INFO] [stratego.cu:080]   * CUDA device              : 0
+[µstratego:1798012523.519|>INFO] [stratego.cu:081]   * Compilation mode         : RELEASE (NDEBUG)
+[µstratego:1798012523.519|>INFO] [stratego.cu:082]   * Move memory              : 86
+[µstratego:1798012523.519|>INFO] [stratego.cu:083]   * Max num moves            : 4000
+[µstratego:1798012523.519|>INFO] [stratego.cu:084]   * Reset behavior           : RANDOM_JB_CLASSIC_BOARD
+[µstratego:1798012523.520|>INFO] [stratego.cu:143] ---------------------------------------------------------
+[µstratego:1798012523.520|>INFO] [stratego.cu:144] CUDA allocations
+[µstratego:1798012523.520|>INFO] [stratego.cu:145]   * legal_action_mask                :    0.0018 MBytes
+[µstratego:1798012523.520|>INFO] [stratego.cu:146]   * board_state_tensor               :    0.1420 MBytes
+[µstratego:1798012523.520|>INFO] [stratego.cu:147]   * move_summary_history_tensor      :    0.0005 MBytes
+[µstratego:1798012523.520|>INFO] [stratego.cu:148]   * infostate_tensor                 :    0.1764 MBytes
+[µstratego:1798012523.520|>INFO] [stratego.cu:149]   * reward_pl0                       :    0.0000 MBytes
+[µstratego:1798012523.520|>INFO] [stratego.cu:150]   * is_unknown_piece                 :    0.0001 MBytes
+[µstratego:1798012523.520|>INFO] [stratego.cu:151]   * piece_type_onehot                :    0.0014 MBytes
+[µstratego:1798012523.520|>INFO] [stratego.cu:152]   * two_square_rule_applies          :    0.0000 MBytes
+[µstratego:1798012523.520|>INFO] [stratego.cu:153]   * distrib_                         :    0.0072 MBytes
+[µstratego:1798012523.520|>INFO] [stratego.cu:154]   * init_offset_red_                 :    0.0012 MBytes
+[µstratego:1798012523.520|>INFO] [stratego.cu:155]   * init_offset_blue_                :    0.0012 MBytes
+[µstratego:1798012523.520|>INFO] [stratego.cu:156]   * private_action_mask_             :    0.0018 MBytes
+[µstratego:1798012523.520|>INFO] [stratego.cu:157]   * d_boards_                        :    0.5683 MBytes
+[µstratego:1798012523.520|>INFO] [stratego.cu:158]   * d_zero_boards_                   :    0.5683 MBytes
+[µstratego:1798012523.520|>INFO] [stratego.cu:159]   * d_num_moves_                     :    0.0012 MBytes
+[µstratego:1798012523.520|>INFO] [stratego.cu:160]   * d_num_moves_since_last_attack_   :    0.0012 MBytes
+[µstratego:1798012523.520|>INFO] [stratego.cu:161]   * d_num_moves_since_reset_         :    0.0012 MBytes
+[µstratego:1798012523.520|>INFO] [stratego.cu:162]   * d_terminated_since_              :    0.0003 MBytes
+[µstratego:1798012523.520|>INFO] [stratego.cu:163]   * d_flag_captured_                 :    0.0003 MBytes
+[µstratego:1798012523.520|>INFO] [stratego.cu:164]   * d_has_legal_movement_            :    0.0003 MBytes
+[µstratego:1798012523.520|>INFO] [stratego.cu:165]   * d_twosquare_state_red_           :    0.0012 MBytes
+[µstratego:1798012523.520|>INFO] [stratego.cu:166]   * d_init_twosquare_state_red_      :    0.0000 MBytes
+[µstratego:1798012523.520|>INFO] [stratego.cu:167]   * d_twosquare_state_blue_          :    0.0012 MBytes
+[µstratego:1798012523.520|>INFO] [stratego.cu:168]   * d_init_twosquare_state_blue_     :    0.0000 MBytes
+[µstratego:1798012523.520|>INFO] [stratego.cu:169]   * d_action_history_                :    0.0012 MBytes
+[µstratego:1798012523.520|>INFO] [stratego.cu:170]   * d_move_summary_history_          :    0.0018 MBytes
+[µstratego:1798012523.520|>INFO] [stratego.cu:171]   * d_illegal_chase_actions_         :    0.2486 MBytes
+[µstratego:1798012523.520|>INFO] [stratego.cu:172]   * d_scratch_                       :    0.0018 MBytes
+[µstratego:1798012523.520|>INFO] [stratego.cu:173]   * d_unknown_piece_type_onehot_     :    0.0006 MBytes
+[µstratego:1798012523.520|>INFO] [stratego.cu:174]   * d_unknown_piece_has_moved_       :    0.0000 MBytes
+[µstratego:1798012523.520|>INFO] [stratego.cu:175]   * d_unknown_piece_position_onehot_ :    0.0040 MBytes
+[µstratego:1798012523.520|>INFO] [stratego.cu:176]   * d_chase_state_.last_dst_pos      :    0.0006 MBytes
+[µstratego:1798012523.520|>INFO] [stratego.cu:177]   * d_chase_state_.last_src_pos      :    0.0006 MBytes
+[µstratego:1798012523.520|>INFO] [stratego.cu:178]   * d_chase_state_.chase_length      :    0.0024 MBytes
+[µstratego:1798012523.520|>INFO] [stratego.cu:180]   > CUDA TOTAL                       :    1.7386 MBytes
+[µstratego:1798012523.520|>INFO] [stratego.cu:181] =========================================================
+[µstratego:1798012523.520|>INFO] [stratego.cu:188] Constructed CUDA random number generator (seed: 6700570042957511)
+[µstratego:1798012523.533|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 89526)
+[µstratego:1798012523.662|>INFO] [stratego_board.cu:550] ...done
+[smoke] env created in 0.26s: num_envs=1 traj_len_per_player=101 move_memory=86 full_info=0 barrage=0 max_num_moves=4000 max_num_moves_between_attacks=200 obs_shape=(441, 10, 10) action_dim=1800 device=cuda:0
+[µstratego:1798012523.772|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1000)
+[µstratego:1798012523.774|>INFO] [stratego_board.cu:550] ...done
+[smoke] reset: step=0 current_player=0 current_acting_player=0 num_moves=[0] num_moves_since_reset=[0] is_terminal=[False]
+[smoke] infostate shape=(1, 441, 10, 10) dtype=torch.float32 device=cuda:0
+[smoke] piece_ids shape=(1, 10, 10) dtype=torch.uint8 range=[0,255]
+[smoke] legal_action_mask shape=(1, 1800) dtype=torch.bool num_legal=6
+[smoke] --- single forward ---
+[smoke] forward done in 0.7334s; action=[338] value=[[-0.9805217385292053, -1.6031053066253662, -0.8589321970939636]] log_prob=[-0.5599308013916016] logits_shape=(1, 1800)
+[smoke] action_is_legal=[True]
+[smoke] action abs coordinates (src,dst)=[(38, 48)]
+[smoke] applied action: num_moves [0] -> [1] (acting player was 0, now current_player=1); is_terminal=[False] is_newly_terminal=[False] reward_pl0=[0.0]
+[smoke] board_str(len=200) head='B@M@B@B@F@D@H@L@G@F@E@B@D@D@E@F@H@D@E@H@J@E@H@D@E@G@C@G@J@F@'
+[smoke] --- benchmark: 10 forwards (no grad, same state) ---
+[smoke] forward times: [0.0099, 0.0093, 0.0103, 0.0076, 0.0075, 0.0074, 0.0074, 0.0066, 0.0072, 0.0064]
+[smoke] forward mean=0.0080s median=0.0075s min=0.0064s max=0.0103s
+[smoke] cuda max_memory_allocated=73979904 (70.6 MiB), max_memory_reserved=312475648 (298.0 MiB)
+[smoke] cuda memory_allocated_now=67.3 MiB
+[smoke] OK
+[µstratego:1798012524.648|>INFO] [stratego.cu:596] Tearing down rollout buffer

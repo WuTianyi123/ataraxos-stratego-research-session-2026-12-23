@@ -1,0 +1,30 @@
+/home/wutianyi/micromamba/envs/torch/lib/python3.11/site-packages/torch/cuda/__init__.py:58: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[run_eval] run_id=dev2_llm_oracle_vs_ataraxos agent=llm_heuristic_oracle opponent=ataraxos_ema_policy pairs=4
+[dev2_llm_oracle_vs_ataraxos] pair 0 color 0: outcome=-1 plies=292 term=wipe_out wall=18.9s think=12.7s err=None
+[dev2_llm_oracle_vs_ataraxos] pair 0 color 1: outcome=-1 plies=287 term=wipe_out wall=19.8s think=12.8s err=None
+[dev2_llm_oracle_vs_ataraxos] pair 1 color 0: outcome=-1 plies=462 term=wipe_out wall=29.9s think=19.4s err=None
+[dev2_llm_oracle_vs_ataraxos] pair 1 color 1: outcome=-1 plies=377 term=wipe_out wall=26.8s think=17.1s err=None
+[dev2_llm_oracle_vs_ataraxos] pair 2 color 0: outcome=-1 plies=280 term=wipe_out wall=22.3s think=14.9s err=None
+[dev2_llm_oracle_vs_ataraxos] pair 2 color 1: outcome=-1 plies=275 term=flag_capture wall=18.7s think=12.5s err=None
+[dev2_llm_oracle_vs_ataraxos] pair 3 color 0: outcome=-1 plies=608 term=wipe_out wall=36.5s think=23.6s err=None
+[dev2_llm_oracle_vs_ataraxos] pair 3 color 1: outcome=-1 plies=357 term=flag_capture wall=19.2s think=12.7s err=None
+[run_eval] done in 192.2s; total records in memory=8
+[µstratego:1798012935.212|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 89526)
+[µstratego:1798012935.402|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798012935.551|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798012935.553|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798012954.637|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798012954.688|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798012974.476|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798012974.505|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798013004.201|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798013004.202|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798013031.051|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798013031.052|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798013053.296|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798013053.297|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798013072.193|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798013072.224|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798013108.561|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798013108.563|>INFO] [stratego_board.cu:550] ...done

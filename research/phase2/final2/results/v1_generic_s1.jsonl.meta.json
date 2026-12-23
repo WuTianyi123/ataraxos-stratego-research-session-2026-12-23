@@ -1,0 +1,25 @@
+{
+  "agent": "v1_generic",
+  "agent_class": "v1",
+  "mode": "generic",
+  "preset": "v2",
+  "features": null,
+  "weights": null,
+  "scenario_file": "experiments/scenarios/final2.json",
+  "scenario_seed": 224203020566978968,
+  "pair_ids": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "out": "phase2/final2/results/v1_generic_s1.jsonl",
+  "started_at": "2026-12-23T17:54:22+0800",
+  "opponent": "ataraxos_ema_policy"
+}

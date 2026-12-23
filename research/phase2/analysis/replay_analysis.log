@@ -1,0 +1,5 @@
+[replay] 180 records, workers=4
+[replay] wrote phase2/analysis in 226.36s (then postprocess_metrics.py corrected termination; see loss_metrics.json meta)
+[generic] n=60 W-D-L=3-0-57 score=0.050 plies=350 finaldiff=-33.3 regret=0.67 blunder2=13.1% blunder5=1.8%
+[openbook] n=60 W-D-L=7-2-51 score=0.133 plies=364 finaldiff=-19.6 regret=0.02 blunder2=0.3% blunder5=0.0%
+[oracle] n=60 W-D-L=7-0-53 score=0.117 plies=374 finaldiff=-19.0 regret=0.00 blunder2=0.0% blunder5=0.0%

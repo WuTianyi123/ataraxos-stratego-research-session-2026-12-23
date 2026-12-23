@@ -1,0 +1,29 @@
+{
+  "schema": "strategro-study-scenarios-v1",
+  "created_at": "2026-12-23T16:00:25+0800",
+  "seed": 20261224,
+  "n_pairs": 4,
+  "arrangement_pool": "repos/ataraxos/pretrained/final_run/ema_arrangements42400.pkl",
+  "pairs": [
+    {
+      "pair_id": 0,
+      "arr_challenger": "JEBDDCEGBMEFDJBIEIHBDKDGDGDDHFLEFBHFIGHB",
+      "arr_opponent": "BMBBEEEBDBEBGDFHJDDHDDDDFEFKCGIHFLGIHJIG"
+    },
+    {
+      "pair_id": 1,
+      "arr_challenger": "HBBHDDEMBEIEDCKFBBFGDFGDFJGEDJDIELHGDHIB",
+      "arr_opponent": "MBCBFIGHDEEEEHGEKDDBJHDGGHIJDFBFLIFDBDDB"
+    },
+    {
+      "pair_id": 2,
+      "arr_challenger": "BEDMBEHBGHDEDFFBIDDGBEFCILDDJJBIDKHFHGEG",
+      "arr_opponent": "MIEBEHBHFBBICDIDGJBEDKHEGFDEGDDDLFDGJBHF"
+    },
+    {
+      "pair_id": 3,
+      "arr_challenger": "BMBHEFDIDFGBEIFDFCDJLDGGDHDHHEIGBBDJKEEB",
+      "arr_opponent": "MBHDBEGBDFBHFFBCDIILBDGKDGEEEJDHFDHDJEIG"
+    }
+  ]
+}

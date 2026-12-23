@@ -1,0 +1,90 @@
+=== pwd ===
+/mnt/e/project/双陆棋研究/repos/ataraxos
+=== pybind flags ===
+/home/wutianyi/micromamba/envs/torch/lib/python3.11/site-packages/torch/cuda/__init__.py:58: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+-DPYBIND11_COMPILER_TYPE=\"_gcc\" -DPYBIND11_STDLIB=\"_libstdcpp\" -DPYBIND11_BUILD_ABI=\"_cxxabi1011\"
+=== pybind11 dir ===
+total 72
+drwxrwxrwx 1 wutianyi wutianyi  4096 Feb 19  2026 .
+drwxrwxrwx 1 wutianyi wutianyi  4096 Feb 19  2026 ..
+-rwxrwxrwx 1 wutianyi wutianyi  1271 Feb 19  2026 .appveyor.yml
+-rwxrwxrwx 1 wutianyi wutianyi   996 Feb 19  2026 .clang-format
+-rwxrwxrwx 1 wutianyi wutianyi  2605 Feb 19  2026 .clang-tidy
+-rwxrwxrwx 1 wutianyi wutianyi  2196 Feb 19  2026 .cmake-format.yaml
+-rwxrwxrwx 1 wutianyi wutianyi 14140 Feb 19  2026 CMakeLists.txt
+-rwxrwxrwx 1 wutianyi wutianyi  1308 Feb 19  2026 .codespell-ignore-lines
+drwxrwxrwx 1 wutianyi wutianyi  4096 Feb 19  2026 docs
+-rwxrwxrwx 1 wutianyi wutianyi    18 Feb 19  2026 .gitattributes
+drwxrwxrwx 1 wutianyi wutianyi  4096 Feb 19  2026 .github
+-rwxrwxrwx 1 wutianyi wutianyi   502 Feb 19  2026 .gitignore
+drwxrwxrwx 1 wutianyi wutianyi  4096 Feb 19  2026 include
+-rwxrwxrwx 1 wutianyi wutianyi  1684 Feb 19  2026 LICENSE
+-rwxrwxrwx 1 wutianyi wutianyi   247 Feb 19  2026 MANIFEST.in
+-rwxrwxrwx 1 wutianyi wutianyi  2897 Feb 19  2026 noxfile.py
+-rwxrwxrwx 1 wutianyi wutianyi  3702 Feb 19  2026 .pre-commit-config.yaml
+drwxrwxrwx 1 wutianyi wutianyi  4096 Feb 19  2026 pybind11
+-rwxrwxrwx 1 wutianyi wutianyi  2078 Feb 19  2026 pyproject.toml
+pybind11/CMakeLists.txt
+=== torch libs ===
+/home/wutianyi/micromamba/envs/torch/lib/python3.11/site-packages/torch/cuda/__init__.py:58: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+libc10_cuda.so
+libc10.so
+libcaffe2_nvrtc.so
+libcudnn_adv.so.9
+libcudnn_cnn.so.9
+libcudnn_engines_precompiled.so.9
+libcudnn_engines_runtime_compiled.so.9
+libcudnn_graph.so.9
+libcudnn_heuristic.so.9
+libcudnn_ops.so.9
+libcudnn.so.9
+libcupti-fba0c061.so.12
+libcusparseLt-f80c68d1.so.0
+libshm.so
+libtorch_cpu.so
+libtorch_cuda_linalg.so
+libtorch_cuda.so
+libtorch_global_deps.so
+libtorch_python.so
+libtorch.so
+=== nvcc host compiler ===
+Build cuda_12.4.r12.4/compiler.33961263_0
+=== cmake paths ===
+-rwxr-xr-x 1 wutianyi wutianyi  178 Dec 23 15:19 /home/wutianyi/venvs/ataraxos/bin/cmake
+
+/home/wutianyi/venvs/ataraxos/bin/:
+total 424
+drwxr-xr-x 2 wutianyi wutianyi   4096 Dec 23 15:19 .
+drwxr-xr-x 5 wutianyi wutianyi   4096 Dec 23 15:19 ..
+-rw-r--r-- 1 wutianyi wutianyi   2006 Dec 23 15:19 activate
+-rw-r--r-- 1 wutianyi wutianyi    932 Dec 23 15:19 activate.csh
+-rw-r--r-- 1 wutianyi wutianyi   2208 Dec 23 15:19 activate.fish
+-rw-r--r-- 1 wutianyi wutianyi   9033 Dec 23 15:19 Activate.ps1
+/home/wutianyi/micromamba/envs/torch/bin/cmake
+/home/wutianyi/venvs/ataraxos/bin/cmake
+=== torch cuda arch support ===
+/home/wutianyi/micromamba/envs/torch/lib/python3.11/site-packages/torch/cuda/__init__.py:58: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+['sm_50', 'sm_60', 'sm_61', 'sm_70', 'sm_75', 'sm_80', 'sm_86', 'sm_90']
+=== tests imports ===
+continuous_chase_games
+continuous_chase_games_new
+continuous_chase_new.py
+continuous_chase.py
+__init__.py
+instantiate_fail_game.txt
+nv.py
+old_buffer.py
+strategus_games
+test_action_transforms.py
+analysis
+collect
+eval
+gen
+profile
+submit.py
+timers
+train
+vis

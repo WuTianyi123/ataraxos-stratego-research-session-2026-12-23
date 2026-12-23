@@ -1,0 +1,28 @@
+{
+  "run_id": "final_llm_generic_vs_ataraxos",
+  "agent": "llm_generic",
+  "opponent": "ataraxos_ema_policy",
+  "scenario_file": "experiments/scenarios/final.json",
+  "scenario_seed": 17115025433075270886,
+  "pairs_requested": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "out": "experiments/results/final/llm_generic_vs_ataraxos_s0.jsonl",
+  "started_at": "2026-12-23T16:09:18+0800",
+  "host": "WSL2 Debian, RTX 2060 6GB, torch 2.4.1+cu124",
+  "note": "sequential single-env protocol; Ataraxos EMA policy-only (no search)"
+}

@@ -1,0 +1,66 @@
+/home/wutianyi/micromamba/envs/torch/lib/python3.11/site-packages/torch/cuda/__init__.py:58: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[phase2-eval] abl_v1_advcap mode=generic pairs=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[abl_v1_advcap] pair 0 color 0: outcome=-1 plies=332 term=wipe_out wall=18.7s think=10.1s err=None
+[abl_v1_advcap] pair 0 color 1: outcome=-1 plies=423 term=wipe_out wall=22.7s think=11.9s err=None
+[abl_v1_advcap] pair 1 color 0: outcome=-1 plies=450 term=wipe_out wall=23.8s think=12.3s err=None
+[abl_v1_advcap] pair 1 color 1: outcome=-1 plies=429 term=flag_capture wall=23.4s think=12.3s err=None
+[abl_v1_advcap] pair 2 color 0: outcome=-1 plies=286 term=wipe_out wall=15.4s think=7.9s err=None
+[abl_v1_advcap] pair 2 color 1: outcome=-1 plies=439 term=flag_capture wall=23.9s think=12.1s err=None
+[abl_v1_advcap] pair 3 color 0: outcome=-1 plies=464 term=wipe_out wall=24.4s think=12.5s err=None
+[abl_v1_advcap] pair 3 color 1: outcome=-1 plies=417 term=wipe_out wall=21.7s think=11.4s err=None
+[abl_v1_advcap] pair 4 color 0: outcome=-1 plies=278 term=wipe_out wall=15.1s think=7.6s err=None
+[abl_v1_advcap] pair 4 color 1: outcome=-1 plies=554 term=wipe_out wall=28.0s think=14.5s err=None
+[abl_v1_advcap] pair 5 color 0: outcome=-1 plies=548 term=wipe_out wall=26.4s think=13.9s err=None
+[abl_v1_advcap] pair 5 color 1: outcome=-1 plies=505 term=flag_capture wall=22.5s think=11.8s err=None
+[abl_v1_advcap] pair 6 color 0: outcome=-1 plies=386 term=wipe_out wall=15.7s think=8.0s err=None
+[abl_v1_advcap] pair 6 color 1: outcome=-1 plies=598 term=wipe_out wall=23.6s think=12.2s err=None
+[abl_v1_advcap] pair 7 color 0: outcome=-1 plies=446 term=wipe_out wall=17.2s think=9.0s err=None
+[abl_v1_advcap] pair 7 color 1: outcome=+1 plies=52 term=wipe_out wall=2.1s think=1.1s err=None
+[abl_v1_advcap] pair 8 color 0: outcome=-1 plies=561 term=wipe_out wall=22.6s think=11.9s err=None
+[abl_v1_advcap] pair 8 color 1: outcome=-1 plies=391 term=wipe_out wall=13.3s think=6.9s err=None
+[abl_v1_advcap] pair 9 color 0: outcome=-1 plies=396 term=wipe_out wall=12.8s think=6.8s err=None
+[abl_v1_advcap] pair 9 color 1: outcome=-1 plies=367 term=flag_capture wall=7.9s think=4.3s err=None
+[phase2-eval] done in 381.4s records=20
+[µstratego:1798018710.673|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 89526)
+[µstratego:1798018710.874|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798018710.965|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798018710.967|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798018729.674|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798018729.675|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798018752.409|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798018752.410|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798018776.263|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798018776.265|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798018799.710|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798018799.721|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798018815.086|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798018815.089|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798018838.991|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798018838.992|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798018863.401|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798018863.403|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798018885.155|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798018885.162|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798018900.237|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798018900.239|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798018928.287|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798018928.288|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798018954.652|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798018954.653|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798018977.123|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798018977.125|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798018992.865|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798018992.867|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798019016.511|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798019016.512|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798019033.676|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798019033.677|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798019035.815|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798019035.817|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798019058.396|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798019058.397|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798019071.677|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798019071.678|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798019084.444|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798019084.445|>INFO] [stratego_board.cu:550] ...done

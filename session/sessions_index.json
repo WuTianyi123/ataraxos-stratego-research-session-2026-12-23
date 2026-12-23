@@ -1,0 +1,46 @@
+{
+  "main_session_id": "session-b2aeab7a-67f0-454c-badb-8143a3562ee3",
+  "main_source": "C:\\Users\\WuTianyi\\.dsh\\sessions\\--E-project-~53CC~9646~68CB~7814~7A76--\\session-b2aeab7a-67f0-454c-badb-8143a3562ee3\\session.v4.jsonl.zstd",
+  "children": [
+    {
+      "name": "ataraxos-auditor",
+      "label": "审计 Ataraxos 论文与模型",
+      "childId": "47bc7e0b-cd95-46f2-b9a8-cec6d146d2f1"
+    },
+    {
+      "name": "strategy-researcher",
+      "label": "Stratego 策略与评测方法调研",
+      "childId": "cc9dbfd5-20b8-4f3d-96d7-5ea64ad97446"
+    },
+    {
+      "name": "engine-builder",
+      "label": "编译官方 Ataraxos 引擎",
+      "childId": "9823f1ba-a2bb-4799-97ac-7545b0944a3e"
+    },
+    {
+      "name": "heuristic-author",
+      "label": "实现 LLM 启发式 Stratego agent",
+      "childId": "a70c6d7c-ec6c-4859-b8a3-38ed4a5bac71"
+    },
+    {
+      "name": "strong-bot-scout",
+      "label": "强传统 bot 战术经验提取",
+      "childId": "a20c1e6e-602f-4040-b491-ac86746f99c9"
+    },
+    {
+      "name": "loss-analyst",
+      "label": "Phase2 逐局失败机制诊断",
+      "childId": "1bf02a5e-e8bd-46f1-aadb-8d4b98ef1c7d"
+    },
+    {
+      "name": "search-engineer",
+      "label": "Phase2 浅搜索/PIMC 原型",
+      "childId": "0d6465d0-3882-421e-9d61-295d999395ac"
+    },
+    {
+      "name": "heuristic-v2-author",
+      "label": "Phase2 heuristic v2 补丁实现",
+      "childId": "cdc98b60-af3f-4300-949f-d1779c2425c9"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "run_id": "dev_generic_vs_random",
+  "agent": "llm_generic",
+  "opponent": "random",
+  "scenario_file": "experiments/scenarios/dev.json",
+  "scenario_seed": 20261224,
+  "pairs_requested": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "out": "experiments/results/dev_generic_vs_random.jsonl",
+  "started_at": "2026-12-23T16:00:32+0800",
+  "host": "WSL2 Debian, RTX 2060 6GB, torch 2.4.1+cu124",
+  "note": "sequential single-env protocol; Ataraxos EMA policy-only (no search)"
+}

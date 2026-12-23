@@ -1,0 +1,4 @@
+chars: 762
+NO ARCH FLAG FOUND
+ -I/mnt/e/project/双陆棋研究/repos/ataraxos -isystem /home/wutianyi/micromamba/envs/torch/lib/python3.11/site-packages/torch/include -isystem /home/wutianyi/micromamba/envs/torch/lib/python3.11/site-packages/torch/include/torch/csrc/api/include -isystem /usr/local/cuda/include -fPIC -g -O3 -fopenmp -Wall -Wextra -Wfatal-errors -O3 -DNDEBUG -std=c++17 -D_GLIBCXX_USE_CXX11_ABI=0 -MD -MT CMakeFiles/stratego_util.dir/src/util.cu.o -MF CMakeFiles/stratego_util.dir/src/util.cu.o.d -x cu -c '/mnt/e/project/双陆棋研究/repos/ataraxos/src/util.cu' -o CMakeFiles/stratego_util.dir/src/util.cu.o
+

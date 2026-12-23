@@ -1,0 +1,32 @@
+== cuobjdump --list-elf ==
+ELF file    1: pystratego.cpython-311-x86_64-linux-gnu.1.sm_52.cubin
+ELF file    2: pystratego.cpython-311-x86_64-linux-gnu.2.sm_52.cubin
+ELF file    3: pystratego.cpython-311-x86_64-linux-gnu.3.sm_52.cubin
+ELF file    4: pystratego.cpython-311-x86_64-linux-gnu.4.sm_52.cubin
+ELF file    5: pystratego.cpython-311-x86_64-linux-gnu.5.sm_52.cubin
+ELF file    6: pystratego.cpython-311-x86_64-linux-gnu.6.sm_52.cubin
+ELF file    7: pystratego.cpython-311-x86_64-linux-gnu.7.sm_52.cubin
+ELF file    8: pystratego.cpython-311-x86_64-linux-gnu.8.sm_52.cubin
+ELF file    9: pystratego.cpython-311-x86_64-linux-gnu.9.sm_52.cubin
+ELF file   10: pystratego.cpython-311-x86_64-linux-gnu.10.sm_52.cubin
+ELF file   11: pystratego.cpython-311-x86_64-linux-gnu.11.sm_52.cubin
+ELF file   12: pystratego.cpython-311-x86_64-linux-gnu.12.sm_52.cubin
+ELF file   13: pystratego.cpython-311-x86_64-linux-gnu.13.sm_52.cubin
+== cuobjdump --list-ptx ==
+PTX file    1: pystratego.cpython-311-x86_64-linux-gnu.1.sm_52.ptx
+PTX file    2: pystratego.cpython-311-x86_64-linux-gnu.2.sm_52.ptx
+PTX file    3: pystratego.cpython-311-x86_64-linux-gnu.3.sm_52.ptx
+PTX file    4: pystratego.cpython-311-x86_64-linux-gnu.4.sm_52.ptx
+PTX file    5: pystratego.cpython-311-x86_64-linux-gnu.5.sm_52.ptx
+PTX file    6: pystratego.cpython-311-x86_64-linux-gnu.6.sm_52.ptx
+PTX file    7: pystratego.cpython-311-x86_64-linux-gnu.7.sm_52.ptx
+PTX file    8: pystratego.cpython-311-x86_64-linux-gnu.8.sm_52.ptx
+PTX file    9: pystratego.cpython-311-x86_64-linux-gnu.9.sm_52.ptx
+PTX file   10: pystratego.cpython-311-x86_64-linux-gnu.10.sm_52.ptx
+PTX file   11: pystratego.cpython-311-x86_64-linux-gnu.11.sm_52.ptx
+PTX file   12: pystratego.cpython-311-x86_64-linux-gnu.12.sm_52.ptx
+PTX file   13: pystratego.cpython-311-x86_64-linux-gnu.13.sm_52.ptx
+== nvcc default arch ==
+        value of this option defaults to the value of '--gpu-architecture'.  In this
+        situation, as only exception to the description above, the value specified
+        for '--gpu-architecture' may be a 'real' architecture (such as a sm_50),

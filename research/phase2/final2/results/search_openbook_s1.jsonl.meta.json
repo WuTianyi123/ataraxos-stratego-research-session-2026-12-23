@@ -1,0 +1,28 @@
+{
+  "run_id": "search_openbook_vs_ataraxos_ema_policy",
+  "agent": "search_openbook",
+  "opponent": "ataraxos_ema_policy",
+  "scenario_file": "experiments/scenarios/final2.json",
+  "scenario_seed": 224203020566978968,
+  "pairs": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "search": {
+    "n_worlds": 8,
+    "top_k": 6,
+    "search_weight": 1.0,
+    "terminal_value": 100.0,
+    "seed": 0,
+    "mode": "openbook"
+  },
+  "started_at": "2026-12-23T17:54:22+0800"
+}

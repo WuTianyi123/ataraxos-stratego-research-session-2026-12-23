@@ -1,0 +1,27 @@
+{
+  "agent": "v1_safety1",
+  "agent_class": "v1",
+  "mode": "generic",
+  "preset": "v2",
+  "features": null,
+  "weights": {
+    "safety": 1.0
+  },
+  "scenario_file": "experiments/scenarios/final.json",
+  "scenario_seed": 17115025433075270886,
+  "pair_ids": [
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "out": "phase2/eval/results/screen_v1_safety1_rest20.jsonl",
+  "started_at": "2026-12-23T17:47:21+0800",
+  "opponent": "ataraxos_ema_policy"
+}

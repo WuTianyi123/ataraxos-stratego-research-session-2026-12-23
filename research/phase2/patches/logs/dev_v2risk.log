@@ -1,0 +1,30 @@
+/home/wutianyi/micromamba/envs/torch/lib/python3.11/site-packages/torch/cuda/__init__.py:58: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[eval_v2_dev] tag=v2risk scenario=/mnt/e/project/双陆棋研究/experiments/scenarios/dev.json pairs=4 features={'flag_prior_strong': True, 'advance_cap': True, 'safety_prob': True, 'reach_threat': True, 'bfs_flag_distance': True, 'tie_break': True} weights={'material': 1.0, 'terminal': 500.0, 'info': 0.25, 'reveal': 0.1, 'advance': 1.2, 'safety': 1.0, 'defense': 0.15, 'noise': 0.0, 'temperature': 0.0, 'advance_max_delta': 1.0, 'risk': 1.0, 'risk_high': 0.0, 'risk_high_threshold': 5.5, 'bomb_risk': 0.0, 'bomb_hunt': 0.0}
+[dev_v2risk] pair 0 color 0: outcome=-1 plies=234 term=wipe_out wall=7.0s think=4.1s err=None
+[dev_v2risk] pair 0 color 1: outcome=-1 plies=497 term=wipe_out wall=13.2s think=6.9s err=None
+[dev_v2risk] pair 1 color 0: outcome=-1 plies=614 term=wipe_out wall=15.6s think=8.1s err=None
+[dev_v2risk] pair 1 color 1: outcome=-1 plies=679 term=wipe_out wall=17.1s think=8.8s err=None
+[dev_v2risk] pair 2 color 0: outcome=-1 plies=580 term=wipe_out wall=14.5s think=7.4s err=None
+[dev_v2risk] pair 2 color 1: outcome=-1 plies=699 term=flag_capture wall=17.1s think=8.9s err=None
+[dev_v2risk] pair 3 color 0: outcome=-1 plies=128 term=wipe_out wall=2.6s think=1.4s err=None
+[dev_v2risk] pair 3 color 1: outcome=-1 plies=465 term=wipe_out wall=9.5s think=5.2s err=None
+[eval_v2_dev] SUMMARY {"tag": "v2risk", "mode": "generic", "name": "llm_heuristic_v2_generic_v2risk", "scenario": "/mnt/e/project/双陆棋研究/experiments/scenarios/dev.json", "scenario_seed": 20261224, "n_games": 8, "w": 0, "d": 0, "l": 8, "score": 0.0, "termination": {"wipe_out": 7, "flag_capture": 1}, "outcome_by_color": {"0": {"-1": 4}, "1": {"-1": 4}}, "mean_plies": 487.0, "mean_think_sec": 6.3771310991241705, "mean_duration_sec": 12.065743283375014, "errors": [], "features": {"flag_prior_strong": true, "advance_cap": true, "safety_prob": true, "reach_threat": true, "bfs_flag_distance": true, "tie_break": true}, "weights": {"material": 1.0, "terminal": 500.0, "info": 0.25, "reveal": 0.1, "advance": 1.2, "safety": 1.0, "defense": 0.15, "noise": 0.0, "temperature": 0.0, "advance_max_delta": 1.0, "risk": 1.0, "risk_high": 0.0, "risk_high_threshold": 5.5, "bomb_risk": 0.0, "bomb_hunt": 0.0}, "features_overrides": null, "weights_overrides": null, "wall_sec": 96.5967322030001, "out": "/mnt/e/project/双陆棋研究/phase2/patches/results/dev_v2risk.jsonl"}
+[µstratego:1798018260.551|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 89526)
+[µstratego:1798018260.870|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798018260.983|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798018260.984|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798018268.021|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798018268.022|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798018281.186|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798018281.187|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798018296.749|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798018296.750|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798018313.890|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798018313.891|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798018328.361|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798018328.362|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798018345.441|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798018345.442|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798018348.063|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798018348.064|>INFO] [stratego_board.cu:550] ...done

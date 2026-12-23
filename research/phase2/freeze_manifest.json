@@ -1,0 +1,51 @@
+{
+  "schema": "strategro-study-phase2-freeze-v1",
+  "created_at_local": "2026-12-23T09:53:48.739Z",
+  "note": "Phase-2 candidate code froze before final2 scenario generation. Final2 is a fresh 20-pair holdout, disjoint from phase-1 final.json. Screening results were only on phase-1 final.json (dev).",
+  "files": {
+    "study/arena.py": {
+      "sha256": "f0a18de23a3e2effd977b4a4aa3001153821270552a97fcbec9dbe3927da83c0",
+      "size": 15811
+    },
+    "study/run_eval.py": {
+      "sha256": "49829746f24ddf644e92280d65d4a59304d5553201286ef2c45e90878810e1ab",
+      "size": 6004
+    },
+    "study/agents/heuristic.py": {
+      "sha256": "01e3a528ec577015957be7d64c3cab3033cb5c0e96c2813a7b60a343f79b9a44",
+      "size": 55632
+    },
+    "study/agents/heuristic_v2.py": {
+      "sha256": "411749aec2415c061d6e992cbfd88b402b7943f1ee2a8a2f06fef9396541d053",
+      "size": 31645
+    },
+    "study/agents/search_v2.py": {
+      "sha256": "d77eefe1b0fdf58a0f181a8a746aca394cd7df01fe664e5246d18319554a09a2",
+      "size": 29905
+    },
+    "study/agents/baselines.py": {
+      "sha256": "c349f340117e87d8d0f64fa5f7fab567404d21905a59bbf1da1806dea91a60d0",
+      "size": 12084
+    },
+    "study/agents/oracle.py": {
+      "sha256": "08ab8b02e4829c135ae69395febda074503b4e41e5c71ab89257d14afbc6ac5d",
+      "size": 8317
+    },
+    "study/stats.py": {
+      "sha256": "3aca61ca7a649d87091da76f2144fac57615613444644c6047b5889e0f93c6b6",
+      "size": 19944
+    },
+    "study/analyze.py": {
+      "sha256": "33ea3a30bc20d0c56dab28b028e17790c4daab6070e9d4e0cb43faa3dffb9cb8",
+      "size": 40134
+    },
+    "phase2/eval/run_phase2_eval.py": {
+      "sha256": "fbdb0de0434ecee984b0a9b144fe36a2b3abf230493121f1e27eed79636e9e1a",
+      "size": 4046
+    },
+    "phase2/search/run_search_eval.py": {
+      "sha256": "e5eb793be9cde5ac1eeb6fe1a0a5762eaf35e447ef5f97f844047e2da1d3e15e",
+      "size": 4982
+    }
+  }
+}

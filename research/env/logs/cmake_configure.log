@@ -1,0 +1,60 @@
+-- The CUDA compiler identification is NVIDIA 12.4.99 with host compiler GNU 12.2.0
+-- The CXX compiler identification is GNU 12.2.0
+-- Detecting CUDA compiler ABI info
+-- Detecting CUDA compiler ABI info - done
+-- Check for working CUDA compiler: /usr/local/cuda/bin/nvcc - skipped
+-- Detecting CUDA compile features
+-- Detecting CUDA compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+/home/wutianyi/micromamba/envs/torch/lib/python3.11/site-packages/torch/cuda/__init__.py:58: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+CMake Deprecation Warning at pybind11/CMakeLists.txt:13 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value or use a ...<max> suffix to tell
+  CMake that the project does not need compatibility with older versions.
+
+
+-- pybind11 v2.14.0 dev1
+-- Found PythonInterp: /home/wutianyi/micromamba/envs/torch/bin/python3 (found suitable version "3.11.9", minimum required is "3.7")
+-- Found PythonLibs: /home/wutianyi/micromamba/envs/torch/lib/libpython3.11.so
+-- Performing Test HAS_FLTO
+-- Performing Test HAS_FLTO - Success
+/home/wutianyi/micromamba/envs/torch/lib/python3.11/site-packages/torch/cuda/__init__.py:58: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+-- Found CUDA: /usr/local/cuda (found version "12.4") 
+-- Found CUDAToolkit: /usr/local/cuda/include (found version "12.4.99")
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Caffe2: CUDA detected: 12.4
+-- Caffe2: CUDA nvcc is: /usr/local/cuda/bin/nvcc
+-- Caffe2: CUDA toolkit directory: /usr/local/cuda
+-- Caffe2: Header version is: 12.4
+-- /usr/local/cuda/lib64/libnvrtc.so shorthash is 53a95926
+-- USE_CUDNN is set to 0. Compiling without cuDNN support
+-- USE_CUSPARSELT is set to 0. Compiling without cuSPARSELt support
+-- Autodetected CUDA architecture(s):  7.5
+-- Added CUDA NVCC flags for: -gencode;arch=compute_75,code=sm_75
+CMake Warning at /home/wutianyi/micromamba/envs/torch/lib/python3.11/site-packages/torch/share/cmake/Torch/TorchConfig.cmake:22 (message):
+  static library kineto_LIBRARY-NOTFOUND not found.
+Call Stack (most recent call first):
+  /home/wutianyi/micromamba/envs/torch/lib/python3.11/site-packages/torch/share/cmake/Torch/TorchConfig.cmake:120 (append_torchlib_if_found)
+  CMakeLists.txt:30 (find_package)
+
+
+-- Found Torch: /home/wutianyi/micromamba/envs/torch/lib/python3.11/site-packages/torch/lib/libtorch.so
+---------------------
+/home/wutianyi/micromamba/envs/torch/lib/python3.11/site-packages/torch
+-DPYBIND11_COMPILER_TYPE=\"_gcc\" -DPYBIND11_STDLIB=\"_libstdcpp\" -DPYBIND11_BUILD_ABI=\"_cxxabi1011\"
+  -fPIC -g -O3 -fopenmp -Wall -Wextra -Wfatal-errors
+/home/wutianyi/micromamba/envs/torch/lib/python3.11/site-packages/torch/include/home/wutianyi/micromamba/envs/torch/lib/python3.11/site-packages/torch/include/torch/csrc/api/include
+---------------------
+-- Configuring done (47.0s)
+-- Generating done (0.6s)
+-- Build files have been written to: /mnt/e/project/双陆棋研究/repos/ataraxos/build

@@ -1,0 +1,38 @@
+{
+  "schema": "strategro-study-final2-design-v1",
+  "created": "2026-12-23T17:54:00+08:00",
+  "scenario_file": "experiments/scenarios/final2.json",
+  "scenario_sha256": "fdbc77a3e16660b75c590a865e044e4f288271cdac74d645272b4d9007e11bf3",
+  "scenario_seed": "224203020566978968",
+  "n_pairs": 20,
+  "role": "fresh holdout after phase-2 screening; never used for tuning",
+  "screening_data": "phase1 final.json pairs0-9 only (plus dev for author)",
+  "freeze_manifest": "phase2/freeze_manifest.json",
+  "conditions": [
+    {
+      "name": "v1_generic",
+      "agent": "HeuristicAgent(mode=generic)",
+      "weights": "v1 defaults",
+      "role": "phase-1 main baseline"
+    },
+    {
+      "name": "v1_safety1",
+      "agent": "HeuristicAgent(mode=generic)",
+      "weights": "v1 defaults + safety=1.0",
+      "role": "candidate from loss diagnosis H1/H3 / safety recapture; screen 2W/20 vs v1 1W/20 on pairs0-9; then 3W1D/60 vs 3W/60 on all phase1"
+    },
+    {
+      "name": "v1_openbook",
+      "agent": "HeuristicAgent(mode=openbook)",
+      "weights": "v1 defaults",
+      "role": "phase-1 best condition baseline"
+    },
+    {
+      "name": "search_openbook",
+      "agent": "SearchAgent(mode=openbook; n_worlds=8,top_k=6,search_weight=1.0)",
+      "weights": "v1 defaults",
+      "role": "2-ply PIMC reply search; screen 3W2D/20 vs v1 openbook 3W/20 on pairs0-9"
+    }
+  ],
+  "analysis_note": "paired by shared 20 setup pairs; 40 games per condition; outcome fields use recorded termination which mislabels P1 flag captures (correct by replay if needed)."
+}

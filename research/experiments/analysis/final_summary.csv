@@ -1,0 +1,7 @@
+condition,n,w,d,l,score,boot_ci_lo,boot_ci_hi,wilson_lo,wilson_hi,p_two_sided,p_one_sided_greater,mean_plies,median_plies,mean_duration_sec,terms
+random vs ataraxos_ema_policy,60,0,0,60,0.0000,0.0000,0.0000,0.0000,0.0602,0.00004999750012499375,1,563,566,12.8,{"wipe_out":37,"flag_capture":23}
+greedy vs ataraxos_ema_policy,60,1,0,59,0.0167,0.0000,0.0500,0.0029,0.0886,0.00004999750012499375,1,263.4,258,9,{"wipe_out":54,"flag_capture":6}
+llm_generic vs ataraxos_ema_policy,60,3,0,57,0.0500,0.0000,0.1333,0.0171,0.1370,0.00004999750012499375,1,349.9,340,12.74,{"wipe_out":47,"flag_capture":13}
+llm_openbook vs ataraxos_ema_policy,60,7,2,51,0.1333,0.0417,0.2417,0.0577,0.2218,0.00004999750012499375,1,364.3,343,12.87,{"wipe_out":42,"flag_capture":16,"battle_timeout":2}
+llm_heuristic_oracle vs ataraxos_ema_policy,60,7,0,53,0.1167,0.0333,0.2167,0.0577,0.2218,0.00004999750012499375,1,374.3,360,13.51,{"wipe_out":39,"flag_capture":21}
+llm_generic vs random,60,56,3,1,0.9583,0.9083,1.0000,0.8407,0.9738,0.00004999750012499375,0.00004999750012499375,333.3,309,8.78,{"flag_capture":25,"wipe_out":32,"battle_timeout":3}

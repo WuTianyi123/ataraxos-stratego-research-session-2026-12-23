@@ -1,0 +1,532 @@
+{
+  "generated_at": "2026-12-23T16:11:38+08:00",
+  "freeze": {
+    "path": "experiments/freeze_manifest.json",
+    "errors": [],
+    "warnings": [
+      "freeze ordering claim not supported by mtimes: files changed after final.json was created: study/arena.py"
+    ],
+    "manifest_created_at": "2026-12-23T16:08:41+0800",
+    "final_scenario_created_at": "2026-12-23T16:08:28+0800",
+    "manifest_after_scenario_seconds": 13.0,
+    "files": [
+      {
+        "file": "study/arena.py",
+        "sha256_ok": true,
+        "size_ok": true,
+        "size": 15811,
+        "mtime": "2026-12-23T16:08:40.828+08:00",
+        "mtime_after_final_scenario": true,
+        "mtime_after_manifest": false
+      },
+      {
+        "file": "study/run_eval.py",
+        "sha256_ok": true,
+        "size_ok": true,
+        "size": 6004,
+        "mtime": "2026-12-23T16:00:10.238+08:00",
+        "mtime_after_final_scenario": false,
+        "mtime_after_manifest": false
+      },
+      {
+        "file": "study/inspect_env.py",
+        "sha256_ok": true,
+        "size_ok": true,
+        "size": 4134,
+        "mtime": "2026-12-23T15:45:42.072+08:00",
+        "mtime_after_final_scenario": false,
+        "mtime_after_manifest": false
+      },
+      {
+        "file": "study/PROTOCOL.md",
+        "sha256_ok": true,
+        "size_ok": true,
+        "size": 6202,
+        "mtime": "2026-12-23T15:46:52.029+08:00",
+        "mtime_after_final_scenario": false,
+        "mtime_after_manifest": false
+      },
+      {
+        "file": "study/agents/__init__.py",
+        "sha256_ok": true,
+        "size_ok": true,
+        "size": 456,
+        "mtime": "2026-12-23T15:54:50.527+08:00",
+        "mtime_after_final_scenario": false,
+        "mtime_after_manifest": false
+      },
+      {
+        "file": "study/agents/heuristic.py",
+        "sha256_ok": true,
+        "size_ok": true,
+        "size": 55632,
+        "mtime": "2026-12-23T16:06:31.679+08:00",
+        "mtime_after_final_scenario": false,
+        "mtime_after_manifest": false
+      },
+      {
+        "file": "study/agents/baselines.py",
+        "sha256_ok": true,
+        "size_ok": true,
+        "size": 12084,
+        "mtime": "2026-12-23T15:57:44.027+08:00",
+        "mtime_after_final_scenario": false,
+        "mtime_after_manifest": false
+      },
+      {
+        "file": "study/agents/oracle.py",
+        "sha256_ok": true,
+        "size_ok": true,
+        "size": 8317,
+        "mtime": "2026-12-23T15:53:19.257+08:00",
+        "mtime_after_final_scenario": false,
+        "mtime_after_manifest": false
+      },
+      {
+        "file": "study/tests/test_heuristic.py",
+        "sha256_ok": true,
+        "size_ok": true,
+        "size": 31587,
+        "mtime": "2026-12-23T16:00:02.215+08:00",
+        "mtime_after_final_scenario": false,
+        "mtime_after_manifest": false
+      },
+      {
+        "file": "study/tests/test_baselines.py",
+        "sha256_ok": true,
+        "size_ok": true,
+        "size": 16081,
+        "mtime": "2026-12-23T15:55:33.355+08:00",
+        "mtime_after_final_scenario": false,
+        "mtime_after_manifest": false
+      },
+      {
+        "file": "study/tests/test_stats.py",
+        "sha256_ok": true,
+        "size_ok": true,
+        "size": 20580,
+        "mtime": "2026-12-23T15:57:49.126+08:00",
+        "mtime_after_final_scenario": false,
+        "mtime_after_manifest": false
+      },
+      {
+        "file": "study/stats.py",
+        "sha256_ok": true,
+        "size_ok": true,
+        "size": 19944,
+        "mtime": "2026-12-23T15:53:10.571+08:00",
+        "mtime_after_final_scenario": false,
+        "mtime_after_manifest": false
+      },
+      {
+        "file": "study/analyze.py",
+        "sha256_ok": true,
+        "size_ok": true,
+        "size": 40134,
+        "mtime": "2026-12-23T16:00:23.269+08:00",
+        "mtime_after_final_scenario": false,
+        "mtime_after_manifest": false
+      },
+      {
+        "file": "scripts/build_ataraxos.sh",
+        "sha256_ok": true,
+        "size_ok": true,
+        "size": 2136,
+        "mtime": "2026-12-23T15:42:50.836+08:00",
+        "mtime_after_final_scenario": false,
+        "mtime_after_manifest": false
+      }
+    ],
+    "all_hashes_ok": true,
+    "files_after_final_scenario": [
+      "study/arena.py"
+    ],
+    "files_after_manifest": [],
+    "weights": [
+      {
+        "file": "repos/ataraxos/pretrained/final_run/model42400.pthm",
+        "ok": true
+      },
+      {
+        "file": "repos/ataraxos/pretrained/final_run/ema_arrangements42400.pkl",
+        "ok": true
+      }
+    ]
+  },
+  "scenario": {
+    "path": "experiments/scenarios/final.json",
+    "errors": [],
+    "warnings": [],
+    "seed": 17115025433075270886,
+    "seed_bits": 64,
+    "seed_mod_2_32_minus_1": 2847870426,
+    "n_pairs": 30,
+    "created_at": "2026-12-23T16:08:28+0800",
+    "schema": "strategro-study-scenarios-v1",
+    "arrangement_pool": "repos/ataraxos/pretrained/final_run/ema_arrangements42400.pkl",
+    "pool_len": 1000,
+    "pool_two_sides_equal": true,
+    "rederived_matches_file": true,
+    "pair_ids_exact": true,
+    "n_arrangement_slots": 60,
+    "n_distinct_arrangements": 60,
+    "all_distinct": true,
+    "all_valid_classic": true,
+    "bad_arrangements": [],
+    "pairs_identical_inside_pair": []
+  },
+  "results": {
+    "dir": "experiments/results/final",
+    "errors": [],
+    "warnings": [
+      "llm_generic_vs_ataraxos_s0.jsonl.meta.json: partial: file covers 6/15 requested pairs",
+      "llm_generic_vs_ataraxos_s1.jsonl.meta.json: partial: file covers 5/15 requested pairs",
+      "llm_openbook_vs_ataraxos_s0.jsonl.meta.json: partial: file covers 6/15 requested pairs",
+      "llm_openbook_vs_ataraxos_s1.jsonl.meta.json: partial: file covers 5/15 requested pairs",
+      "llm_oracle_vs_ataraxos_s0.jsonl.meta.json: partial: file covers 5/15 requested pairs",
+      "llm_oracle_vs_ataraxos_s1.jsonl.meta.json: partial: file covers 5/15 requested pairs",
+      "llm_generic: 20 records (expected 60)",
+      "llm_generic: pair coverage incomplete: pairs=11 both=9",
+      "llm_openbook: 21 records (expected 60)",
+      "llm_openbook: pair coverage incomplete: pairs=11 both=10",
+      "llm_oracle: 19 records (expected 60)",
+      "llm_oracle: pair coverage incomplete: pairs=10 both=9"
+    ],
+    "files": {
+      "llm_generic_vs_ataraxos_s0.jsonl": {
+        "file": "llm_generic_vs_ataraxos_s0.jsonl",
+        "shard": "0",
+        "n": 11,
+        "errors": [],
+        "warnings": [],
+        "pair_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "colors": [
+          0,
+          1
+        ],
+        "errors_count": 0
+      },
+      "llm_generic_vs_ataraxos_s1.jsonl": {
+        "file": "llm_generic_vs_ataraxos_s1.jsonl",
+        "shard": "1",
+        "n": 9,
+        "errors": [],
+        "warnings": [],
+        "pair_ids": [
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "colors": [
+          0,
+          1
+        ],
+        "errors_count": 0
+      },
+      "llm_openbook_vs_ataraxos_s0.jsonl": {
+        "file": "llm_openbook_vs_ataraxos_s0.jsonl",
+        "shard": "0",
+        "n": 11,
+        "errors": [],
+        "warnings": [],
+        "pair_ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "colors": [
+          0,
+          1
+        ],
+        "errors_count": 0
+      },
+      "llm_openbook_vs_ataraxos_s1.jsonl": {
+        "file": "llm_openbook_vs_ataraxos_s1.jsonl",
+        "shard": "1",
+        "n": 10,
+        "errors": [],
+        "warnings": [],
+        "pair_ids": [
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "colors": [
+          0,
+          1
+        ],
+        "errors_count": 0
+      },
+      "llm_oracle_vs_ataraxos_s0.jsonl": {
+        "file": "llm_oracle_vs_ataraxos_s0.jsonl",
+        "shard": "0",
+        "n": 10,
+        "errors": [],
+        "warnings": [],
+        "pair_ids": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "colors": [
+          0,
+          1
+        ],
+        "errors_count": 0
+      },
+      "llm_oracle_vs_ataraxos_s1.jsonl": {
+        "file": "llm_oracle_vs_ataraxos_s1.jsonl",
+        "shard": "1",
+        "n": 9,
+        "errors": [],
+        "warnings": [],
+        "pair_ids": [
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "colors": [
+          0,
+          1
+        ],
+        "errors_count": 0
+      }
+    },
+    "complete": false,
+    "metas": {
+      "llm_generic_vs_ataraxos_s0.jsonl.meta.json": {
+        "errors": [],
+        "warnings": [
+          "partial: file covers 6/15 requested pairs"
+        ],
+        "started_at": "2026-12-23T16:09:18+0800",
+        "pairs_requested": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "llm_generic_vs_ataraxos_s1.jsonl.meta.json": {
+        "errors": [],
+        "warnings": [
+          "partial: file covers 5/15 requested pairs"
+        ],
+        "started_at": "2026-12-23T16:09:18+0800",
+        "pairs_requested": [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29
+        ]
+      },
+      "llm_openbook_vs_ataraxos_s0.jsonl.meta.json": {
+        "errors": [],
+        "warnings": [
+          "partial: file covers 6/15 requested pairs"
+        ],
+        "started_at": "2026-12-23T16:09:18+0800",
+        "pairs_requested": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "llm_openbook_vs_ataraxos_s1.jsonl.meta.json": {
+        "errors": [],
+        "warnings": [
+          "partial: file covers 5/15 requested pairs"
+        ],
+        "started_at": "2026-12-23T16:09:18+0800",
+        "pairs_requested": [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29
+        ]
+      },
+      "llm_oracle_vs_ataraxos_s0.jsonl.meta.json": {
+        "errors": [],
+        "warnings": [
+          "partial: file covers 5/15 requested pairs"
+        ],
+        "started_at": "2026-12-23T16:09:18+0800",
+        "pairs_requested": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "llm_oracle_vs_ataraxos_s1.jsonl.meta.json": {
+        "errors": [],
+        "warnings": [
+          "partial: file covers 5/15 requested pairs"
+        ],
+        "started_at": "2026-12-23T16:09:18+0800",
+        "pairs_requested": [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29
+        ]
+      }
+    },
+    "agents": {
+      "llm_generic": {
+        "n_records": 20,
+        "n_valid": 20,
+        "n_pairs_both_colors": 9,
+        "pairs_seen": 11,
+        "pair_ids_exact_0_to_29": false,
+        "colors": {
+          "0": 11,
+          "1": 9
+        },
+        "W": 0,
+        "D": 0,
+        "L": 20,
+        "score": 0.0,
+        "terminations": {
+          "wipe_out": 15,
+          "flag_capture": 5
+        },
+        "plies_min": 112,
+        "plies_median": 402,
+        "plies_max": 856,
+        "errors": 0
+      },
+      "llm_openbook": {
+        "n_records": 21,
+        "n_valid": 21,
+        "n_pairs_both_colors": 10,
+        "pairs_seen": 11,
+        "pair_ids_exact_0_to_29": false,
+        "colors": {
+          "0": 11,
+          "1": 10
+        },
+        "W": 0,
+        "D": 0,
+        "L": 21,
+        "score": 0.0,
+        "terminations": {
+          "wipe_out": 17,
+          "flag_capture": 4
+        },
+        "plies_min": 93,
+        "plies_median": 334,
+        "plies_max": 838,
+        "errors": 0
+      },
+      "llm_oracle": {
+        "n_records": 19,
+        "n_valid": 19,
+        "n_pairs_both_colors": 9,
+        "pairs_seen": 10,
+        "pair_ids_exact_0_to_29": false,
+        "colors": {
+          "0": 10,
+          "1": 9
+        },
+        "W": 1,
+        "D": 0,
+        "L": 18,
+        "score": 0.05263157894736842,
+        "terminations": {
+          "wipe_out": 13,
+          "flag_capture": 6
+        },
+        "plies_min": 85,
+        "plies_median": 401,
+        "plies_max": 848,
+        "errors": 0
+      }
+    }
+  }
+}

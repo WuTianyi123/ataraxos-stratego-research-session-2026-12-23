@@ -1,0 +1,54 @@
+== date ==
+2026-12-23T15:59:22+08:00
+== os ==
+PRETTY_NAME="Debian GNU/Linux 12 (bookworm)"
+NAME="Debian GNU/Linux"
+VERSION_ID="12"
+VERSION="12 (bookworm)"
+== kernel ==
+Linux LAPTOP-8HB5S7FS 5.15.167.4-microsoft-standard-WSL2 #1 SMP Tue Nov 5 00:21:55 UTC 2024 x86_64 GNU/Linux
+== cpu/mem ==
+16
+CPU(s):                               16
+Model name:                           AMD Ryzen 7 4800H with Radeon Graphics
+Thread(s) per core:                   2
+Core(s) per socket:                   8
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       1.5Gi        13Gi        70Mi       814Mi        13Gi
+== disk ==
+E:\             954G  796G  159G  84% /mnt/e
+== gpu ==
+name, memory.total [MiB], driver_version
+NVIDIA GeForce RTX 2060, 6144 MiB, 581.57
+Wed Dec 23 15:59:23 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.102.01             Driver Version: 581.57         CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 2060        On  |   00000000:01:00.0 Off |                  N/A |
+| N/A   68C    P8              7W /   80W |    1406MiB /   6144MiB |     30%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+== toolchain ==
+Python 3.11.9
+/home/wutianyi/micromamba/envs/torch/bin/python
+/home/wutianyi/micromamba/envs/torch/lib/python3.11/site-packages/torch/cuda/__init__.py:58: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+torch 2.4.1 cuda 12.4 abi False
+cmake version 3.31.0
+/home/wutianyi/micromamba/envs/torch/bin/cmake
+Build cuda_12.4.r12.4/compiler.33961263_0
+g++ (Debian 12.2.0-14+deb12u1) 12.2.0
+1.11.1.git.kitware.jobserver-1
+{'numpy': '1.26.4', 'wandb': '0.16.1', 'einops': '0.8.0', 'scipy': '1.15.2', 'tabulate': '0.10.0', 'typeguard': '4.7.0', 'torch': '2.4.1'}
+== so ==
+-rwxrwxrwx 1 wutianyi wutianyi 10386008 2026-12-23 15:52:29.604354800 +0800 /mnt/e/project/双陆棋研究/repos/ataraxos/build/pystratego.cpython-311-x86_64-linux-gnu.so
+== build log errors ==
+0
+0

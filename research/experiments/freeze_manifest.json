@@ -1,0 +1,76 @@
+{
+  "schema": "strategro-study-freeze-v1",
+  "created_at_local": "2026-12-23T16:08:41+0800",
+  "note": "Candidate/analysis code frozen before final scenario seed generation. No code edits after this point (documentation/report edits allowed).",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "python": "3.14.2",
+  "files": {
+    "study/arena.py": {
+      "sha256": "f0a18de23a3e2effd977b4a4aa3001153821270552a97fcbec9dbe3927da83c0",
+      "size": 15811
+    },
+    "study/run_eval.py": {
+      "sha256": "49829746f24ddf644e92280d65d4a59304d5553201286ef2c45e90878810e1ab",
+      "size": 6004
+    },
+    "study/inspect_env.py": {
+      "sha256": "d0ec3b1c1e7ddc8bf223a5b2f53cd50ca935c743a8a8e73d4851949493e71aa6",
+      "size": 4134
+    },
+    "study/PROTOCOL.md": {
+      "sha256": "d39b4705b135ffa3b64f559bc3625f21841f6b4c45552779f7e392ff051e65cb",
+      "size": 6202
+    },
+    "study/agents/__init__.py": {
+      "sha256": "c762af6e7bbdc87574bc248111f7dfd93a138686c9d7c7603b9428e23b5de3ea",
+      "size": 456
+    },
+    "study/agents/heuristic.py": {
+      "sha256": "01e3a528ec577015957be7d64c3cab3033cb5c0e96c2813a7b60a343f79b9a44",
+      "size": 55632
+    },
+    "study/agents/baselines.py": {
+      "sha256": "c349f340117e87d8d0f64fa5f7fab567404d21905a59bbf1da1806dea91a60d0",
+      "size": 12084
+    },
+    "study/agents/oracle.py": {
+      "sha256": "08ab8b02e4829c135ae69395febda074503b4e41e5c71ab89257d14afbc6ac5d",
+      "size": 8317
+    },
+    "study/tests/test_heuristic.py": {
+      "sha256": "856a9126d21ab252dbe5e0ceaca23bb1b016f723c0121d4b98d94ed16b89a228",
+      "size": 31587
+    },
+    "study/tests/test_baselines.py": {
+      "sha256": "3d1356d97a1d6d23c992057ef604582e222ab38bcf80d2f66691cb55a01b7350",
+      "size": 16081
+    },
+    "study/tests/test_stats.py": {
+      "sha256": "b1d908bfc54dbf686864984e81ed2b7e9921d84f22d982e87db0ff037c422d0e",
+      "size": 20580
+    },
+    "study/stats.py": {
+      "sha256": "3aca61ca7a649d87091da76f2144fac57615613444644c6047b5889e0f93c6b6",
+      "size": 19944
+    },
+    "study/analyze.py": {
+      "sha256": "33ea3a30bc20d0c56dab28b028e17790c4daab6070e9d4e0cb43faa3dffb9cb8",
+      "size": 40134
+    },
+    "scripts/build_ataraxos.sh": {
+      "sha256": "fd022666f143bc4997215e2b6b332bfc0c4a7443d56a3adec1039f05db31812f",
+      "size": 2136
+    }
+  },
+  "weights": {
+    "repos/ataraxos/pretrained/final_run/model42400.pthm": {
+      "sha256": "7815ed65145642cdd08efbcda0271935f75be33ac4a807d391e7ce2c005f8fe8",
+      "size": 59145319
+    },
+    "repos/ataraxos/pretrained/final_run/ema_arrangements42400.pkl": {
+      "sha256": "c2b19274f0b7a08cb8ad36cefc978ce4498b88ac932001590d13edaba95cf6b7",
+      "size": 43020
+    }
+  },
+  "official_repo_commit_from_zip": "92db29e8ffc323b1b8a2804b5c3f84695d036b05"
+}

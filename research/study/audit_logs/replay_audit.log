@@ -1,0 +1,21 @@
+/home/wutianyi/micromamba/envs/torch/lib/python3.11/site-packages/torch/cuda/__init__.py:58: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[replay] llm_generic_vs_ataraxos_s0.jsonl p0007_B agent=llm_generic plies=60 ...
+[replay] matches: {"actions": true, "n_actions": true, "outcome": true, "reward_pl0": true, "plies": true, "termination": true, "seed": true, "game_id": true, "error": true, "all": true} first_diff: None
+[replay] llm_openbook_vs_ataraxos_s0.jsonl p0006_A agent=llm_openbook plies=73 ...
+[replay] matches: {"actions": true, "n_actions": true, "outcome": true, "reward_pl0": true, "plies": true, "termination": true, "seed": true, "game_id": true, "error": true, "all": true} first_diff: None
+[replay] llm_oracle_vs_ataraxos_s0.jsonl p0014_A agent=llm_heuristic_oracle plies=75 ...
+[replay] matches: {"actions": true, "n_actions": true, "outcome": true, "reward_pl0": true, "plies": true, "termination": true, "seed": true, "game_id": true, "error": true, "all": true} first_diff: None
+[replay] wrote /mnt/e/project/双陆棋研究/study/audit_logs/replay_audit.json
+[µstratego:1798013917.932|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 89526)
+[µstratego:1798013918.148|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798013918.239|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798013918.240|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798013923.238|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 89526)
+[µstratego:1798013923.392|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798013923.404|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798013923.405|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798013927.789|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 89526)
+[µstratego:1798013927.955|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798013927.975|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798013927.976|>INFO] [stratego_board.cu:550] ...done
