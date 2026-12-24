@@ -1,0 +1,51 @@
+p0001_A max 27.5 maxt 168 final 4.0 term wipe_out opp_after 7 -28.5 us_after 3 -4.5
+p0002_A max 40.5 maxt 108 final 37.5 term wipe_out opp_after 1 -3.0 us_after 0 0
+p0002_B max 28.0 maxt 119 final 20.5 term flag_capture opp_after 5 -21.5 us_after 0 0
+p0003_A max 18.0 maxt 56 final -15.0 term wipe_out opp_after 15 -74.5 us_after 8 -20.0
+p0004_A max 12.0 maxt 86 final -20.5 term wipe_out opp_after 15 -77.0 us_after 5 -19.0
+p0005_A max 26.5 maxt 121 final -22.5 term wipe_out opp_after 22 -77.5 us_after 1 -1.5
+p0005_B max 15.0 maxt 83 final -23.0 term wipe_out opp_after 20 -86.5 us_after 4 -8.0
+p0007_A max 14.5 maxt 68 final -29.5 term wipe_out opp_after 12 -71.5 us_after 13 -31.5
+p0008_A max 36.0 maxt 140 final -43.0 term wipe_out opp_after 21 -109.5 us_after 12 -36.0
+[µstratego:1798108285.957|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 89526)
+[µstratego:1798108286.116|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798108286.209|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798108286.209|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798108288.734|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798108288.734|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798108291.088|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798108291.088|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798108291.722|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798108291.723|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798108292.485|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798108292.485|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798108292.775|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798108292.775|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798108293.218|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798108293.218|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798108294.933|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798108294.933|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798108295.407|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798108295.407|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798108297.091|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798108297.091|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798108297.348|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798108297.348|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798108298.677|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798108298.677|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798108301.873|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798108301.873|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798108303.302|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798108303.302|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798108303.604|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798108303.605|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798108305.489|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798108305.490|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798108307.389|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798108307.389|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798108309.513|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798108309.513|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798108310.729|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798108310.729|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798108312.750|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798108312.750|>INFO] [stratego_board.cu:550] ...done

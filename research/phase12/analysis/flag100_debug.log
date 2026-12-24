@@ -1,0 +1,11 @@
+FOUND p0000_A term wipe_out outcome -1 last action index 945 total actions 946 event (945, False, 7, 11, True, -100.0, -14.5, -114.5, 946)
+FOUND p0001_A term wipe_out outcome -1 last action index 251 total actions 252 event (251, False, 7, 8, True, -100.0, 4.0, -96.0, 252)
+FOUND p0002_A term wipe_out outcome -1 last action index 113 total actions 114 event (113, False, 2, 11, True, -100.0, 37.5, -62.5, 114)
+[µstratego:1798107225.136|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 89526)
+[µstratego:1798107225.295|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798107225.387|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798107225.387|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798107229.323|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798107229.323|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798107230.330|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798107230.330|>INFO] [stratego_board.cu:550] ...done

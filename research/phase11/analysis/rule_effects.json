@@ -1,0 +1,179 @@
+{
+  "baseline": {
+    "n": 20,
+    "outcomes": {
+      "-1": 15,
+      "1": 5
+    },
+    "score": 0.25,
+    "terminations": {
+      "wipe_out": 16,
+      "flag_capture": 4
+    },
+    "top2_lost_n": 12,
+    "material_last_mean": -42.95,
+    "material_last_median": -87.75,
+    "plies_median": 618.0,
+    "flag_capture_loss_material_ge0": 0
+  },
+  "top2_0.25": {
+    "n": 20,
+    "outcomes": {
+      "-1": 15,
+      "1": 5
+    },
+    "score": 0.25,
+    "terminations": {
+      "wipe_out": 16,
+      "flag_capture": 4
+    },
+    "top2_lost_n": 13,
+    "material_last_mean": -43.525,
+    "material_last_median": -93.5,
+    "plies_median": 489.0,
+    "flag_capture_loss_material_ge0": 0,
+    "games_with_action_diff": 10,
+    "mean_action_diff_frac": 0.19308462359555087,
+    "first_diff_median": 336.0
+  },
+  "top2_0.5": {
+    "n": 20,
+    "outcomes": {
+      "-1": 15,
+      "1": 5
+    },
+    "score": 0.25,
+    "terminations": {
+      "wipe_out": 16,
+      "flag_capture": 4
+    },
+    "top2_lost_n": 12,
+    "material_last_mean": -42.975,
+    "material_last_median": -93.5,
+    "plies_median": 476.0,
+    "flag_capture_loss_material_ge0": 0,
+    "games_with_action_diff": 12,
+    "mean_action_diff_frac": 0.23647308237123027,
+    "first_diff_median": 334.0
+  },
+  "top2_1.0": {
+    "n": 20,
+    "outcomes": {
+      "-1": 16,
+      "1": 4
+    },
+    "score": 0.2,
+    "terminations": {
+      "wipe_out": 15,
+      "flag_capture": 5
+    },
+    "top2_lost_n": 12,
+    "material_last_mean": -54.75,
+    "material_last_median": -108.25,
+    "plies_median": 476.0,
+    "flag_capture_loss_material_ge0": 0,
+    "games_with_action_diff": 13,
+    "mean_action_diff_frac": 0.2567262469281923,
+    "first_diff_median": 330.0
+  },
+  "def1.0": {
+    "n": 20,
+    "outcomes": {
+      "-1": 15,
+      "1": 5
+    },
+    "score": 0.25,
+    "terminations": {
+      "wipe_out": 16,
+      "flag_capture": 4
+    },
+    "top2_lost_n": 14,
+    "material_last_mean": -56.35,
+    "material_last_median": -121.75,
+    "plies_median": 528.5,
+    "flag_capture_loss_material_ge0": 0,
+    "games_with_action_diff": 9,
+    "mean_action_diff_frac": 0.2709493740982107,
+    "first_diff_median": 152.0
+  },
+  "search2": {
+    "n": 20,
+    "outcomes": {
+      "-1": 16,
+      "1": 4
+    },
+    "score": 0.2,
+    "terminations": {
+      "wipe_out": 13,
+      "flag_capture": 7
+    },
+    "top2_lost_n": 17,
+    "material_last_mean": -67.5,
+    "material_last_median": -115.5,
+    "plies_median": 400.5,
+    "flag_capture_loss_material_ge0": 0,
+    "games_with_action_diff": 20,
+    "mean_action_diff_frac": 0.9521080522848081,
+    "first_diff_median": 3.5
+  },
+  "ace05": {
+    "n": 20,
+    "outcomes": {
+      "-1": 15,
+      "1": 5
+    },
+    "score": 0.25,
+    "terminations": {
+      "wipe_out": 16,
+      "flag_capture": 4
+    },
+    "top2_lost_n": 12,
+    "material_last_mean": -37.05,
+    "material_last_median": -71.0,
+    "plies_median": 618.0,
+    "flag_capture_loss_material_ge0": 0,
+    "games_with_action_diff": 1,
+    "mean_action_diff_frac": 0.03849502487562189,
+    "first_diff_median": 152.0
+  },
+  "tie05": {
+    "n": 20,
+    "outcomes": {
+      "-1": 15,
+      "1": 5
+    },
+    "score": 0.25,
+    "terminations": {
+      "wipe_out": 16,
+      "flag_capture": 4
+    },
+    "top2_lost_n": 11,
+    "material_last_mean": -42.4,
+    "material_last_median": -87.75,
+    "plies_median": 476.0,
+    "flag_capture_loss_material_ge0": 0,
+    "games_with_action_diff": 11,
+    "mean_action_diff_frac": 0.20909212999027788,
+    "first_diff_median": 338.0
+  },
+  "ace_tie05": {
+    "n": 20,
+    "outcomes": {
+      "-1": 15,
+      "1": 5
+    },
+    "score": 0.25,
+    "terminations": {
+      "wipe_out": 16,
+      "flag_capture": 4
+    },
+    "top2_lost_n": 11,
+    "material_last_mean": -42.475,
+    "material_last_median": -87.75,
+    "plies_median": 476.0,
+    "flag_capture_loss_material_ge0": 0,
+    "games_with_action_diff": 11,
+    "mean_action_diff_frac": 0.22861394058018547,
+    "first_diff_median": 330.0
+  }
+}

@@ -1,0 +1,4383 @@
+[
+  {
+    "outcome": -1,
+    "termination": "wipe_out",
+    "plies": 946,
+    "opp_events": [
+      {
+        "ply": 19,
+        "victim_type": "SCOUT",
+        "attacker_type": "GENERAL",
+        "hidden": false,
+        "delta": -1.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 31,
+        "victim_type": "13",
+        "attacker_type": "GENERAL",
+        "hidden": true,
+        "delta": -4.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 67,
+        "victim_type": "COLONEL",
+        "attacker_type": "MARSHAL",
+        "hidden": false,
+        "delta": -7.0,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 73,
+        "victim_type": "13",
+        "attacker_type": "GENERAL",
+        "hidden": true,
+        "delta": -5.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 353,
+        "victim_type": "MINER",
+        "attacker_type": "LIEUTENANT",
+        "hidden": true,
+        "delta": -2.5,
+        "cause": "stationary_victim",
+        "phase": "300-599",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 733,
+        "victim_type": "LIEUTENANT",
+        "attacker_type": "COLONEL",
+        "hidden": false,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": ">=600",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 937,
+        "victim_type": "MAJOR",
+        "attacker_type": "COLONEL",
+        "hidden": true,
+        "delta": -2.5,
+        "cause": "stationary_victim",
+        "phase": ">=600",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 943,
+        "victim_type": "13",
+        "attacker_type": "COLONEL",
+        "hidden": true,
+        "delta": -2.0,
+        "cause": "stationary_victim",
+        "phase": ">=600",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 945,
+        "victim_type": "BOMB",
+        "attacker_type": "COLONEL",
+        "hidden": true,
+        "delta": -100.0,
+        "cause": "stationary_victim",
+        "phase": ">=600",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      }
+    ],
+    "us_events": [
+      {
+        "ply": 2,
+        "our_type": "SCOUT",
+        "enemy_type": "SERGEANT",
+        "hidden": true,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "<100"
+      },
+      {
+        "ply": 16,
+        "our_type": "SCOUT",
+        "enemy_type": "GENERAL",
+        "hidden": true,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "<100"
+      },
+      {
+        "ply": 46,
+        "our_type": "SCOUT",
+        "enemy_type": "GENERAL",
+        "hidden": false,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "<100"
+      },
+      {
+        "ply": 160,
+        "our_type": "SCOUT",
+        "enemy_type": "MARSHAL",
+        "hidden": false,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "100-299"
+      },
+      {
+        "ply": 182,
+        "our_type": "CAPTAIN",
+        "enemy_type": "MAJOR",
+        "hidden": true,
+        "delta": -4.5,
+        "attack": true,
+        "phase": "100-299"
+      },
+      {
+        "ply": 186,
+        "our_type": "SERGEANT",
+        "enemy_type": "COLONEL",
+        "hidden": true,
+        "delta": -2.5,
+        "attack": true,
+        "phase": "100-299"
+      },
+      {
+        "ply": 192,
+        "our_type": "SCOUT",
+        "enemy_type": "COLONEL",
+        "hidden": false,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "100-299"
+      },
+      {
+        "ply": 394,
+        "our_type": "CAPTAIN",
+        "enemy_type": "MAJOR",
+        "hidden": false,
+        "delta": -4.5,
+        "attack": true,
+        "phase": "300-599"
+      },
+      {
+        "ply": 934,
+        "our_type": "LIEUTENANT",
+        "enemy_type": "MAJOR",
+        "hidden": true,
+        "delta": -3.5,
+        "attack": true,
+        "phase": ">=600"
+      }
+    ]
+  },
+  {
+    "outcome": -1,
+    "termination": "flag_capture",
+    "plies": 929,
+    "opp_events": [
+      {
+        "ply": 22,
+        "victim_type": "SCOUT",
+        "attacker_type": "MINER",
+        "hidden": false,
+        "delta": -1.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 40,
+        "victim_type": "COLONEL",
+        "attacker_type": "GENERAL",
+        "hidden": false,
+        "delta": -7.0,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 44,
+        "victim_type": "MAJOR",
+        "attacker_type": "GENERAL",
+        "hidden": true,
+        "delta": -5.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 106,
+        "victim_type": "CAPTAIN",
+        "attacker_type": "COLONEL",
+        "hidden": true,
+        "delta": -4.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 210,
+        "victim_type": "MINER",
+        "attacker_type": "CAPTAIN",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 248,
+        "victim_type": "MINER",
+        "attacker_type": "MAJOR",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 346,
+        "victim_type": "MINER",
+        "attacker_type": "MAJOR",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "300-599",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 378,
+        "victim_type": "CAPTAIN",
+        "attacker_type": "MAJOR",
+        "hidden": false,
+        "delta": -4.5,
+        "cause": "stationary_victim",
+        "phase": "300-599",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 632,
+        "victim_type": "SPY",
+        "attacker_type": "MAJOR",
+        "hidden": true,
+        "delta": -2.0,
+        "cause": "stationary_victim",
+        "phase": ">=600",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 926,
+        "victim_type": "LIEUTENANT",
+        "attacker_type": "CAPTAIN",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": ">=600",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 928,
+        "victim_type": "FLAG",
+        "attacker_type": "CAPTAIN",
+        "hidden": true,
+        "delta": -100.0,
+        "cause": "stationary_victim",
+        "phase": ">=600",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      }
+    ],
+    "us_events": [
+      {
+        "ply": 3,
+        "our_type": "SCOUT",
+        "enemy_type": "13",
+        "hidden": true,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "<100"
+      },
+      {
+        "ply": 23,
+        "our_type": "SCOUT",
+        "enemy_type": "MINER",
+        "hidden": true,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "<100"
+      },
+      {
+        "ply": 91,
+        "our_type": "LIEUTENANT",
+        "enemy_type": "CAPTAIN",
+        "hidden": true,
+        "delta": -3.5,
+        "attack": true,
+        "phase": "<100"
+      },
+      {
+        "ply": 107,
+        "our_type": "SCOUT",
+        "enemy_type": "COLONEL",
+        "hidden": false,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "100-299"
+      },
+      {
+        "ply": 109,
+        "our_type": "SCOUT",
+        "enemy_type": "COLONEL",
+        "hidden": false,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "100-299"
+      },
+      {
+        "ply": 111,
+        "our_type": "SCOUT",
+        "enemy_type": "COLONEL",
+        "hidden": true,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "100-299"
+      },
+      {
+        "ply": 145,
+        "our_type": "SERGEANT",
+        "enemy_type": "13",
+        "hidden": true,
+        "delta": -2.5,
+        "attack": true,
+        "phase": "100-299"
+      },
+      {
+        "ply": 151,
+        "our_type": "SCOUT",
+        "enemy_type": "LIEUTENANT",
+        "hidden": false,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "100-299"
+      },
+      {
+        "ply": 305,
+        "our_type": "MAJOR",
+        "enemy_type": "13",
+        "hidden": true,
+        "delta": -5.5,
+        "attack": true,
+        "phase": "300-599"
+      },
+      {
+        "ply": 613,
+        "our_type": "CAPTAIN",
+        "enemy_type": "MAJOR",
+        "hidden": false,
+        "delta": -4.5,
+        "attack": true,
+        "phase": ">=600"
+      }
+    ]
+  },
+  {
+    "outcome": -1,
+    "termination": "wipe_out",
+    "plies": 252,
+    "opp_events": [
+      {
+        "ply": 35,
+        "victim_type": "13",
+        "attacker_type": "LIEUTENANT",
+        "hidden": true,
+        "delta": -1.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 53,
+        "victim_type": "BOMB",
+        "attacker_type": "MINER",
+        "hidden": true,
+        "delta": -3.0,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 55,
+        "victim_type": "CAPTAIN",
+        "attacker_type": "MINER",
+        "hidden": true,
+        "delta": -3.0,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 57,
+        "victim_type": "MAJOR",
+        "attacker_type": "GENERAL",
+        "hidden": false,
+        "delta": -5.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 97,
+        "victim_type": "GENERAL",
+        "attacker_type": "CAPTAIN",
+        "hidden": true,
+        "delta": -2.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": true
+      },
+      {
+        "ply": 173,
+        "victim_type": "LIEUTENANT",
+        "attacker_type": "GENERAL",
+        "hidden": false,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 181,
+        "victim_type": "LIEUTENANT",
+        "attacker_type": "GENERAL",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 183,
+        "victim_type": "COLONEL",
+        "attacker_type": "GENERAL",
+        "hidden": true,
+        "delta": -5.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 185,
+        "victim_type": "13",
+        "attacker_type": "GENERAL",
+        "hidden": true,
+        "delta": -2.0,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 197,
+        "victim_type": "CAPTAIN",
+        "attacker_type": "MARSHAL",
+        "hidden": false,
+        "delta": -4.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 231,
+        "victim_type": "13",
+        "attacker_type": "COLONEL",
+        "hidden": true,
+        "delta": -1.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 245,
+        "victim_type": "13",
+        "attacker_type": "COLONEL",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 251,
+        "victim_type": "GENERAL",
+        "attacker_type": "COLONEL",
+        "hidden": true,
+        "delta": -100.0,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": true
+      }
+    ],
+    "us_events": [
+      {
+        "ply": 22,
+        "our_type": "MINER",
+        "enemy_type": "LIEUTENANT",
+        "hidden": true,
+        "delta": -3.5,
+        "attack": true,
+        "phase": "<100"
+      },
+      {
+        "ply": 218,
+        "our_type": "SCOUT",
+        "enemy_type": "MARSHAL",
+        "hidden": false,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "100-299"
+      },
+      {
+        "ply": 220,
+        "our_type": "SCOUT",
+        "enemy_type": "MARSHAL",
+        "hidden": false,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "100-299"
+      },
+      {
+        "ply": 222,
+        "our_type": "SCOUT",
+        "enemy_type": "MARSHAL",
+        "hidden": false,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "100-299"
+      }
+    ]
+  },
+  {
+    "outcome": 1,
+    "termination": "wipe_out",
+    "plies": 300,
+    "opp_events": [
+      {
+        "ply": 30,
+        "victim_type": "SCOUT",
+        "attacker_type": "LIEUTENANT",
+        "hidden": true,
+        "delta": -1.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 52,
+        "victim_type": "BOMB",
+        "attacker_type": "MINER",
+        "hidden": true,
+        "delta": -3.0,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 54,
+        "victim_type": "BOMB",
+        "attacker_type": "MINER",
+        "hidden": true,
+        "delta": -3.0,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 150,
+        "victim_type": "MAJOR",
+        "attacker_type": "COLONEL",
+        "hidden": false,
+        "delta": -5.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 162,
+        "victim_type": "LIEUTENANT",
+        "attacker_type": "COLONEL",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 180,
+        "victim_type": "SERGEANT",
+        "attacker_type": "MAJOR",
+        "hidden": false,
+        "delta": -2.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 200,
+        "victim_type": "COLONEL",
+        "attacker_type": "MARSHAL",
+        "hidden": false,
+        "delta": -7.0,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 208,
+        "victim_type": "SCOUT",
+        "attacker_type": "GENERAL",
+        "hidden": false,
+        "delta": -1.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 216,
+        "victim_type": "SPY",
+        "attacker_type": "GENERAL",
+        "hidden": true,
+        "delta": -2.0,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 230,
+        "victim_type": "LIEUTENANT",
+        "attacker_type": "GENERAL",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 236,
+        "victim_type": "SCOUT",
+        "attacker_type": "MARSHAL",
+        "hidden": false,
+        "delta": -1.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 242,
+        "victim_type": "CAPTAIN",
+        "attacker_type": "MARSHAL",
+        "hidden": false,
+        "delta": -4.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 252,
+        "victim_type": "SCOUT",
+        "attacker_type": "MAJOR",
+        "hidden": true,
+        "delta": -1.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 254,
+        "victim_type": "LIEUTENANT",
+        "attacker_type": "MAJOR",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 262,
+        "victim_type": "LIEUTENANT",
+        "attacker_type": "GENERAL",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 274,
+        "victim_type": "SERGEANT",
+        "attacker_type": "MARSHAL",
+        "hidden": true,
+        "delta": -2.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 282,
+        "victim_type": "MINER",
+        "attacker_type": "MARSHAL",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 288,
+        "victim_type": "CAPTAIN",
+        "attacker_type": "MARSHAL",
+        "hidden": true,
+        "delta": -4.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      }
+    ],
+    "us_events": [
+      {
+        "ply": 25,
+        "our_type": "MINER",
+        "enemy_type": "MAJOR",
+        "hidden": true,
+        "delta": -3.5,
+        "attack": true,
+        "phase": "<100"
+      },
+      {
+        "ply": 173,
+        "our_type": "SCOUT",
+        "enemy_type": "13",
+        "hidden": true,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "100-299"
+      },
+      {
+        "ply": 223,
+        "our_type": "SCOUT",
+        "enemy_type": "13",
+        "hidden": true,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "100-299"
+      },
+      {
+        "ply": 289,
+        "our_type": "SCOUT",
+        "enemy_type": "MARSHAL",
+        "hidden": false,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "100-299"
+      }
+    ]
+  },
+  {
+    "outcome": -1,
+    "termination": "wipe_out",
+    "plies": 114,
+    "opp_events": [
+      {
+        "ply": 45,
+        "victim_type": "13",
+        "attacker_type": "CAPTAIN",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 55,
+        "victim_type": "SCOUT",
+        "attacker_type": "SERGEANT",
+        "hidden": false,
+        "delta": -1.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 85,
+        "victim_type": "LIEUTENANT",
+        "attacker_type": "CAPTAIN",
+        "hidden": false,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 89,
+        "victim_type": "13",
+        "attacker_type": "COLONEL",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 91,
+        "victim_type": "13",
+        "attacker_type": "COLONEL",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 93,
+        "victim_type": "13",
+        "attacker_type": "COLONEL",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 111,
+        "victim_type": "BOMB",
+        "attacker_type": "MINER",
+        "hidden": true,
+        "delta": -3.0,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 113,
+        "victim_type": "BOMB",
+        "attacker_type": "MINER",
+        "hidden": true,
+        "delta": -100.0,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      }
+    ],
+    "us_events": [
+      {
+        "ply": 60,
+        "our_type": "SERGEANT",
+        "enemy_type": "LIEUTENANT",
+        "hidden": true,
+        "delta": -2.5,
+        "attack": true,
+        "phase": "<100"
+      }
+    ]
+  },
+  {
+    "outcome": -1,
+    "termination": "flag_capture",
+    "plies": 175,
+    "opp_events": [
+      {
+        "ply": 12,
+        "victim_type": "MINER",
+        "attacker_type": "SERGEANT",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 120,
+        "victim_type": "COLONEL",
+        "attacker_type": "GENERAL",
+        "hidden": false,
+        "delta": -7.0,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 126,
+        "victim_type": "CAPTAIN",
+        "attacker_type": "GENERAL",
+        "hidden": true,
+        "delta": -4.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 136,
+        "victim_type": "MINER",
+        "attacker_type": "COLONEL",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 170,
+        "victim_type": "LIEUTENANT",
+        "attacker_type": "MARSHAL",
+        "hidden": false,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 172,
+        "victim_type": "BOMB",
+        "attacker_type": "MINER",
+        "hidden": false,
+        "delta": -3.0,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 174,
+        "victim_type": "FLAG",
+        "attacker_type": "MINER",
+        "hidden": true,
+        "delta": -100.0,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      }
+    ],
+    "us_events": [
+      {
+        "ply": 3,
+        "our_type": "SCOUT",
+        "enemy_type": "13",
+        "hidden": true,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "<100"
+      },
+      {
+        "ply": 21,
+        "our_type": "LIEUTENANT",
+        "enemy_type": "13",
+        "hidden": true,
+        "delta": -3.5,
+        "attack": true,
+        "phase": "<100"
+      },
+      {
+        "ply": 53,
+        "our_type": "SCOUT",
+        "enemy_type": "13",
+        "hidden": true,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "<100"
+      },
+      {
+        "ply": 91,
+        "our_type": "SERGEANT",
+        "enemy_type": "LIEUTENANT",
+        "hidden": false,
+        "delta": -2.5,
+        "attack": true,
+        "phase": "<100"
+      }
+    ]
+  },
+  {
+    "outcome": -1,
+    "termination": "wipe_out",
+    "plies": 676,
+    "opp_events": [
+      {
+        "ply": 57,
+        "victim_type": "MAJOR",
+        "attacker_type": "COLONEL",
+        "hidden": false,
+        "delta": -5.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 65,
+        "victim_type": "MAJOR",
+        "attacker_type": "MARSHAL",
+        "hidden": false,
+        "delta": -5.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 81,
+        "victim_type": "SCOUT",
+        "attacker_type": "COLONEL",
+        "hidden": false,
+        "delta": -1.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 85,
+        "victim_type": "SCOUT",
+        "attacker_type": "SERGEANT",
+        "hidden": false,
+        "delta": -1.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 113,
+        "victim_type": "13",
+        "attacker_type": "MARSHAL",
+        "hidden": true,
+        "delta": -7.0,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 123,
+        "victim_type": "LIEUTENANT",
+        "attacker_type": "MARSHAL",
+        "hidden": false,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 227,
+        "victim_type": "MARSHAL",
+        "attacker_type": "CAPTAIN",
+        "hidden": true,
+        "delta": -2.0,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": true
+      },
+      {
+        "ply": 233,
+        "victim_type": "13",
+        "attacker_type": "MARSHAL",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 253,
+        "victim_type": "MINER",
+        "attacker_type": "LIEUTENANT",
+        "hidden": false,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 333,
+        "victim_type": "SERGEANT",
+        "attacker_type": "LIEUTENANT",
+        "hidden": false,
+        "delta": -2.5,
+        "cause": "stationary_victim",
+        "phase": "300-599",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 465,
+        "victim_type": "CAPTAIN",
+        "attacker_type": "MAJOR",
+        "hidden": false,
+        "delta": -4.5,
+        "cause": "stationary_victim",
+        "phase": "300-599",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 555,
+        "victim_type": "CAPTAIN",
+        "attacker_type": "MAJOR",
+        "hidden": true,
+        "delta": -4.5,
+        "cause": "stationary_victim",
+        "phase": "300-599",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 613,
+        "victim_type": "13",
+        "attacker_type": "MAJOR",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": ">=600",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 615,
+        "victim_type": "MINER",
+        "attacker_type": "MAJOR",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": ">=600",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 675,
+        "victim_type": "BOMB",
+        "attacker_type": "COLONEL",
+        "hidden": true,
+        "delta": -2.5,
+        "cause": "stationary_victim",
+        "phase": ">=600",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      }
+    ],
+    "us_events": [
+      {
+        "ply": 116,
+        "our_type": "SCOUT",
+        "enemy_type": "MARSHAL",
+        "hidden": false,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "100-299"
+      },
+      {
+        "ply": 122,
+        "our_type": "SCOUT",
+        "enemy_type": "MARSHAL",
+        "hidden": false,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "100-299"
+      },
+      {
+        "ply": 128,
+        "our_type": "MAJOR",
+        "enemy_type": "MARSHAL",
+        "hidden": false,
+        "delta": -5.5,
+        "attack": true,
+        "phase": "100-299"
+      },
+      {
+        "ply": 180,
+        "our_type": "MINER",
+        "enemy_type": "SERGEANT",
+        "hidden": true,
+        "delta": -3.5,
+        "attack": true,
+        "phase": "100-299"
+      },
+      {
+        "ply": 236,
+        "our_type": "SCOUT",
+        "enemy_type": "MARSHAL",
+        "hidden": false,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "100-299"
+      },
+      {
+        "ply": 248,
+        "our_type": "LIEUTENANT",
+        "enemy_type": "CAPTAIN",
+        "hidden": false,
+        "delta": -3.5,
+        "attack": true,
+        "phase": "100-299"
+      },
+      {
+        "ply": 250,
+        "our_type": "SCOUT",
+        "enemy_type": "GENERAL",
+        "hidden": true,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "100-299"
+      },
+      {
+        "ply": 256,
+        "our_type": "SCOUT",
+        "enemy_type": "LIEUTENANT",
+        "hidden": false,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "100-299"
+      }
+    ]
+  },
+  {
+    "outcome": 1,
+    "termination": "wipe_out",
+    "plies": 188,
+    "opp_events": [
+      {
+        "ply": 66,
+        "victim_type": "SCOUT",
+        "attacker_type": "SERGEANT",
+        "hidden": false,
+        "delta": -1.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 126,
+        "victim_type": "SCOUT",
+        "attacker_type": "MARSHAL",
+        "hidden": false,
+        "delta": -1.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 128,
+        "victim_type": "LIEUTENANT",
+        "attacker_type": "MARSHAL",
+        "hidden": false,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 146,
+        "victim_type": "SERGEANT",
+        "attacker_type": "MARSHAL",
+        "hidden": true,
+        "delta": -2.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      }
+    ],
+    "us_events": [
+      {
+        "ply": 7,
+        "our_type": "LIEUTENANT",
+        "enemy_type": "13",
+        "hidden": true,
+        "delta": -3.5,
+        "attack": true,
+        "phase": "<100"
+      },
+      {
+        "ply": 11,
+        "our_type": "SCOUT",
+        "enemy_type": "CAPTAIN",
+        "hidden": false,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "<100"
+      }
+    ]
+  },
+  {
+    "outcome": -1,
+    "termination": "wipe_out",
+    "plies": 670,
+    "opp_events": [
+      {
+        "ply": 17,
+        "victim_type": "13",
+        "attacker_type": "MAJOR",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 59,
+        "victim_type": "13",
+        "attacker_type": "CAPTAIN",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 71,
+        "victim_type": "13",
+        "attacker_type": "CAPTAIN",
+        "hidden": true,
+        "delta": -1.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 85,
+        "victim_type": "MAJOR",
+        "attacker_type": "COLONEL",
+        "hidden": false,
+        "delta": -5.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 97,
+        "victim_type": "SCOUT",
+        "attacker_type": "GENERAL",
+        "hidden": true,
+        "delta": -1.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 101,
+        "victim_type": "CAPTAIN",
+        "attacker_type": "GENERAL",
+        "hidden": true,
+        "delta": -4.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 103,
+        "victim_type": "13",
+        "attacker_type": "GENERAL",
+        "hidden": true,
+        "delta": -2.0,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 107,
+        "victim_type": "MINER",
+        "attacker_type": "GENERAL",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 113,
+        "victim_type": "13",
+        "attacker_type": "GENERAL",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 121,
+        "victim_type": "SCOUT",
+        "attacker_type": "GENERAL",
+        "hidden": false,
+        "delta": -1.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 127,
+        "victim_type": "MAJOR",
+        "attacker_type": "GENERAL",
+        "hidden": false,
+        "delta": -5.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 145,
+        "victim_type": "GENERAL",
+        "attacker_type": "MARSHAL",
+        "hidden": false,
+        "delta": -9.0,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": true
+      },
+      {
+        "ply": 163,
+        "victim_type": "13",
+        "attacker_type": "MARSHAL",
+        "hidden": true,
+        "delta": -1.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 213,
+        "victim_type": "COLONEL",
+        "attacker_type": "GENERAL",
+        "hidden": false,
+        "delta": -7.0,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 259,
+        "victim_type": "CAPTAIN",
+        "attacker_type": "MAJOR",
+        "hidden": false,
+        "delta": -4.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 345,
+        "victim_type": "MINER",
+        "attacker_type": "GENERAL",
+        "hidden": true,
+        "delta": -2.5,
+        "cause": "stationary_victim",
+        "phase": "300-599",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 455,
+        "victim_type": "13",
+        "attacker_type": "GENERAL",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "300-599",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 657,
+        "victim_type": "13",
+        "attacker_type": "GENERAL",
+        "hidden": true,
+        "delta": -2.5,
+        "cause": "stationary_victim",
+        "phase": ">=600",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 669,
+        "victim_type": "13",
+        "attacker_type": "GENERAL",
+        "hidden": true,
+        "delta": -5.5,
+        "cause": "stationary_victim",
+        "phase": ">=600",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      }
+    ],
+    "us_events": [
+      {
+        "ply": 8,
+        "our_type": "SCOUT",
+        "enemy_type": "CAPTAIN",
+        "hidden": true,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "<100"
+      },
+      {
+        "ply": 146,
+        "our_type": "COLONEL",
+        "enemy_type": "MARSHAL",
+        "hidden": false,
+        "delta": -7.0,
+        "attack": true,
+        "phase": "100-299"
+      },
+      {
+        "ply": 212,
+        "our_type": "MINER",
+        "enemy_type": "GENERAL",
+        "hidden": false,
+        "delta": -3.5,
+        "attack": true,
+        "phase": "100-299"
+      },
+      {
+        "ply": 426,
+        "our_type": "SERGEANT",
+        "enemy_type": "BOMB",
+        "hidden": true,
+        "delta": -2.5,
+        "attack": true,
+        "phase": "300-599"
+      },
+      {
+        "ply": 502,
+        "our_type": "LIEUTENANT",
+        "enemy_type": "BOMB",
+        "hidden": true,
+        "delta": -3.5,
+        "attack": true,
+        "phase": "300-599"
+      },
+      {
+        "ply": 568,
+        "our_type": "SERGEANT",
+        "enemy_type": "BOMB",
+        "hidden": true,
+        "delta": -2.5,
+        "attack": true,
+        "phase": "300-599"
+      }
+    ]
+  },
+  {
+    "outcome": 1,
+    "termination": "wipe_out",
+    "plies": 100,
+    "opp_events": [
+      {
+        "ply": 10,
+        "victim_type": "MINER",
+        "attacker_type": "CAPTAIN",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      }
+    ],
+    "us_events": [
+      {
+        "ply": 1,
+        "our_type": "SCOUT",
+        "enemy_type": "13",
+        "hidden": true,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "<100"
+      },
+      {
+        "ply": 17,
+        "our_type": "MINER",
+        "enemy_type": "13",
+        "hidden": true,
+        "delta": -3.5,
+        "attack": true,
+        "phase": "<100"
+      },
+      {
+        "ply": 57,
+        "our_type": "SCOUT",
+        "enemy_type": "CAPTAIN",
+        "hidden": true,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "<100"
+      }
+    ]
+  },
+  {
+    "outcome": -1,
+    "termination": "wipe_out",
+    "plies": 526,
+    "opp_events": [
+      {
+        "ply": 23,
+        "victim_type": "SCOUT",
+        "attacker_type": "MAJOR",
+        "hidden": false,
+        "delta": -1.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 63,
+        "victim_type": "MAJOR",
+        "attacker_type": "CAPTAIN",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 101,
+        "victim_type": "COLONEL",
+        "attacker_type": "GENERAL",
+        "hidden": false,
+        "delta": -7.0,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 123,
+        "victim_type": "13",
+        "attacker_type": "MAJOR",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 127,
+        "victim_type": "MAJOR",
+        "attacker_type": "GENERAL",
+        "hidden": false,
+        "delta": -5.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 129,
+        "victim_type": "CAPTAIN",
+        "attacker_type": "GENERAL",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 147,
+        "victim_type": "COLONEL",
+        "attacker_type": "GENERAL",
+        "hidden": false,
+        "delta": -7.0,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 149,
+        "victim_type": "BOMB",
+        "attacker_type": "MAJOR",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 153,
+        "victim_type": "13",
+        "attacker_type": "GENERAL",
+        "hidden": true,
+        "delta": -2.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 157,
+        "victim_type": "13",
+        "attacker_type": "MAJOR",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 159,
+        "victim_type": "13",
+        "attacker_type": "MAJOR",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 165,
+        "victim_type": "MAJOR",
+        "attacker_type": "COLONEL",
+        "hidden": false,
+        "delta": -5.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 173,
+        "victim_type": "SCOUT",
+        "attacker_type": "LIEUTENANT",
+        "hidden": true,
+        "delta": -2.0,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 175,
+        "victim_type": "CAPTAIN",
+        "attacker_type": "COLONEL",
+        "hidden": true,
+        "delta": -1.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 221,
+        "victim_type": "CAPTAIN",
+        "attacker_type": "MAJOR",
+        "hidden": false,
+        "delta": -4.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 281,
+        "victim_type": "13",
+        "attacker_type": "MAJOR",
+        "hidden": true,
+        "delta": -4.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 289,
+        "victim_type": "13",
+        "attacker_type": "MAJOR",
+        "hidden": true,
+        "delta": -2.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 291,
+        "victim_type": "BOMB",
+        "attacker_type": "MAJOR",
+        "hidden": true,
+        "delta": -1.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 299,
+        "victim_type": "13",
+        "attacker_type": "MAJOR",
+        "hidden": true,
+        "delta": -2.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 309,
+        "victim_type": "13",
+        "attacker_type": "MAJOR",
+        "hidden": true,
+        "delta": -4.5,
+        "cause": "stationary_victim",
+        "phase": "300-599",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 317,
+        "victim_type": "13",
+        "attacker_type": "MAJOR",
+        "hidden": true,
+        "delta": -1.5,
+        "cause": "stationary_victim",
+        "phase": "300-599",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 345,
+        "victim_type": "13",
+        "attacker_type": "COLONEL",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "300-599",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 473,
+        "victim_type": "MINER",
+        "attacker_type": "COLONEL",
+        "hidden": false,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "300-599",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 521,
+        "victim_type": "BOMB",
+        "attacker_type": "MINER",
+        "hidden": false,
+        "delta": -3.0,
+        "cause": "stationary_victim",
+        "phase": "300-599",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 523,
+        "victim_type": "13",
+        "attacker_type": "MINER",
+        "hidden": true,
+        "delta": -3.0,
+        "cause": "stationary_victim",
+        "phase": "300-599",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 525,
+        "victim_type": "13",
+        "attacker_type": "MINER",
+        "hidden": true,
+        "delta": -100.0,
+        "cause": "stationary_victim",
+        "phase": "300-599",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      }
+    ],
+    "us_events": [
+      {
+        "ply": 4,
+        "our_type": "CAPTAIN",
+        "enemy_type": "MAJOR",
+        "hidden": true,
+        "delta": -4.5,
+        "attack": true,
+        "phase": "<100"
+      },
+      {
+        "ply": 6,
+        "our_type": "SCOUT",
+        "enemy_type": "CAPTAIN",
+        "hidden": true,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "<100"
+      },
+      {
+        "ply": 14,
+        "our_type": "SCOUT",
+        "enemy_type": "MAJOR",
+        "hidden": false,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "<100"
+      },
+      {
+        "ply": 222,
+        "our_type": "SCOUT",
+        "enemy_type": "MAJOR",
+        "hidden": false,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "100-299"
+      }
+    ]
+  },
+  {
+    "outcome": -1,
+    "termination": "wipe_out",
+    "plies": 1263,
+    "opp_events": [
+      {
+        "ply": 42,
+        "victim_type": "SCOUT",
+        "attacker_type": "CAPTAIN",
+        "hidden": true,
+        "delta": -1.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 82,
+        "victim_type": "SCOUT",
+        "attacker_type": "MINER",
+        "hidden": true,
+        "delta": -1.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 88,
+        "victim_type": "MAJOR",
+        "attacker_type": "COLONEL",
+        "hidden": false,
+        "delta": -5.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 96,
+        "victim_type": "LIEUTENANT",
+        "attacker_type": "COLONEL",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 104,
+        "victim_type": "CAPTAIN",
+        "attacker_type": "MAJOR",
+        "hidden": false,
+        "delta": -4.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 110,
+        "victim_type": "CAPTAIN",
+        "attacker_type": "MAJOR",
+        "hidden": true,
+        "delta": -4.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 116,
+        "victim_type": "MINER",
+        "attacker_type": "CAPTAIN",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 134,
+        "victim_type": "COLONEL",
+        "attacker_type": "MARSHAL",
+        "hidden": false,
+        "delta": -7.0,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 156,
+        "victim_type": "GENERAL",
+        "attacker_type": "MARSHAL",
+        "hidden": false,
+        "delta": -9.0,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": true
+      },
+      {
+        "ply": 180,
+        "victim_type": "SPY",
+        "attacker_type": "GENERAL",
+        "hidden": true,
+        "delta": -2.0,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 186,
+        "victim_type": "LIEUTENANT",
+        "attacker_type": "MARSHAL",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 208,
+        "victim_type": "MAJOR",
+        "attacker_type": "GENERAL",
+        "hidden": false,
+        "delta": -5.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 322,
+        "victim_type": "SERGEANT",
+        "attacker_type": "MAJOR",
+        "hidden": true,
+        "delta": -2.5,
+        "cause": "stationary_victim",
+        "phase": "300-599",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 470,
+        "victim_type": "SERGEANT",
+        "attacker_type": "LIEUTENANT",
+        "hidden": true,
+        "delta": -2.5,
+        "cause": "stationary_victim",
+        "phase": "300-599",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 808,
+        "victim_type": "SERGEANT",
+        "attacker_type": "COLONEL",
+        "hidden": true,
+        "delta": -2.5,
+        "cause": "stationary_victim",
+        "phase": ">=600",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 934,
+        "victim_type": "CAPTAIN",
+        "attacker_type": "COLONEL",
+        "hidden": true,
+        "delta": -4.5,
+        "cause": "stationary_victim",
+        "phase": ">=600",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 936,
+        "victim_type": "SCOUT",
+        "attacker_type": "COLONEL",
+        "hidden": true,
+        "delta": -1.5,
+        "cause": "stationary_victim",
+        "phase": ">=600",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 1108,
+        "victim_type": "SERGEANT",
+        "attacker_type": "MAJOR",
+        "hidden": true,
+        "delta": -2.5,
+        "cause": "stationary_victim",
+        "phase": ">=600",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 1188,
+        "victim_type": "MINER",
+        "attacker_type": "CAPTAIN",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": ">=600",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 1202,
+        "victim_type": "MINER",
+        "attacker_type": "CAPTAIN",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": ">=600",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 1260,
+        "victim_type": "MINER",
+        "attacker_type": "MAJOR",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": ">=600",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 1262,
+        "victim_type": "LIEUTENANT",
+        "attacker_type": "CAPTAIN",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": ">=600",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      }
+    ],
+    "us_events": [
+      {
+        "ply": 3,
+        "our_type": "SCOUT",
+        "enemy_type": "13",
+        "hidden": true,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "<100"
+      },
+      {
+        "ply": 19,
+        "our_type": "CAPTAIN",
+        "enemy_type": "13",
+        "hidden": true,
+        "delta": -4.5,
+        "attack": true,
+        "phase": "<100"
+      },
+      {
+        "ply": 163,
+        "our_type": "SCOUT",
+        "enemy_type": "MARSHAL",
+        "hidden": false,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "100-299"
+      },
+      {
+        "ply": 185,
+        "our_type": "SCOUT",
+        "enemy_type": "13",
+        "hidden": true,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "100-299"
+      },
+      {
+        "ply": 371,
+        "our_type": "MINER",
+        "enemy_type": "MAJOR",
+        "hidden": false,
+        "delta": -3.5,
+        "attack": true,
+        "phase": "300-599"
+      },
+      {
+        "ply": 809,
+        "our_type": "SCOUT",
+        "enemy_type": "COLONEL",
+        "hidden": false,
+        "delta": -1.5,
+        "attack": true,
+        "phase": ">=600"
+      }
+    ]
+  },
+  {
+    "outcome": -1,
+    "termination": "wipe_out",
+    "plies": 566,
+    "opp_events": [
+      {
+        "ply": 19,
+        "victim_type": "13",
+        "attacker_type": "MAJOR",
+        "hidden": true,
+        "delta": -4.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 23,
+        "victim_type": "13",
+        "attacker_type": "MAJOR",
+        "hidden": true,
+        "delta": -1.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 53,
+        "victim_type": "13",
+        "attacker_type": "CAPTAIN",
+        "hidden": true,
+        "delta": -2.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 131,
+        "victim_type": "CAPTAIN",
+        "attacker_type": "MAJOR",
+        "hidden": false,
+        "delta": -4.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 145,
+        "victim_type": "COLONEL",
+        "attacker_type": "GENERAL",
+        "hidden": false,
+        "delta": -7.0,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 147,
+        "victim_type": "COLONEL",
+        "attacker_type": "GENERAL",
+        "hidden": true,
+        "delta": -2.0,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 149,
+        "victim_type": "13",
+        "attacker_type": "GENERAL",
+        "hidden": true,
+        "delta": -1.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 151,
+        "victim_type": "LIEUTENANT",
+        "attacker_type": "GENERAL",
+        "hidden": false,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 193,
+        "victim_type": "SCOUT",
+        "attacker_type": "LIEUTENANT",
+        "hidden": false,
+        "delta": -1.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 203,
+        "victim_type": "SERGEANT",
+        "attacker_type": "LIEUTENANT",
+        "hidden": false,
+        "delta": -2.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 297,
+        "victim_type": "MINER",
+        "attacker_type": "SERGEANT",
+        "hidden": false,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 345,
+        "victim_type": "13",
+        "attacker_type": "COLONEL",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "300-599",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 351,
+        "victim_type": "13",
+        "attacker_type": "COLONEL",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "300-599",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 359,
+        "victim_type": "13",
+        "attacker_type": "COLONEL",
+        "hidden": true,
+        "delta": -2.5,
+        "cause": "stationary_victim",
+        "phase": "300-599",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 385,
+        "victim_type": "MINER",
+        "attacker_type": "COLONEL",
+        "hidden": false,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "300-599",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 565,
+        "victim_type": "BOMB",
+        "attacker_type": "SERGEANT",
+        "hidden": true,
+        "delta": -100.0,
+        "cause": "stationary_victim",
+        "phase": "300-599",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      }
+    ],
+    "us_events": [
+      {
+        "ply": 16,
+        "our_type": "SCOUT",
+        "enemy_type": "MAJOR",
+        "hidden": true,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "<100"
+      },
+      {
+        "ply": 148,
+        "our_type": "SCOUT",
+        "enemy_type": "GENERAL",
+        "hidden": false,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "100-299"
+      },
+      {
+        "ply": 156,
+        "our_type": "SERGEANT",
+        "enemy_type": "MAJOR",
+        "hidden": false,
+        "delta": -2.5,
+        "attack": true,
+        "phase": "100-299"
+      },
+      {
+        "ply": 182,
+        "our_type": "SCOUT",
+        "enemy_type": "GENERAL",
+        "hidden": false,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "100-299"
+      }
+    ]
+  },
+  {
+    "outcome": 1,
+    "termination": "wipe_out",
+    "plies": 120,
+    "opp_events": [
+      {
+        "ply": 44,
+        "victim_type": "LIEUTENANT",
+        "attacker_type": "CAPTAIN",
+        "hidden": false,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 60,
+        "victim_type": "SERGEANT",
+        "attacker_type": "MAJOR",
+        "hidden": false,
+        "delta": -2.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 82,
+        "victim_type": "SCOUT",
+        "attacker_type": "MAJOR",
+        "hidden": true,
+        "delta": -1.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 104,
+        "victim_type": "MINER",
+        "attacker_type": "COLONEL",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 114,
+        "victim_type": "SERGEANT",
+        "attacker_type": "COLONEL",
+        "hidden": true,
+        "delta": -2.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 116,
+        "victim_type": "SCOUT",
+        "attacker_type": "COLONEL",
+        "hidden": true,
+        "delta": -1.5,
+        "cause": "recapture_after_our_won_attack",
+        "phase": "100-299",
+        "two_ply_net": 2.0,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 118,
+        "victim_type": "SCOUT",
+        "attacker_type": "COLONEL",
+        "hidden": true,
+        "delta": -1.5,
+        "cause": "recapture_after_our_won_attack",
+        "phase": "100-299",
+        "two_ply_net": 2.0,
+        "victim_was_top2": false
+      }
+    ],
+    "us_events": [
+      {
+        "ply": 5,
+        "our_type": "SCOUT",
+        "enemy_type": "13",
+        "hidden": true,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "<100"
+      },
+      {
+        "ply": 33,
+        "our_type": "SERGEANT",
+        "enemy_type": "13",
+        "hidden": true,
+        "delta": -2.5,
+        "attack": true,
+        "phase": "<100"
+      },
+      {
+        "ply": 73,
+        "our_type": "SCOUT",
+        "enemy_type": "13",
+        "hidden": true,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "<100"
+      },
+      {
+        "ply": 77,
+        "our_type": "SCOUT",
+        "enemy_type": "13",
+        "hidden": true,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "<100"
+      }
+    ]
+  },
+  {
+    "outcome": -1,
+    "termination": "wipe_out",
+    "plies": 744,
+    "opp_events": [
+      {
+        "ply": 43,
+        "victim_type": "BOMB",
+        "attacker_type": "COLONEL",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 75,
+        "victim_type": "13",
+        "attacker_type": "MINER",
+        "hidden": true,
+        "delta": -2.0,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 81,
+        "victim_type": "MAJOR",
+        "attacker_type": "MARSHAL",
+        "hidden": false,
+        "delta": -5.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 85,
+        "victim_type": "13",
+        "attacker_type": "MARSHAL",
+        "hidden": true,
+        "delta": -5.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 187,
+        "victim_type": "MAJOR",
+        "attacker_type": "CAPTAIN",
+        "hidden": true,
+        "delta": -2.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 331,
+        "victim_type": "13",
+        "attacker_type": "MAJOR",
+        "hidden": true,
+        "delta": -2.5,
+        "cause": "stationary_victim",
+        "phase": "300-599",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 523,
+        "victim_type": "13",
+        "attacker_type": "MAJOR",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "300-599",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 623,
+        "victim_type": "MINER",
+        "attacker_type": "CAPTAIN",
+        "hidden": false,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": ">=600",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 701,
+        "victim_type": "BOMB",
+        "attacker_type": "MINER",
+        "hidden": false,
+        "delta": -3.0,
+        "cause": "stationary_victim",
+        "phase": ">=600",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 705,
+        "victim_type": "BOMB",
+        "attacker_type": "MINER",
+        "hidden": false,
+        "delta": -3.0,
+        "cause": "stationary_victim",
+        "phase": ">=600",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 707,
+        "victim_type": "BOMB",
+        "attacker_type": "MINER",
+        "hidden": false,
+        "delta": -3.0,
+        "cause": "stationary_victim",
+        "phase": ">=600",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 711,
+        "victim_type": "BOMB",
+        "attacker_type": "MINER",
+        "hidden": true,
+        "delta": -3.0,
+        "cause": "stationary_victim",
+        "phase": ">=600",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 731,
+        "victim_type": "13",
+        "attacker_type": "MINER",
+        "hidden": true,
+        "delta": -3.0,
+        "cause": "stationary_victim",
+        "phase": ">=600",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 743,
+        "victim_type": "13",
+        "attacker_type": "MINER",
+        "hidden": true,
+        "delta": -100.0,
+        "cause": "stationary_victim",
+        "phase": ">=600",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      }
+    ],
+    "us_events": [
+      {
+        "ply": 50,
+        "our_type": "SCOUT",
+        "enemy_type": "LIEUTENANT",
+        "hidden": true,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "<100"
+      },
+      {
+        "ply": 92,
+        "our_type": "MINER",
+        "enemy_type": "LIEUTENANT",
+        "hidden": true,
+        "delta": -3.5,
+        "attack": true,
+        "phase": "<100"
+      },
+      {
+        "ply": 110,
+        "our_type": "CAPTAIN",
+        "enemy_type": "MAJOR",
+        "hidden": true,
+        "delta": -4.5,
+        "attack": true,
+        "phase": "100-299"
+      },
+      {
+        "ply": 128,
+        "our_type": "SCOUT",
+        "enemy_type": "LIEUTENANT",
+        "hidden": true,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "100-299"
+      },
+      {
+        "ply": 166,
+        "our_type": "CAPTAIN",
+        "enemy_type": "MAJOR",
+        "hidden": false,
+        "delta": -4.5,
+        "attack": true,
+        "phase": "100-299"
+      },
+      {
+        "ply": 168,
+        "our_type": "SERGEANT",
+        "enemy_type": "MARSHAL",
+        "hidden": false,
+        "delta": -2.5,
+        "attack": true,
+        "phase": "100-299"
+      },
+      {
+        "ply": 170,
+        "our_type": "SCOUT",
+        "enemy_type": "MAJOR",
+        "hidden": false,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "100-299"
+      },
+      {
+        "ply": 204,
+        "our_type": "SCOUT",
+        "enemy_type": "BOMB",
+        "hidden": true,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "100-299"
+      },
+      {
+        "ply": 322,
+        "our_type": "SERGEANT",
+        "enemy_type": "MAJOR",
+        "hidden": false,
+        "delta": -2.5,
+        "attack": true,
+        "phase": "300-599"
+      },
+      {
+        "ply": 324,
+        "our_type": "SCOUT",
+        "enemy_type": "MAJOR",
+        "hidden": false,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "300-599"
+      },
+      {
+        "ply": 336,
+        "our_type": "SCOUT",
+        "enemy_type": "MAJOR",
+        "hidden": false,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "300-599"
+      },
+      {
+        "ply": 340,
+        "our_type": "SCOUT",
+        "enemy_type": "MAJOR",
+        "hidden": false,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "300-599"
+      },
+      {
+        "ply": 512,
+        "our_type": "LIEUTENANT",
+        "enemy_type": "BOMB",
+        "hidden": true,
+        "delta": -3.5,
+        "attack": true,
+        "phase": "300-599"
+      },
+      {
+        "ply": 706,
+        "our_type": "SCOUT",
+        "enemy_type": "MAJOR",
+        "hidden": false,
+        "delta": -1.5,
+        "attack": true,
+        "phase": ">=600"
+      }
+    ]
+  },
+  {
+    "outcome": -1,
+    "termination": "flag_capture",
+    "plies": 749,
+    "opp_events": [
+      {
+        "ply": 38,
+        "victim_type": "MINER",
+        "attacker_type": "COLONEL",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 40,
+        "victim_type": "SCOUT",
+        "attacker_type": "COLONEL",
+        "hidden": true,
+        "delta": -1.5,
+        "cause": "opponent_after_our_lost_attack",
+        "phase": "<100",
+        "two_ply_net": -3.0,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 46,
+        "victim_type": "SCOUT",
+        "attacker_type": "MINER",
+        "hidden": true,
+        "delta": -1.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 50,
+        "victim_type": "SCOUT",
+        "attacker_type": "MINER",
+        "hidden": true,
+        "delta": -1.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 74,
+        "victim_type": "LIEUTENANT",
+        "attacker_type": "COLONEL",
+        "hidden": false,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 92,
+        "victim_type": "MAJOR",
+        "attacker_type": "COLONEL",
+        "hidden": true,
+        "delta": -5.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 118,
+        "victim_type": "MAJOR",
+        "attacker_type": "COLONEL",
+        "hidden": false,
+        "delta": -5.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 122,
+        "victim_type": "MAJOR",
+        "attacker_type": "COLONEL",
+        "hidden": false,
+        "delta": -5.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 124,
+        "victim_type": "MINER",
+        "attacker_type": "COLONEL",
+        "hidden": false,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 206,
+        "victim_type": "CAPTAIN",
+        "attacker_type": "MAJOR",
+        "hidden": false,
+        "delta": -4.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 236,
+        "victim_type": "LIEUTENANT",
+        "attacker_type": "CAPTAIN",
+        "hidden": false,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 514,
+        "victim_type": "LIEUTENANT",
+        "attacker_type": "MAJOR",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "300-599",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 532,
+        "victim_type": "SERGEANT",
+        "attacker_type": "MAJOR",
+        "hidden": true,
+        "delta": -2.5,
+        "cause": "stationary_victim",
+        "phase": "300-599",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 552,
+        "victim_type": "SERGEANT",
+        "attacker_type": "CAPTAIN",
+        "hidden": false,
+        "delta": -2.5,
+        "cause": "stationary_victim",
+        "phase": "300-599",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 590,
+        "victim_type": "CAPTAIN",
+        "attacker_type": "MAJOR",
+        "hidden": true,
+        "delta": -4.5,
+        "cause": "stationary_victim",
+        "phase": "300-599",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 746,
+        "victim_type": "MINER",
+        "attacker_type": "MAJOR",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": ">=600",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 748,
+        "victim_type": "FLAG",
+        "attacker_type": "MAJOR",
+        "hidden": true,
+        "delta": -100.0,
+        "cause": "stationary_victim",
+        "phase": ">=600",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      }
+    ],
+    "us_events": [
+      {
+        "ply": 31,
+        "our_type": "LIEUTENANT",
+        "enemy_type": "SPY",
+        "hidden": true,
+        "delta": -3.5,
+        "attack": true,
+        "phase": "<100"
+      },
+      {
+        "ply": 35,
+        "our_type": "SPY",
+        "enemy_type": "COLONEL",
+        "hidden": true,
+        "delta": -2.0,
+        "attack": true,
+        "phase": "<100"
+      },
+      {
+        "ply": 37,
+        "our_type": "SCOUT",
+        "enemy_type": "SCOUT",
+        "hidden": true,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "<100"
+      },
+      {
+        "ply": 39,
+        "our_type": "SCOUT",
+        "enemy_type": "LIEUTENANT",
+        "hidden": false,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "<100"
+      },
+      {
+        "ply": 47,
+        "our_type": "SCOUT",
+        "enemy_type": "MINER",
+        "hidden": false,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "<100"
+      },
+      {
+        "ply": 231,
+        "our_type": "MINER",
+        "enemy_type": "13",
+        "hidden": true,
+        "delta": -3.5,
+        "attack": true,
+        "phase": "100-299"
+      },
+      {
+        "ply": 533,
+        "our_type": "SCOUT",
+        "enemy_type": "MAJOR",
+        "hidden": false,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "300-599"
+      },
+      {
+        "ply": 537,
+        "our_type": "SCOUT",
+        "enemy_type": "MAJOR",
+        "hidden": false,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "300-599"
+      },
+      {
+        "ply": 591,
+        "our_type": "SERGEANT",
+        "enemy_type": "MAJOR",
+        "hidden": false,
+        "delta": -2.5,
+        "attack": true,
+        "phase": "300-599"
+      },
+      {
+        "ply": 713,
+        "our_type": "MINER",
+        "enemy_type": "MAJOR",
+        "hidden": false,
+        "delta": -3.5,
+        "attack": true,
+        "phase": ">=600"
+      }
+    ]
+  },
+  {
+    "outcome": -1,
+    "termination": "wipe_out",
+    "plies": 838,
+    "opp_events": [
+      {
+        "ply": 169,
+        "victim_type": "MINER",
+        "attacker_type": "MARSHAL",
+        "hidden": true,
+        "delta": -4.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 175,
+        "victim_type": "SERGEANT",
+        "attacker_type": "COLONEL",
+        "hidden": false,
+        "delta": -2.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 179,
+        "victim_type": "13",
+        "attacker_type": "COLONEL",
+        "hidden": true,
+        "delta": -1.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 181,
+        "victim_type": "13",
+        "attacker_type": "COLONEL",
+        "hidden": true,
+        "delta": -5.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 187,
+        "victim_type": "13",
+        "attacker_type": "COLONEL",
+        "hidden": true,
+        "delta": -4.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 243,
+        "victim_type": "MINER",
+        "attacker_type": "COLONEL",
+        "hidden": false,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 259,
+        "victim_type": "13",
+        "attacker_type": "GENERAL",
+        "hidden": true,
+        "delta": -2.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 265,
+        "victim_type": "CAPTAIN",
+        "attacker_type": "GENERAL",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 271,
+        "victim_type": "13",
+        "attacker_type": "GENERAL",
+        "hidden": true,
+        "delta": -5.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 285,
+        "victim_type": "GENERAL",
+        "attacker_type": "MARSHAL",
+        "hidden": true,
+        "delta": -7.0,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": true
+      },
+      {
+        "ply": 321,
+        "victim_type": "MINER",
+        "attacker_type": "GENERAL",
+        "hidden": true,
+        "delta": -5.5,
+        "cause": "stationary_victim",
+        "phase": "300-599",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 325,
+        "victim_type": "SCOUT",
+        "attacker_type": "GENERAL",
+        "hidden": false,
+        "delta": -1.5,
+        "cause": "stationary_victim",
+        "phase": "300-599",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 327,
+        "victim_type": "13",
+        "attacker_type": "GENERAL",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "300-599",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 353,
+        "victim_type": "13",
+        "attacker_type": "GENERAL",
+        "hidden": true,
+        "delta": -1.5,
+        "cause": "stationary_victim",
+        "phase": "300-599",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 765,
+        "victim_type": "13",
+        "attacker_type": "GENERAL",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": ">=600",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 815,
+        "victim_type": "13",
+        "attacker_type": "GENERAL",
+        "hidden": true,
+        "delta": -2.5,
+        "cause": "stationary_victim",
+        "phase": ">=600",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 819,
+        "victim_type": "BOMB",
+        "attacker_type": "MINER",
+        "hidden": false,
+        "delta": -3.0,
+        "cause": "stationary_victim",
+        "phase": ">=600",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 821,
+        "victim_type": "BOMB",
+        "attacker_type": "MINER",
+        "hidden": false,
+        "delta": -3.0,
+        "cause": "stationary_victim",
+        "phase": ">=600",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 829,
+        "victim_type": "BOMB",
+        "attacker_type": "MINER",
+        "hidden": false,
+        "delta": -3.0,
+        "cause": "stationary_victim",
+        "phase": ">=600",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 833,
+        "victim_type": "13",
+        "attacker_type": "MINER",
+        "hidden": true,
+        "delta": -3.0,
+        "cause": "stationary_victim",
+        "phase": ">=600",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 835,
+        "victim_type": "13",
+        "attacker_type": "MINER",
+        "hidden": true,
+        "delta": -3.0,
+        "cause": "stationary_victim",
+        "phase": ">=600",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 837,
+        "victim_type": "BOMB",
+        "attacker_type": "MINER",
+        "hidden": true,
+        "delta": -100.0,
+        "cause": "stationary_victim",
+        "phase": ">=600",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      }
+    ],
+    "us_events": [
+      {
+        "ply": 22,
+        "our_type": "LIEUTENANT",
+        "enemy_type": "MAJOR",
+        "hidden": true,
+        "delta": -3.5,
+        "attack": true,
+        "phase": "<100"
+      },
+      {
+        "ply": 152,
+        "our_type": "GENERAL",
+        "enemy_type": "BOMB",
+        "hidden": true,
+        "delta": -9.0,
+        "attack": true,
+        "phase": "100-299"
+      },
+      {
+        "ply": 174,
+        "our_type": "SCOUT",
+        "enemy_type": "MARSHAL",
+        "hidden": false,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "100-299"
+      },
+      {
+        "ply": 176,
+        "our_type": "LIEUTENANT",
+        "enemy_type": "COLONEL",
+        "hidden": false,
+        "delta": -3.5,
+        "attack": true,
+        "phase": "100-299"
+      },
+      {
+        "ply": 210,
+        "our_type": "LIEUTENANT",
+        "enemy_type": "COLONEL",
+        "hidden": true,
+        "delta": -3.5,
+        "attack": true,
+        "phase": "100-299"
+      },
+      {
+        "ply": 236,
+        "our_type": "MINER",
+        "enemy_type": "MARSHAL",
+        "hidden": false,
+        "delta": -3.5,
+        "attack": true,
+        "phase": "100-299"
+      },
+      {
+        "ply": 238,
+        "our_type": "SCOUT",
+        "enemy_type": "CAPTAIN",
+        "hidden": true,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "100-299"
+      },
+      {
+        "ply": 288,
+        "our_type": "SCOUT",
+        "enemy_type": "MARSHAL",
+        "hidden": false,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "100-299"
+      },
+      {
+        "ply": 348,
+        "our_type": "SERGEANT",
+        "enemy_type": "GENERAL",
+        "hidden": false,
+        "delta": -2.5,
+        "attack": true,
+        "phase": "300-599"
+      },
+      {
+        "ply": 360,
+        "our_type": "SPY",
+        "enemy_type": "GENERAL",
+        "hidden": false,
+        "delta": -2.0,
+        "attack": true,
+        "phase": "300-599"
+      },
+      {
+        "ply": 370,
+        "our_type": "SCOUT",
+        "enemy_type": "BOMB",
+        "hidden": true,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "300-599"
+      },
+      {
+        "ply": 380,
+        "our_type": "SCOUT",
+        "enemy_type": "BOMB",
+        "hidden": false,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "300-599"
+      },
+      {
+        "ply": 796,
+        "our_type": "CAPTAIN",
+        "enemy_type": "GENERAL",
+        "hidden": false,
+        "delta": -4.5,
+        "attack": true,
+        "phase": ">=600"
+      }
+    ]
+  },
+  {
+    "outcome": 1,
+    "termination": "wipe_out",
+    "plies": 478,
+    "opp_events": [
+      {
+        "ply": 98,
+        "victim_type": "SERGEANT",
+        "attacker_type": "CAPTAIN",
+        "hidden": true,
+        "delta": -2.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 108,
+        "victim_type": "SCOUT",
+        "attacker_type": "GENERAL",
+        "hidden": true,
+        "delta": -1.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 118,
+        "victim_type": "LIEUTENANT",
+        "attacker_type": "CAPTAIN",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 122,
+        "victim_type": "SCOUT",
+        "attacker_type": "CAPTAIN",
+        "hidden": true,
+        "delta": -1.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 134,
+        "victim_type": "MAJOR",
+        "attacker_type": "GENERAL",
+        "hidden": true,
+        "delta": -5.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 152,
+        "victim_type": "SCOUT",
+        "attacker_type": "GENERAL",
+        "hidden": true,
+        "delta": -1.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 190,
+        "victim_type": "SERGEANT",
+        "attacker_type": "MARSHAL",
+        "hidden": false,
+        "delta": -2.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 206,
+        "victim_type": "MINER",
+        "attacker_type": "MARSHAL",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 222,
+        "victim_type": "SCOUT",
+        "attacker_type": "MARSHAL",
+        "hidden": false,
+        "delta": -1.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 244,
+        "victim_type": "MAJOR",
+        "attacker_type": "COLONEL",
+        "hidden": false,
+        "delta": -5.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 302,
+        "victim_type": "COLONEL",
+        "attacker_type": "MARSHAL",
+        "hidden": false,
+        "delta": -7.0,
+        "cause": "stationary_victim",
+        "phase": "300-599",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 306,
+        "victim_type": "MINER",
+        "attacker_type": "MARSHAL",
+        "hidden": false,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "300-599",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 326,
+        "victim_type": "CAPTAIN",
+        "attacker_type": "COLONEL",
+        "hidden": false,
+        "delta": -4.5,
+        "cause": "stationary_victim",
+        "phase": "300-599",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 364,
+        "victim_type": "SERGEANT",
+        "attacker_type": "COLONEL",
+        "hidden": false,
+        "delta": -2.5,
+        "cause": "stationary_victim",
+        "phase": "300-599",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 476,
+        "victim_type": "SCOUT",
+        "attacker_type": "COLONEL",
+        "hidden": true,
+        "delta": -1.5,
+        "cause": "stationary_victim",
+        "phase": "300-599",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      }
+    ],
+    "us_events": [
+      {
+        "ply": 11,
+        "our_type": "MINER",
+        "enemy_type": "13",
+        "hidden": true,
+        "delta": -3.5,
+        "attack": true,
+        "phase": "<100"
+      },
+      {
+        "ply": 17,
+        "our_type": "SCOUT",
+        "enemy_type": "13",
+        "hidden": true,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "<100"
+      }
+    ]
+  },
+  {
+    "outcome": -1,
+    "termination": "wipe_out",
+    "plies": 802,
+    "opp_events": [
+      {
+        "ply": 19,
+        "victim_type": "SCOUT",
+        "attacker_type": "LIEUTENANT",
+        "hidden": false,
+        "delta": -1.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 55,
+        "victim_type": "SCOUT",
+        "attacker_type": "LIEUTENANT",
+        "hidden": false,
+        "delta": -1.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 131,
+        "victim_type": "13",
+        "attacker_type": "LIEUTENANT",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 139,
+        "victim_type": "GENERAL",
+        "attacker_type": "LIEUTENANT",
+        "hidden": true,
+        "delta": -2.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": true
+      },
+      {
+        "ply": 141,
+        "victim_type": "SCOUT",
+        "attacker_type": "LIEUTENANT",
+        "hidden": false,
+        "delta": -1.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 173,
+        "victim_type": "MARSHAL",
+        "attacker_type": "GENERAL",
+        "hidden": true,
+        "delta": -7.0,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": true
+      },
+      {
+        "ply": 189,
+        "victim_type": "COLONEL",
+        "attacker_type": "GENERAL",
+        "hidden": false,
+        "delta": -7.0,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 197,
+        "victim_type": "SCOUT",
+        "attacker_type": "GENERAL",
+        "hidden": true,
+        "delta": -4.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 203,
+        "victim_type": "SCOUT",
+        "attacker_type": "GENERAL",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 251,
+        "victim_type": "SERGEANT",
+        "attacker_type": "CAPTAIN",
+        "hidden": false,
+        "delta": -2.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 329,
+        "victim_type": "13",
+        "attacker_type": "COLONEL",
+        "hidden": true,
+        "delta": -2.0,
+        "cause": "stationary_victim",
+        "phase": "300-599",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 331,
+        "victim_type": "13",
+        "attacker_type": "COLONEL",
+        "hidden": true,
+        "delta": -1.5,
+        "cause": "stationary_victim",
+        "phase": "300-599",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 339,
+        "victim_type": "13",
+        "attacker_type": "COLONEL",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "300-599",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 417,
+        "victim_type": "SCOUT",
+        "attacker_type": "COLONEL",
+        "hidden": false,
+        "delta": -1.5,
+        "cause": "stationary_victim",
+        "phase": "300-599",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 431,
+        "victim_type": "13",
+        "attacker_type": "COLONEL",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "300-599",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 787,
+        "victim_type": "SCOUT",
+        "attacker_type": "MINER",
+        "hidden": false,
+        "delta": -1.5,
+        "cause": "stationary_victim",
+        "phase": ">=600",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 797,
+        "victim_type": "13",
+        "attacker_type": "MINER",
+        "hidden": true,
+        "delta": -3.0,
+        "cause": "stationary_victim",
+        "phase": ">=600",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 799,
+        "victim_type": "MAJOR",
+        "attacker_type": "MINER",
+        "hidden": true,
+        "delta": -3.0,
+        "cause": "stationary_victim",
+        "phase": ">=600",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 801,
+        "victim_type": "13",
+        "attacker_type": "MINER",
+        "hidden": true,
+        "delta": -100.0,
+        "cause": "stationary_victim",
+        "phase": ">=600",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      }
+    ],
+    "us_events": [
+      {
+        "ply": 10,
+        "our_type": "CAPTAIN",
+        "enemy_type": "GENERAL",
+        "hidden": true,
+        "delta": -4.5,
+        "attack": true,
+        "phase": "<100"
+      },
+      {
+        "ply": 26,
+        "our_type": "MINER",
+        "enemy_type": "CAPTAIN",
+        "hidden": true,
+        "delta": -3.5,
+        "attack": true,
+        "phase": "<100"
+      },
+      {
+        "ply": 114,
+        "our_type": "MINER",
+        "enemy_type": "MAJOR",
+        "hidden": true,
+        "delta": -3.5,
+        "attack": true,
+        "phase": "100-299"
+      },
+      {
+        "ply": 232,
+        "our_type": "SCOUT",
+        "enemy_type": "BOMB",
+        "hidden": true,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "100-299"
+      },
+      {
+        "ply": 266,
+        "our_type": "MAJOR",
+        "enemy_type": "BOMB",
+        "hidden": true,
+        "delta": -5.5,
+        "attack": true,
+        "phase": "100-299"
+      },
+      {
+        "ply": 454,
+        "our_type": "MINER",
+        "enemy_type": "COLONEL",
+        "hidden": false,
+        "delta": -3.5,
+        "attack": true,
+        "phase": "300-599"
+      },
+      {
+        "ply": 788,
+        "our_type": "SCOUT",
+        "enemy_type": "CAPTAIN",
+        "hidden": true,
+        "delta": -1.5,
+        "attack": true,
+        "phase": ">=600"
+      }
+    ]
+  },
+  {
+    "outcome": -1,
+    "termination": "flag_capture",
+    "plies": 1147,
+    "opp_events": [
+      {
+        "ply": 32,
+        "victim_type": "SCOUT",
+        "attacker_type": "CAPTAIN",
+        "hidden": true,
+        "delta": -1.5,
+        "cause": "stationary_victim",
+        "phase": "<100",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 156,
+        "victim_type": "LIEUTENANT",
+        "attacker_type": "COLONEL",
+        "hidden": false,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "100-299",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 330,
+        "victim_type": "SERGEANT",
+        "attacker_type": "MAJOR",
+        "hidden": false,
+        "delta": -2.5,
+        "cause": "stationary_victim",
+        "phase": "300-599",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 426,
+        "victim_type": "CAPTAIN",
+        "attacker_type": "MAJOR",
+        "hidden": false,
+        "delta": -4.5,
+        "cause": "stationary_victim",
+        "phase": "300-599",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 530,
+        "victim_type": "SPY",
+        "attacker_type": "COLONEL",
+        "hidden": true,
+        "delta": -2.0,
+        "cause": "stationary_victim",
+        "phase": "300-599",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 548,
+        "victim_type": "MINER",
+        "attacker_type": "CAPTAIN",
+        "hidden": true,
+        "delta": -3.5,
+        "cause": "stationary_victim",
+        "phase": "300-599",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 596,
+        "victim_type": "SCOUT",
+        "attacker_type": "MAJOR",
+        "hidden": false,
+        "delta": -1.5,
+        "cause": "stationary_victim",
+        "phase": "300-599",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 624,
+        "victim_type": "COLONEL",
+        "attacker_type": "GENERAL",
+        "hidden": false,
+        "delta": -7.0,
+        "cause": "stationary_victim",
+        "phase": ">=600",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 644,
+        "victim_type": "SERGEANT",
+        "attacker_type": "CAPTAIN",
+        "hidden": true,
+        "delta": -2.5,
+        "cause": "stationary_victim",
+        "phase": ">=600",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 650,
+        "victim_type": "SERGEANT",
+        "attacker_type": "GENERAL",
+        "hidden": true,
+        "delta": -2.5,
+        "cause": "stationary_victim",
+        "phase": ">=600",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 686,
+        "victim_type": "SCOUT",
+        "attacker_type": "MAJOR",
+        "hidden": false,
+        "delta": -1.5,
+        "cause": "stationary_victim",
+        "phase": ">=600",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 696,
+        "victim_type": "COLONEL",
+        "attacker_type": "GENERAL",
+        "hidden": false,
+        "delta": -7.0,
+        "cause": "stationary_victim",
+        "phase": ">=600",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 844,
+        "victim_type": "MAJOR",
+        "attacker_type": "GENERAL",
+        "hidden": false,
+        "delta": -5.5,
+        "cause": "stationary_victim",
+        "phase": ">=600",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 1144,
+        "victim_type": "BOMB",
+        "attacker_type": "MINER",
+        "hidden": false,
+        "delta": -3.0,
+        "cause": "stationary_victim",
+        "phase": ">=600",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      },
+      {
+        "ply": 1146,
+        "victim_type": "FLAG",
+        "attacker_type": "MINER",
+        "hidden": true,
+        "delta": -100.0,
+        "cause": "stationary_victim",
+        "phase": ">=600",
+        "two_ply_net": null,
+        "victim_was_top2": false
+      }
+    ],
+    "us_events": [
+      {
+        "ply": 11,
+        "our_type": "MINER",
+        "enemy_type": "LIEUTENANT",
+        "hidden": true,
+        "delta": -3.5,
+        "attack": true,
+        "phase": "<100"
+      },
+      {
+        "ply": 91,
+        "our_type": "CAPTAIN",
+        "enemy_type": "SCOUT",
+        "hidden": true,
+        "delta": -4.5,
+        "attack": true,
+        "phase": "<100"
+      },
+      {
+        "ply": 115,
+        "our_type": "SCOUT",
+        "enemy_type": "SCOUT",
+        "hidden": true,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "100-299"
+      },
+      {
+        "ply": 123,
+        "our_type": "CAPTAIN",
+        "enemy_type": "SCOUT",
+        "hidden": true,
+        "delta": -4.5,
+        "attack": true,
+        "phase": "100-299"
+      },
+      {
+        "ply": 133,
+        "our_type": "MAJOR",
+        "enemy_type": "CAPTAIN",
+        "hidden": true,
+        "delta": -5.5,
+        "attack": true,
+        "phase": "100-299"
+      },
+      {
+        "ply": 135,
+        "our_type": "SCOUT",
+        "enemy_type": "GENERAL",
+        "hidden": false,
+        "delta": -1.5,
+        "attack": true,
+        "phase": "100-299"
+      },
+      {
+        "ply": 321,
+        "our_type": "CAPTAIN",
+        "enemy_type": "MAJOR",
+        "hidden": false,
+        "delta": -4.5,
+        "attack": true,
+        "phase": "300-599"
+      },
+      {
+        "ply": 533,
+        "our_type": "MINER",
+        "enemy_type": "COLONEL",
+        "hidden": false,
+        "delta": -3.5,
+        "attack": true,
+        "phase": "300-599"
+      },
+      {
+        "ply": 553,
+        "our_type": "MINER",
+        "enemy_type": "CAPTAIN",
+        "hidden": false,
+        "delta": -3.5,
+        "attack": true,
+        "phase": "300-599"
+      },
+      {
+        "ply": 711,
+        "our_type": "MINER",
+        "enemy_type": "COLONEL",
+        "hidden": false,
+        "delta": -3.5,
+        "attack": true,
+        "phase": ">=600"
+      },
+      {
+        "ply": 847,
+        "our_type": "SCOUT",
+        "enemy_type": "GENERAL",
+        "hidden": false,
+        "delta": -1.5,
+        "attack": true,
+        "phase": ">=600"
+      },
+      {
+        "ply": 849,
+        "our_type": "SCOUT",
+        "enemy_type": "GENERAL",
+        "hidden": false,
+        "delta": -1.5,
+        "attack": true,
+        "phase": ">=600"
+      }
+    ]
+  }
+]

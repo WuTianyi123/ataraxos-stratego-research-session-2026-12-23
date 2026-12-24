@@ -1,5 +1,7 @@
 # Phase 5–9 综合整理：从 value-head 蒸馏到 on-policy DAgger
 
+> **后续更正（2026-12-24，Phase 10–13）：** Phase 8 的 `target=BOMB` 统计因 `target_type=-1` 标签 bug 撤回；Phase 12 的 material “每次被吃价值”因 wipeout 终局旗清理污染而撤回。以 [`CORRECTIONS.md`](CORRECTIONS.md) 与 [`PHASE10_13_SYNTHESIS.md`](PHASE10_13_SYNTHESIS.md) 为准。
+
 **整理日期：** 2026-12-24（Asia/Shanghai）  
 **范围：** Phase 1–4 之后的继续研究；Phase 1–4 的报告与原始归档见 `report.md`、
 `report_phase2.md`、`report_phase3.md`、`report_phase4.md`。

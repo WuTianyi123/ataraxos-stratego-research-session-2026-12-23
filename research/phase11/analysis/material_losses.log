@@ -1,0 +1,78 @@
+games 20
+events by actor {'us': 127, 'opp': 278} net material delta {'us': -326.5, 'opp': -2108.5}
+events by actor/hidden {"('us', True)": 67, "('opp', False)": 100, "('opp', True)": 178, "('us', False)": 60}
+our piece types lost {'SCOUT': 107, '13': 66, 'COLONEL': 16, 'CAPTAIN': 35, 'SERGEANT': 33, 'MINER': 48, 'LIEUTENANT': 33, 'MAJOR': 26, 'BOMB': 22, 'SPY': 6, 'FLAG': 4, 'GENERAL': 7, 'MARSHAL': 2}
+enemy piece types in events {'SERGEANT': 8, 'GENERAL': 72, 'MARSHAL': 45, 'MAJOR': 73, 'COLONEL': 71, 'LIEUTENANT': 24, '13': 21, 'MINER': 36, 'CAPTAIN': 40, 'BOMB': 10, 'SPY': 1, 'SCOUT': 4}
+examples
+('p0000_A', 2, 'us', 'SCOUT', 'SERGEANT', True, -1.5)
+('p0000_A', 16, 'us', 'SCOUT', 'GENERAL', True, -1.5)
+('p0000_A', 19, 'opp', 'GENERAL', 'SCOUT', False, -1.5)
+('p0000_A', 31, 'opp', 'GENERAL', '13', True, -4.5)
+('p0000_A', 46, 'us', 'SCOUT', 'GENERAL', False, -1.5)
+('p0000_A', 67, 'opp', 'MARSHAL', 'COLONEL', False, -7.0)
+('p0000_A', 73, 'opp', 'GENERAL', '13', True, -5.5)
+('p0000_A', 160, 'us', 'SCOUT', 'MARSHAL', False, -1.5)
+('p0000_A', 182, 'us', 'CAPTAIN', 'MAJOR', True, -4.5)
+('p0000_A', 186, 'us', 'SERGEANT', 'COLONEL', True, -2.5)
+('p0000_A', 192, 'us', 'SCOUT', 'COLONEL', False, -1.5)
+('p0000_A', 353, 'opp', 'LIEUTENANT', 'MINER', True, -2.5)
+('p0000_A', 394, 'us', 'CAPTAIN', 'MAJOR', False, -4.5)
+('p0000_A', 733, 'opp', 'COLONEL', 'LIEUTENANT', False, -3.5)
+('p0000_A', 934, 'us', 'LIEUTENANT', 'MAJOR', True, -3.5)
+('p0000_A', 937, 'opp', 'COLONEL', 'MAJOR', True, -2.5)
+('p0000_A', 943, 'opp', 'COLONEL', '13', True, -2.0)
+('p0000_A', 945, 'opp', 'COLONEL', 'BOMB', True, -100.0)
+('p0000_B', 3, 'us', 'SCOUT', '13', True, -1.5)
+('p0000_B', 22, 'opp', 'MINER', 'SCOUT', False, -1.5)
+('p0000_B', 23, 'us', 'SCOUT', 'MINER', True, -1.5)
+('p0000_B', 40, 'opp', 'GENERAL', 'COLONEL', False, -7.0)
+('p0000_B', 44, 'opp', 'GENERAL', 'MAJOR', True, -5.5)
+('p0000_B', 91, 'us', 'LIEUTENANT', 'CAPTAIN', True, -3.5)
+('p0000_B', 106, 'opp', 'COLONEL', 'CAPTAIN', True, -4.5)
+('p0000_B', 107, 'us', 'SCOUT', 'COLONEL', False, -1.5)
+('p0000_B', 109, 'us', 'SCOUT', 'COLONEL', False, -1.5)
+('p0000_B', 111, 'us', 'SCOUT', 'COLONEL', True, -1.5)
+('p0000_B', 145, 'us', 'SERGEANT', '13', True, -2.5)
+('p0000_B', 151, 'us', 'SCOUT', 'LIEUTENANT', False, -1.5)
+[µstratego:1798102511.195|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 89526)
+[µstratego:1798102511.355|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798102511.449|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798102511.450|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798102517.487|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798102517.487|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798102523.353|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798102523.354|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798102524.736|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798102524.736|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798102526.149|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798102526.149|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798102526.603|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798102526.603|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798102527.289|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798102527.289|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798102529.933|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798102529.933|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798102530.680|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798102530.681|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798102533.326|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798102533.326|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798102533.717|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798102533.718|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798102535.794|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798102535.795|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798102540.774|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798102540.774|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798102543.006|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798102543.006|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798102543.480|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798102543.480|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798102546.412|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798102546.412|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798102549.364|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798102549.364|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798102552.662|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798102552.663|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798102554.547|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798102554.547|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798102557.692|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798102557.692|>INFO] [stratego_board.cu:550] ...done

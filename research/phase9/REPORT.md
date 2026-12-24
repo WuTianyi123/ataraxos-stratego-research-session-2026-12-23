@@ -1,5 +1,8 @@
 # Phase 9：On-policy Q / DAgger（ranking 模型自己的 occupancy）
 
+> **Correction (2026-12-24, Phase 10/13):** The `target_type=-1`→BOMB label bug invalidates the target=BOMB counts and hidden-BOMB conclusions in this report; the Phase 12 material-per-capture conclusion is also superseded by the wipeout terminal-flag-cleanup correction. See [`../CORRECTIONS.md`](../CORRECTIONS.md), [`../phase10/REPORT.md`](../phase10/REPORT.md), and [`../phase13/REPORT.md`](../phase13/REPORT.md). Historical text below is retained for audit.
+
+
 **日期：** 2026-12-24  
 **前作：** Phase 7（ranking distillation）、Phase 8（逐局失败复盘 + 官方通道尝试）  
 **目标：** 解释 Phase 7 ranking 模型在 holdout 的失败是否来自 occupancy shift；在

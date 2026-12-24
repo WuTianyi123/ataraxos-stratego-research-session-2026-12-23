@@ -1,0 +1,64 @@
+top2 loss events 20 both trade 17 only us 3
+by outcome/had_us/had_enemy {(-1, True, True): 12, (-1, False, False): 2, (1, False, True): 4, (-1, False, True): 1, (1, False, False): 1}
+('p0000_A', 74, 'trade_both', True, 'GENERAL', 'GENERAL', False, 2, 1, 2, 1)
+('p0000_B', 45, 'trade_both', True, 'GENERAL', 'GENERAL', False, 2, 1, 2, 1)
+('p0003_A', 338, 'trade_both', True, 'GENERAL', 'GENERAL', False, 2, 1, 2, 1)
+('p0003_A', 342, 'trade_both', True, 'MARSHAL', 'MARSHAL', False, 1, 0, 1, 0)
+('p0004_A', 145, 'only_us', False, 'MARSHAL', 'GENERAL', False, 2, 1, 2, 2)
+('p0004_A', 312, 'trade_both', True, 'MARSHAL', 'MARSHAL', False, 1, 0, 2, 1)
+('p0005_A', 162, 'trade_both', True, 'MARSHAL', 'MARSHAL', True, 2, 1, 2, 1)
+('p0005_A', 358, 'trade_both', True, 'GENERAL', 'GENERAL', False, 1, 0, 1, 0)
+('p0005_B', 156, 'only_us', False, 'MARSHAL', 'GENERAL', False, 2, 1, 2, 2)
+('p0005_B', 285, 'trade_both', True, 'MARSHAL', 'MARSHAL', False, 1, 0, 2, 1)
+('p0006_A', 220, 'trade_both', True, 'GENERAL', 'GENERAL', False, 2, 1, 2, 1)
+('p0007_A', 12, 'trade_both', True, 'GENERAL', 'GENERAL', True, 2, 1, 2, 1)
+('p0007_A', 330, 'trade_both', True, 'MARSHAL', 'MARSHAL', False, 1, 0, 1, 0)
+('p0007_B', 9, 'trade_both', True, 'GENERAL', '13', True, 2, 1, 2, 1)
+('p0007_B', 521, 'trade_both', True, 'MARSHAL', 'BOMB', True, 1, 0, 1, 0)
+('p0008_A', 152, 'only_us', True, 'GENERAL', 'BOMB', True, 2, 1, 2, 2)
+('p0008_A', 364, 'trade_both', True, 'MARSHAL', 'MARSHAL', False, 1, 0, 2, 1)
+('p0009_A', 216, 'trade_both', True, 'MARSHAL', 'MARSHAL', True, 2, 1, 2, 1)
+('p0009_A', 786, 'trade_both', True, 'GENERAL', 'GENERAL', False, 1, 0, 1, 0)
+('p0009_B', 641, 'trade_both', True, 'MARSHAL', 'MINER', True, 2, 1, 2, 1)
+[µstratego:1798102424.531|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 89526)
+[µstratego:1798102424.692|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798102424.797|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798102424.797|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798102429.055|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798102429.056|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798102433.075|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798102433.075|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798102434.167|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798102434.167|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798102435.467|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798102435.468|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798102435.964|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798102435.964|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798102436.723|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798102436.723|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798102439.617|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798102439.617|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798102440.425|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798102440.425|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798102443.283|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798102443.283|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798102443.708|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798102443.708|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798102445.955|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798102445.955|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798102451.430|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798102451.430|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798102453.889|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798102453.890|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798102454.410|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798102454.411|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798102457.620|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798102457.620|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798102460.841|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798102460.841|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798102464.470|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798102464.470|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798102466.539|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798102466.540|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798102470.005|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798102470.005|>INFO] [stratego_board.cu:550] ...done

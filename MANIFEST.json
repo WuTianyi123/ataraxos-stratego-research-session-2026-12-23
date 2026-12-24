@@ -1,24 +1,34 @@
 {
   "schema": "ataraxos-stratego-research-repo-v2",
-  "created_at": "2026-12-24T02:37:09.054373+00:00",
+  "created_at": "2026-12-24T11:48:33.632042+00:00",
   "package_root": "ataraxos-stratego-research-session-2026-12-23",
-  "file_count": 650,
-  "total_bytes": 168471082,
+  "file_count": 732,
+  "total_bytes": 186618544,
   "files": [
     {
       "path": "README.md",
-      "size": 10787,
-      "sha256": "bc98e1fa6b4c0f1f08bc9d915bdad81b2a4016f3a427526d832b62ec8e71850f"
+      "size": 13626,
+      "sha256": "debc2c3e0822463d7ec70c9e71fbc205901d9a2bdda9fd6c1dad8b6a53c8a880"
+    },
+    {
+      "path": "research/CORRECTIONS.md",
+      "size": 4469,
+      "sha256": "0b95243d34e90d9e8791b0fbca1affa3830d04590b0d34702e03a6876f66e838"
+    },
+    {
+      "path": "research/PHASE10_13_SYNTHESIS.md",
+      "size": 2763,
+      "sha256": "d897794fdbdde206f061066d1e3e562326e19ce4181933fd883fccdd42ce1802"
     },
     {
       "path": "research/PHASE5_9_SYNTHESIS.md",
-      "size": 11184,
-      "sha256": "de04b90307b1f4ed919174643bb6aa6f94feae57029294bdf658b07698e1237f"
+      "size": 11509,
+      "sha256": "b800fc597955a33207650e80124ec413e972f3b0ea17fc0ae015598859f680ea"
     },
     {
       "path": "research/README.md",
-      "size": 4395,
-      "sha256": "e47d775067eec72b252ae962b6d83e641c23a4a4792283103fe3224e98079348"
+      "size": 6192,
+      "sha256": "5fae5481439dc38fcb71532a8da6c84c98deaeb6c424bc5d61c8de876210726e"
     },
     {
       "path": "research/env/engine_build.md",
@@ -336,6 +346,146 @@
       "sha256": "3f0cc8c5e70feb68a39d4b81e2e6a2460bcb0a3e91e5d921088591775ec35c91"
     },
     {
+      "path": "research/experiments/new/duel_traj_onpolicy_finetune.jsonl",
+      "size": 10120167,
+      "sha256": "79377d2414cd6707d3cc97e02584277e8111f993517f2bfe33968dbf57e786d1"
+    },
+    {
+      "path": "research/experiments/new/rule_search_s1d05_dev.jsonl",
+      "size": 45987,
+      "sha256": "8d525cb7abc7f283a75eafbf7f97a5d75548dc584504cbf44db8486051b5c07e"
+    },
+    {
+      "path": "research/experiments/new/rule_v1_dev_safety1def05.jsonl",
+      "size": 58529,
+      "sha256": "b6517ed3e5afd021b78a710d38a09a0ad6a5ffc4b90ed3aa22a7084a836a6d28"
+    },
+    {
+      "path": "research/experiments/new/rule_v1_dev_safety2.jsonl",
+      "size": 51405,
+      "sha256": "35d63611dcef93c8827437605ac53d610e7278162deb83723fc860e705535192"
+    },
+    {
+      "path": "research/experiments/new/rule_v1_dev_safety3.jsonl",
+      "size": 48617,
+      "sha256": "ea8592b04de3c52491cc72b3e54a44a0a0eaec337be7f76ab2a737989fa208b4"
+    },
+    {
+      "path": "research/experiments/new/rule_v4_dev_base.jsonl",
+      "size": 50429,
+      "sha256": "4128eefd9deaea47f7265d071089c924cb4c961e47bdc50345aaa2b813d6bee1"
+    },
+    {
+      "path": "research/experiments/new/rule_v4_dev_t2d025.jsonl",
+      "size": 48318,
+      "sha256": "be2c6453b31761ba93b24b24dfc559b37b0ea1c80521cbdcb33eb0838f3e51f4"
+    },
+    {
+      "path": "research/experiments/new/rule_v4_dev_t2d1.jsonl",
+      "size": 46971,
+      "sha256": "12c8508d99b3af9b8c49a43c0114b41a9088d61e93dff2bf5c21b18999894929"
+    },
+    {
+      "path": "research/experiments/new/rule_v5_dev_ace05.jsonl",
+      "size": 58049,
+      "sha256": "fbf186a42e2a91955b3e550ff4bf3448308529563240d79d4d2282233d0804d1"
+    },
+    {
+      "path": "research/experiments/new/rule_v5_dev_ace_tie05.jsonl",
+      "size": 54490,
+      "sha256": "6cefa0f86b9160487e20bb79b132b92e05238a939330cb585c57c5ae710bb8b9"
+    },
+    {
+      "path": "research/experiments/new/rule_v5_dev_base.jsonl",
+      "size": 58205,
+      "sha256": "0cf31213c1fb49892ee736a2e7d16f4d493e65231264d8b08fb87c102e341b5d"
+    },
+    {
+      "path": "research/experiments/new/rule_v5_dev_def1.jsonl",
+      "size": 59352,
+      "sha256": "6fbe31a7872d4eea76aa51f26bed7750e10d5b4d5b74ca051e434c7d15ce6b2c"
+    },
+    {
+      "path": "research/experiments/new/rule_v5_dev_t2d025.jsonl",
+      "size": 54533,
+      "sha256": "53aac9a19225530859ef13d9e6ecbfa99e39ee5b7e86f2b1d9b82af7a7b0c32f"
+    },
+    {
+      "path": "research/experiments/new/rule_v5_dev_t2d05.jsonl",
+      "size": 54618,
+      "sha256": "40d6741bf5f24a9ead89514435f96b940b6c10209fcf5873f24bea2948a5f037"
+    },
+    {
+      "path": "research/experiments/new/rule_v5_dev_t2d1.jsonl",
+      "size": 54483,
+      "sha256": "01e25d043dd4a787c67463337cc1fee8b16f81e07a5271c5abf1bab2283a74b4"
+    },
+    {
+      "path": "research/experiments/new/rule_v5_dev_tie05.jsonl",
+      "size": 53788,
+      "sha256": "59ec201796e4ae9e061210944bf634b088c84f3ee26ddb89df79886f4a171e85"
+    },
+    {
+      "path": "research/experiments/new/rule_v5_vs_openbook_acetie05.jsonl",
+      "size": 30330,
+      "sha256": "aaf3d1bd7bec1a147ccd56b6f4963a0435255f76ffbd6ffcd688de8a9edebbf1"
+    },
+    {
+      "path": "research/experiments/new/rule_v5_vs_openbook_base.jsonl",
+      "size": 29936,
+      "sha256": "3ab57abb339a2c1af409fc72a76d057d9a9689444219f44aa97ec153cee6479e"
+    },
+    {
+      "path": "research/experiments/new/rule_v5_vs_openbook_t2d05.jsonl",
+      "size": 29973,
+      "sha256": "343c304ee29aae653c9fe3a81cf7392ead57fb921fed1d40593d2649804a40ca"
+    },
+    {
+      "path": "research/experiments/new/rule_v6_dev_base.jsonl",
+      "size": 58195,
+      "sha256": "2608c51dc0b013b6d1c6362a016f6a49bb596b0bd7028287ad8c1b720ea7a3d8"
+    },
+    {
+      "path": "research/experiments/new/rule_v6_dev_res05.jsonl",
+      "size": 51019,
+      "sha256": "26ac147623418e1098250e173d0a94d3d507bfb23df0a0982e685966fbba8a3c"
+    },
+    {
+      "path": "research/experiments/new/rule_v6_dev_res1.jsonl",
+      "size": 51857,
+      "sha256": "820eb15961b318a02be77f16f724380dc7f009ed4da51061cb8644c2fae1fb84"
+    },
+    {
+      "path": "research/experiments/new/rule_v6_dev_res2.jsonl",
+      "size": 50271,
+      "sha256": "efdefed6c2b2682d9cb9710146cdbc917b1cdfdcbe0beb8a7a2defe03107d4dc"
+    },
+    {
+      "path": "research/experiments/new/rule_v7_dev_adv2.jsonl",
+      "size": 54731,
+      "sha256": "ddc08c1719c4906b8d6e55a120b70330c697e4a331b6841c27491c107960fd5b"
+    },
+    {
+      "path": "research/experiments/new/rule_v7_dev_adv4.jsonl",
+      "size": 56510,
+      "sha256": "c9a12bfd0c203ec41167f45fcad0a7764f2214649a60b7a68146e2c24ac49f20"
+    },
+    {
+      "path": "research/experiments/new/rule_v7_dev_base.jsonl",
+      "size": 58192,
+      "sha256": "e39e9b09ccb378a3ce66fda30d3bf36566d57ce72f3ca77684219173d2302e3e"
+    },
+    {
+      "path": "research/experiments/new/rule_v7_dev_flag1.jsonl",
+      "size": 58227,
+      "sha256": "845ca59ce10548084720bcdedfef650e7668ab48fc22aa2fb007b3b1362b6ea7"
+    },
+    {
+      "path": "research/experiments/new/traj_holdout_onpolicy_finetune.jsonl",
+      "size": 5964353,
+      "sha256": "1923d6214594bceb8b7f2b2ef9006e4a9c05bf014a96c9bf876a355f80b77758"
+    },
+    {
       "path": "research/experiments/results/dev/dev2_llm_generic_vs_ataraxos.jsonl",
       "size": 16799,
       "sha256": "8f6c73fa7f9e4811a4ad532b55490a364264718a21a31d28c813fe8664e65745"
@@ -534,6 +684,206 @@
       "path": "research/figures/paired_improvements.png",
       "size": 58305,
       "sha256": "31ee5c58f2554d8ccc610b79bf454ac62d336f4af8c3ce049a0883f835d7ba96"
+    },
+    {
+      "path": "research/phase10/REPORT.md",
+      "size": 9821,
+      "sha256": "808ebaacf0182fb13cf43e59ae01316e96bf474d191e503cd020a2d0e1fe34d2"
+    },
+    {
+      "path": "research/phase10/analysis/duel_onpolicy.log",
+      "size": 12001,
+      "sha256": "3083a186b92c2fff4b49d3db447ee2686531d5fcb38251ff020a09c1063b5b35"
+    },
+    {
+      "path": "research/phase10/analysis/duel_onpolicy_summary.json",
+      "size": 67167,
+      "sha256": "d307d560449d396b0da5975abf2710647a9556b290f96feb8c6ce7e062f17475"
+    },
+    {
+      "path": "research/phase10/analysis/losses_onpolicy.log",
+      "size": 3313,
+      "sha256": "348bc62a2d159b804c8261a92d70a41a8d94420faaf79677c89287fe51daf7ce"
+    },
+    {
+      "path": "research/phase10/analysis/losses_onpolicy_loss_table.md",
+      "size": 7414,
+      "sha256": "cdcb062128274e40468fb75b859fdaa6d6c24449a25da2571f682f54a3af7b48"
+    },
+    {
+      "path": "research/phase10/analysis/losses_onpolicy_per_game.json",
+      "size": 74793,
+      "sha256": "2283b52d5e7ae9a664c1589b782f03ec6a830b28cb5c73dba33d631a52efdee2"
+    },
+    {
+      "path": "research/phase10/analysis/losses_onpolicy_summary.json",
+      "size": 19297,
+      "sha256": "9d6204bee7af187150918bb2c832a73104d18f7abf98135717ac1e8677ad1534"
+    },
+    {
+      "path": "research/phase10/analyze_duel.py",
+      "size": 4968,
+      "sha256": "aa04ddbaefd034068fea17a22dcd13ea30c325302167de63ff72f814af163a2e"
+    },
+    {
+      "path": "research/phase10/analyze_losses_onpolicy.py",
+      "size": 11779,
+      "sha256": "159d9fd936925f3e2be7b62e7629b240459a6b98d0234d972943c4ad6d92b524"
+    },
+    {
+      "path": "research/phase11/DEEP_ANALYSIS.md",
+      "size": 9137,
+      "sha256": "94c81896ab0be19a326ea008e47b897a0fa1ef0b65103a5330a3e6203ab9f2f6"
+    },
+    {
+      "path": "research/phase11/REPORT.md",
+      "size": 5892,
+      "sha256": "9011f8c75f623bab6d53edfa3ffe5665043451d449b6bbc70ca1e916f352abc8"
+    },
+    {
+      "path": "research/phase11/analysis/material_losses.log",
+      "size": 6040,
+      "sha256": "8b25bf47b22fe8645c118516b6c452248a8addf2179f49ea27e1235b14e8a2fd"
+    },
+    {
+      "path": "research/phase11/analysis/material_total_check.log",
+      "size": 3861,
+      "sha256": "69188f5b7d77dd0821c31dade4879001bf2e097263fe66e2e935203af882b89a"
+    },
+    {
+      "path": "research/phase11/analysis/rule_effects.json",
+      "size": 3992,
+      "sha256": "c6df5137fbd4026ffe23d785d24a4556936a048acdef2a641c56aa00a8724bf9"
+    },
+    {
+      "path": "research/phase11/analysis/rule_effects.log",
+      "size": 23710,
+      "sha256": "f9b661af180dff1e0bb02a5d24eec95de48eaa7943e91170a77e9c0d0df771c2"
+    },
+    {
+      "path": "research/phase11/analysis/rule_effects2.log",
+      "size": 35523,
+      "sha256": "deff529c7a00fa59a3d3fc1edb7d6b4c45fb6c00ab7ef24427c655e77cc2239d"
+    },
+    {
+      "path": "research/phase11/analysis/top2_loss_causes.log",
+      "size": 7856,
+      "sha256": "f5465fce89931f4e6184dd0e5a39bb6b91594dc322b2271c24ca0d266e6292f1"
+    },
+    {
+      "path": "research/phase11/analysis/top2_loss_details.log",
+      "size": 7745,
+      "sha256": "a59777b60035d9d633db5cd42c5d62019c73a2d1d03d395df295bd5ff1806d5c"
+    },
+    {
+      "path": "research/phase11/analysis/top2_trades.log",
+      "size": 5474,
+      "sha256": "9a0b8699842a2cbf9b0584240e24c3e739f523a35cc8969ffeae6fad475a60bb"
+    },
+    {
+      "path": "research/phase11/analyze_rule_runs.py",
+      "size": 4004,
+      "sha256": "dc35f6e6616cb1ed314621031ae49d4bcd29b92260863ad1e5a3f148186d0f71"
+    },
+    {
+      "path": "research/phase12/REPORT.md",
+      "size": 9347,
+      "sha256": "a313272df3149c7ec5d25a00aab139120b7ad86de6714cb0ec8c02c5e6db65f4"
+    },
+    {
+      "path": "research/phase12/analysis/clean_leads.log",
+      "size": 28672,
+      "sha256": "a2f0e7964e3d22fd12a95ac3a109d3110eb1196f6a37887e6edc805aebaff203"
+    },
+    {
+      "path": "research/phase12/analysis/clean_material.log",
+      "size": 54840,
+      "sha256": "3be3cf6f1854920376f3d5ba00f90eccdfdfc7e475af77ca940cac723b866cfd"
+    },
+    {
+      "path": "research/phase12/analysis/etiology_compare.log",
+      "size": 28017,
+      "sha256": "a4aecf59973ec8996dde185a2c45f894e0a80a1c24eac9b59a36488f549496e0"
+    },
+    {
+      "path": "research/phase12/analysis/flag100_debug.log",
+      "size": 1131,
+      "sha256": "ffbfd8e300773bca5909c442c6290a4045177515190c343b9a823e1dc5fac49e"
+    },
+    {
+      "path": "research/phase12/analysis/flag_captures.log",
+      "size": 8816,
+      "sha256": "96c4c48a331995cace583d489248ae34446ad83b1de256041ced2a5f55220a7d"
+    },
+    {
+      "path": "research/phase12/analysis/lead_losses.log",
+      "size": 32709,
+      "sha256": "474daa36e91235d3ee075f49228738c9054dbfa9f032cf1347e8ee979be7191e"
+    },
+    {
+      "path": "research/phase12/analysis/loss_etiology.json",
+      "size": 104961,
+      "sha256": "1924ad901e3e9140fcb83d669f24b11895e12a7b16e99b7eaade8475536eff12"
+    },
+    {
+      "path": "research/phase12/analysis/loss_etiology.log",
+      "size": 7421,
+      "sha256": "be03f32e3476fc03eb1b3b937ba7d4dc9bdfde2c34216d5ee6b23a899bb73b28"
+    },
+    {
+      "path": "research/phase12/analysis/material_trajectory.log",
+      "size": 39289,
+      "sha256": "dc5cbaed55efa70520cb51fc148ba20b7b9e621ff10a685022bca793cc5935f9"
+    },
+    {
+      "path": "research/phase12/analysis/rule_clean_leads.log",
+      "size": 4539,
+      "sha256": "f8d5c13162ec564031ada0ca804fe35471f5e92db36e917a1c7d63ce8b47c27c"
+    },
+    {
+      "path": "research/phase12/analyze_clean_leads.py",
+      "size": 948,
+      "sha256": "f727adc95db69aafef35ad29ae6c4605198c2e00864f51c2c58aea5bdd17affb"
+    },
+    {
+      "path": "research/phase12/analyze_clean_material.py",
+      "size": 4254,
+      "sha256": "4eee64f49290cb24cc35343e948310bdcb115e4181062d81a4df058d89f7ad4b"
+    },
+    {
+      "path": "research/phase12/analyze_etiology_comp.py",
+      "size": 1859,
+      "sha256": "5f8984753a6173c1f8c6886bb8901aba8226dd2ae321f69850a686eb1ec74245"
+    },
+    {
+      "path": "research/phase12/analyze_flag_captures.py",
+      "size": 2933,
+      "sha256": "b95a5d1ce9f17abe27d1576cd11a7ce04b5b86368e215c1d3c0bfd548a80f9aa"
+    },
+    {
+      "path": "research/phase12/analyze_lead_losses.py",
+      "size": 3599,
+      "sha256": "127107cfb184a8ab6b7361c729a7e51b60eab7289fa0c2fb842c720b1986ac16"
+    },
+    {
+      "path": "research/phase12/analyze_loss_etiology.py",
+      "size": 5501,
+      "sha256": "9a9f80e76a64629e7368f2de332d8ebac6097355677e5afbf28211a826f572d2"
+    },
+    {
+      "path": "research/phase12/analyze_material_trajectory.py",
+      "size": 2716,
+      "sha256": "e4b3583ad483d835255fdc858d7b5283e75dd1c068523d982845a3bfa03fbdc6"
+    },
+    {
+      "path": "research/phase12/analyze_rule_lead_losses.py",
+      "size": 1994,
+      "sha256": "44916e9feab6a017d969c608ae6a365a4c5c73089e8be4cf0004029ac457fb82"
+    },
+    {
+      "path": "research/phase13/REPORT.md",
+      "size": 6607,
+      "sha256": "8131365f121beae266904e3106088c21bbb40f77e89d53ed266be2965fbc1629"
     },
     {
       "path": "research/phase2/analysis/case_studies.json",
@@ -1346,6 +1696,11 @@
       "sha256": "ca850ef7da4ac3718c59c2b6ddd348becfaf30eacf01f666a3ae8f3eaaf29833"
     },
     {
+      "path": "research/phase3/final2_metrics.log",
+      "size": 61135,
+      "sha256": "88e4b188736215f1a27f7b03591013a19878c772041b155ddcbc3c2b208d9e87"
+    },
+    {
       "path": "research/phase3/final2_metrics/games.json",
       "size": 100643,
       "sha256": "0ca8109981cf29d9ba788c2cbba2a35877b7274f92462bf8e137b1c3014d2805"
@@ -1354,11 +1709,6 @@
       "path": "research/phase3/final2_metrics/summary.json",
       "size": 2522,
       "sha256": "9ef06a21915da17ea7a14d7df7fafd2b16640a8190901af2f8811538e71a7c6a"
-    },
-    {
-      "path": "research/phase3/final2_metrics.log",
-      "size": 61135,
-      "sha256": "88e4b188736215f1a27f7b03591013a19878c772041b155ddcbc3c2b208d9e87"
     },
     {
       "path": "research/phase3/final2_replay_metrics.py",
@@ -2238,32 +2588,32 @@
     {
       "path": "research/phase8/CHECKSUMS.txt",
       "size": 4033,
-      "sha256": "8d93495b866706329a209f37c3093a97d013895affff485cd1b7afd8c3a05311"
+      "sha256": "83a3ae009ac7d762bbacc2a56c35207e85cc5f539661d1473a01f1b6693a4c4c"
     },
     {
       "path": "research/phase8/LOSS_ANALYSIS.md",
-      "size": 15885,
-      "sha256": "96f5667bb194543af303d0c746b90fadaa6fa8a5c1e70b2c1c6dd42e20371dd1"
+      "size": 16352,
+      "sha256": "dcf8407a88ef17937d0e2b2864226ab152af4d3df114e21586d1cc2685381c80"
     },
     {
       "path": "research/phase8/MANIFEST.json",
-      "size": 6945,
-      "sha256": "54da87d122bdbf62117aa7e8ed544805cfcec7f2cf4c847c94e7f190f831087c"
+      "size": 6947,
+      "sha256": "0f03116b53e9015f0c21aed981fdde9a53da79f872cf0e25cfc12331ccf2a137"
     },
     {
       "path": "research/phase8/README.md",
-      "size": 2530,
-      "sha256": "9e76876549cd6889c49af8bfbbac838c4bb57faea0f6a831a1602df4fbb91feb"
+      "size": 2997,
+      "sha256": "2dd74d705929473d418d4d2f3fd349bd548acc053dc14084e4047ad536cfcb95"
     },
     {
       "path": "research/phase8/REPORT.md",
-      "size": 9601,
-      "sha256": "f22ea5d61ce3859b6a4be1dcefe49eab839dccda2a31aa66947d4a0f6fc9f814"
+      "size": 10068,
+      "sha256": "16fb37211f2d114dec2f2c1c2020166d4bbee5501c18bfe5532eeb6b39d12bf3"
     },
     {
       "path": "research/phase8/SUMMARY_FOR_FEISHU.md",
-      "size": 3097,
-      "sha256": "e117ff6b1f80ccdc9e2ec5c2c3a945b7c63f457a3181f81eaa10bfe2a12b5b70"
+      "size": 3564,
+      "sha256": "2588601b33ac231519bfb4d50111adcc28853046a1784714c284c5fefdc7054d"
     },
     {
       "path": "research/phase8/analysis/loss_timeline.json",
@@ -2453,27 +2803,27 @@
     {
       "path": "research/phase9/CHECKSUMS.txt",
       "size": 2826,
-      "sha256": "210699d4c81d1faf8f8e3e2eb84cbf0772e15881700d77867da02e0602d21a39"
+      "sha256": "35a3b19a1d465b3531feab218f77d2b34d6835ec4a627aa92813b188e6a4ef60"
     },
     {
       "path": "research/phase9/MANIFEST.json",
-      "size": 4939,
-      "sha256": "88d841cb3b56311c3b1a30cc5f33523f3e44458526874d2fc6a443d69f120781"
+      "size": 4940,
+      "sha256": "d8aa04e82dd577c16379061e2712ce7f01acba384e1ee45ea3b2872ccb0a5114"
     },
     {
       "path": "research/phase9/README.md",
-      "size": 2179,
-      "sha256": "769c18bf45a1a15f3a9cdff3b5481982fba70c129e646a5c7752e5fe97df7c12"
+      "size": 2646,
+      "sha256": "d6784573e264f7f4fca65f440e94fd888d01508229f3c1ba3a1d5fac69b385fe"
     },
     {
       "path": "research/phase9/REPORT.md",
-      "size": 9134,
-      "sha256": "9283c94c23c3379845ec90ce71aa4154834982074dfe53efbc61c69caa9eab83"
+      "size": 9601,
+      "sha256": "063914f9b28ad5c7c13953aa3acd583e28a334f7fd3e5e8f410891f1d8863e0f"
     },
     {
       "path": "research/phase9/SUMMARY_FOR_FEISHU.md",
-      "size": 3055,
-      "sha256": "129a9a49507071334d5907f2a9c805dc8b96fd962593fe67adf1e72d186361ab"
+      "size": 3522,
+      "sha256": "fbf4ddf40dd4dc4ab3efbdc3071463399c2437d351e7745b6741bde3544b66cf"
     },
     {
       "path": "research/phase9/analysis/online_onpolicy.log",
@@ -2916,6 +3266,46 @@
       "sha256": "b92a70774f908cbc3d6571d6a311dd78b684a8c88b7a3de98efb36c452e3c093"
     },
     {
+      "path": "research/scripts_new/duel_value_trajectory.py",
+      "size": 5345,
+      "sha256": "071fe9713f3895ef710c47f18d7b77c92c6d4b1ff6f42e9c57b4f4f82611fa56"
+    },
+    {
+      "path": "research/scripts_new/run_rule_search.py",
+      "size": 1503,
+      "sha256": "dbd589a72c03948154a36913bdfd2710927d524f8a8e50ee03c8815b6d4cdc1e"
+    },
+    {
+      "path": "research/scripts_new/run_rule_v1.py",
+      "size": 1226,
+      "sha256": "551c8bb60fc1828b4f95366703df818bf696428b9707396ec00e58c02f93fba6"
+    },
+    {
+      "path": "research/scripts_new/run_rule_v4.py",
+      "size": 2489,
+      "sha256": "c8699e0f7cb823c8aee9ce8b60b05e0af67dc2a23e6fa700473c0d780e872fab"
+    },
+    {
+      "path": "research/scripts_new/run_rule_v5.py",
+      "size": 1853,
+      "sha256": "54ed0eb67c9c77ffe24ddc350e78ad340d7e494e69a9a823c4475ce6a131d1ae"
+    },
+    {
+      "path": "research/scripts_new/run_rule_v6.py",
+      "size": 1479,
+      "sha256": "b11f96c02b02351cf6fe5b4ce162407abfbdef4fd1c4f0e5db4d0e02f54e0d4a"
+    },
+    {
+      "path": "research/scripts_new/run_rule_v7.py",
+      "size": 1583,
+      "sha256": "ab9ad0e20ee58d43bf7c8b4a45ebc314b8eb5cab02f0c6cb37f0f3b8da135bb5"
+    },
+    {
+      "path": "research/scripts_new/value_trajectory.py",
+      "size": 6832,
+      "sha256": "f1346a06c01ca8ca381e2c433c4c6f1375c3abf13e2c959f35fda475eab2fca9"
+    },
+    {
       "path": "research/study/AUDIT.md",
       "size": 32421,
       "sha256": "93e0fe5ab9b4793c38a3cff73d5b729e156bef7a5119c21947546bbb5abfe32f"
@@ -2954,6 +3344,26 @@
       "path": "research/study/agents/heuristic_v3.py",
       "size": 11223,
       "sha256": "42e086769748c1b01a9b6cfb1550690fffb694a1da3b6fbf1bc73ba0b67e0a20"
+    },
+    {
+      "path": "research/study/agents/heuristic_v4.py",
+      "size": 7636,
+      "sha256": "cbff0efb2213a8c4746b6a8e813da8022594afe77cd8f3aa572ca7302d2d5868"
+    },
+    {
+      "path": "research/study/agents/heuristic_v5.py",
+      "size": 6573,
+      "sha256": "fb51d00ab74b9d5cbe3d567fbf7a926cb5b73ddfd48bc30b6cee15f2bb827a46"
+    },
+    {
+      "path": "research/study/agents/heuristic_v6.py",
+      "size": 4733,
+      "sha256": "fb45790681b3ac97f65e3f435acd9db29ddf597b6bf29b87455cbadea7379125"
+    },
+    {
+      "path": "research/study/agents/heuristic_v7.py",
+      "size": 5270,
+      "sha256": "2592876a1c6a55a2459928e9daec392425b2afbdd38d772ad3e40bb81de209b2"
     },
     {
       "path": "research/study/agents/oracle.py",
@@ -3255,47 +3665,5 @@
       "size": 4525933,
       "sha256": "4144a3e30ae610dd5ba5670c0cfcda59464d4d6d83c357c542b41e0598d700b1"
     }
-  ],
-  "snapshot": {
-    "main_events": 5148,
-    "main_first_event_time": "2026-12-23T07:04:57.194Z",
-    "main_last_event_time": "2026-12-23T11:41:50.860Z",
-    "subagent_sessions": 8,
-    "subagent_events": 12622,
-    "turns": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6
-    ]
-  },
-  "main_session_id": "session-b2aeab7a-67f0-454c-badb-8143a3562ee3",
-  "original_archive": {
-    "path": "ataraxos_research_session_2026-12-23.zip",
-    "schema": "ataraxos-research-session-archive-v1",
-    "file_count": 436,
-    "note": "Frozen 2026-12-23 archive; preserved inside the repo but excluded from this manifest/checksum set."
-  },
-  "phase5_9": {
-    "added": "2026-12-24",
-    "synthesis": "research/PHASE5_9_SYNTHESIS.md",
-    "phase_dirs": [
-      "research/phase5",
-      "research/phase6",
-      "research/phase7",
-      "research/phase8",
-      "research/phase9"
-    ],
-    "phase_files": 213,
-    "raw_session_events_added": false,
-    "note": "Phase 5-9 are research reports/code/data/model artifacts; original raw session events cover Phase 1-4 only."
-  },
-  "notes": [
-    "Current repository includes Phase 1-4 archive and Phase 5-9 research deliverables.",
-    "research/ + session/ + README.md are covered by files[]; MANIFEST.json, SHA256SUMS.txt, .gitattributes, .git and the frozen archive zip are excluded.",
-    "Phase 5-9 teacher labels use the public Ataraxos value head (model access); deployed programs do not load the value head.",
-    "Phase 5-9 main holdouts are 30 pairs/60 games; several key differences are not statistically significant."
   ]
 }

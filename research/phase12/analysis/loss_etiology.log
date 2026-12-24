@@ -1,0 +1,84 @@
+
+### all
+games 20 outcomes Counter({-1: 15, 1: 5}) terminations Counter({'wipe_out': 16, 'flag_capture': 4})
+win_terminations {'wipe_out': 5} loss_terminations {'wipe_out': 11, 'flag_capture': 4}
+opponent one-sided material-loss events 278 gross -2108.5
+  cause Counter({'stationary_victim': 275, 'recapture_after_our_won_attack': 2, 'opponent_after_our_lost_attack': 1})
+  phase Counter({'100-299': 123, '<100': 59, '>=600': 49, '300-599': 47})
+  victim_type Counter({'13': 66, 'SCOUT': 41, 'MINER': 30, 'CAPTAIN': 23, 'LIEUTENANT': 22, 'MAJOR': 22, 'BOMB': 22, 'SERGEANT': 21, 'COLONEL': 15, 'GENERAL': 6, 'SPY': 4, 'FLAG': 4, 'MARSHAL': 2})
+  attacker_type Counter({'GENERAL': 59, 'COLONEL': 59, 'MAJOR': 47, 'MINER': 34, 'MARSHAL': 30, 'CAPTAIN': 29, 'LIEUTENANT': 14, 'SERGEANT': 6})
+  hidden Counter({True: 178, False: 100})
+  two-ply net mean on those 0.33 n 3 negative 1
+our attack one-sided loss events 127 gross -326.5
+  phase Counter({'100-299': 52, '<100': 43, '300-599': 22, '>=600': 10}) hidden Counter({True: 67, False: 60})
+  our_type Counter({'SCOUT': 66, 'MINER': 18, 'CAPTAIN': 12, 'SERGEANT': 12, 'LIEUTENANT': 11, 'MAJOR': 4, 'SPY': 2, 'COLONEL': 1, 'GENERAL': 1}) enemy_type Counter({'MAJOR': 26, '13': 21, 'MARSHAL': 15, 'GENERAL': 13, 'COLONEL': 12, 'CAPTAIN': 11, 'LIEUTENANT': 10, 'BOMB': 10, 'SCOUT': 4, 'SERGEANT': 2, 'MINER': 2, 'SPY': 1})
+
+### wins
+games 5 outcomes Counter({1: 5}) terminations Counter({'wipe_out': 5})
+win_terminations {'wipe_out': 5} loss_terminations {}
+opponent one-sided material-loss events 45 gross -135.0
+  cause Counter({'stationary_victim': 43, 'recapture_after_our_won_attack': 2})
+  phase Counter({'100-299': 31, '<100': 9, '300-599': 5})
+  victim_type Counter({'SCOUT': 14, 'SERGEANT': 8, 'LIEUTENANT': 7, 'MINER': 5, 'MAJOR': 3, 'CAPTAIN': 3, 'BOMB': 2, 'COLONEL': 2, 'SPY': 1})
+  attacker_type Counter({'MARSHAL': 14, 'COLONEL': 10, 'GENERAL': 7, 'MAJOR': 5, 'CAPTAIN': 5, 'MINER': 2, 'LIEUTENANT': 1, 'SERGEANT': 1})
+  hidden Counter({True: 27, False: 18})
+  two-ply net mean on those 2.0 n 2 negative 0
+our attack one-sided loss events 15 gross -31.5
+  phase Counter({'<100': 12, '100-299': 3}) hidden Counter({True: 13, False: 2})
+  our_type Counter({'SCOUT': 10, 'MINER': 3, 'LIEUTENANT': 1, 'SERGEANT': 1}) enemy_type Counter({'13': 11, 'CAPTAIN': 2, 'MAJOR': 1, 'MARSHAL': 1})
+
+### losses
+games 15 outcomes Counter({-1: 15}) terminations Counter({'wipe_out': 11, 'flag_capture': 4})
+win_terminations {} loss_terminations {'wipe_out': 11, 'flag_capture': 4}
+opponent one-sided material-loss events 233 gross -1973.5
+  cause Counter({'stationary_victim': 232, 'opponent_after_our_lost_attack': 1})
+  phase Counter({'100-299': 92, '<100': 50, '>=600': 49, '300-599': 42})
+  victim_type Counter({'13': 66, 'SCOUT': 27, 'MINER': 25, 'BOMB': 20, 'CAPTAIN': 20, 'MAJOR': 19, 'LIEUTENANT': 15, 'COLONEL': 13, 'SERGEANT': 13, 'GENERAL': 6, 'FLAG': 4, 'SPY': 3, 'MARSHAL': 2})
+  attacker_type Counter({'GENERAL': 52, 'COLONEL': 49, 'MAJOR': 42, 'MINER': 32, 'CAPTAIN': 24, 'MARSHAL': 16, 'LIEUTENANT': 13, 'SERGEANT': 5})
+  hidden Counter({True: 151, False: 82})
+  two-ply net mean on those -3.0 n 1 negative 1
+our attack one-sided loss events 112 gross -295.0
+  phase Counter({'100-299': 49, '<100': 31, '300-599': 22, '>=600': 10}) hidden Counter({False: 58, True: 54})
+  our_type Counter({'SCOUT': 56, 'MINER': 15, 'CAPTAIN': 12, 'SERGEANT': 11, 'LIEUTENANT': 10, 'MAJOR': 4, 'SPY': 2, 'COLONEL': 1, 'GENERAL': 1}) enemy_type Counter({'MAJOR': 25, 'MARSHAL': 14, 'GENERAL': 13, 'COLONEL': 12, '13': 10, 'LIEUTENANT': 10, 'BOMB': 10, 'CAPTAIN': 9, 'SCOUT': 4, 'SERGEANT': 2, 'MINER': 2, 'SPY': 1})
+[µstratego:1798105189.816|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 89526)
+[µstratego:1798105189.976|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798105190.082|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798105190.082|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798105193.968|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798105193.968|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798105197.622|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798105197.622|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798105198.631|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798105198.631|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798105199.822|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798105199.822|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798105200.272|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798105200.272|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798105200.969|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798105200.969|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798105203.653|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798105203.653|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798105204.394|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798105204.394|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798105207.047|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798105207.047|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798105207.444|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798105207.444|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798105209.515|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798105209.515|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798105214.492|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798105214.492|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798105216.731|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798105216.731|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798105217.206|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798105217.207|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798105220.145|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798105220.145|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798105223.110|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798105223.110|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798105226.424|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798105226.424|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798105228.314|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798105228.314|>INFO] [stratego_board.cu:550] ...done
+[µstratego:1798105231.480|>INFO] [stratego_board.cu:463] Generating initialization boards (num arrangements: 1)
+[µstratego:1798105231.480|>INFO] [stratego_board.cu:550] ...done
