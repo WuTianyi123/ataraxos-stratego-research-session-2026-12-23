@@ -1,0 +1,53 @@
+{
+  "source": "Q-dataset: dev10, 20 games, 3,836 teacher decisions (teacher value-head agent occupancy)",
+  "n_decisions": 3836,
+  "n_games": 20,
+  "teacher_margin": {
+    "median": 0.0010522790253162384,
+    "mean": 0.007897284334453601,
+    "q10": 5.4508447647094727e-05,
+    "q25": 0.0002260655164718628,
+    "q75": 0.0045857857912778854,
+    "q90": 0.01467868685722351,
+    "q95": 0.03284934163093567,
+    "q99": 0.12038555741310171,
+    "lt_0.01": 0.8558394160583942,
+    "lt_0.05": 0.9679353493222106,
+    "lt_0.14": 0.9908759124087592,
+    "changed_from_v1_top1": 0.8826903023983316,
+    "base_margin_median": 0.39000000000000057
+  },
+  "model_within_q_rmse": {
+    "theory": {
+      "within_q_rmse": 0.0263770948454325,
+      "top1_agreement": 0.29822732012513037,
+      "mean_regret": 0.010499791598590373
+    },
+    "mlp": {
+      "within_q_rmse": 0.037757496086538396,
+      "top1_agreement": 0.220281543274244,
+      "mean_regret": 0.012990827873209345
+    },
+    "all_linear": {
+      "within_q_rmse": 0.030575046049791315,
+      "top1_agreement": 0.1835245046923879,
+      "mean_regret": 0.013192648136050162
+    },
+    "core": {
+      "within_q_rmse": 0.027213077237322046,
+      "top1_agreement": 0.27659019812304486,
+      "mean_regret": 0.011185041530692913
+    },
+    "ultra": {
+      "within_q_rmse": 0.030207139769870436,
+      "top1_agreement": 0.20359749739311783,
+      "mean_regret": 0.013034316702387505
+    },
+    "material": {
+      "within_q_rmse": 0.03140824105120267,
+      "top1_agreement": 0.1467674661105318,
+      "mean_regret": 0.018783460966504652
+    }
+  },
+  "note": "within-decision Q RMSE is the error on candidate differences; margin is the teacher top1-top2 value gap. See q_metrics.json for full decision metrics."
+}

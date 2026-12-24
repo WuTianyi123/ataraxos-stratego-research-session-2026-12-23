@@ -1,0 +1,49 @@
+### ranking pairwise_all：逐局失败表（45 局）
+
+| game | pair | c | 终局 | plies | v_start | v_min | v_last | 首次<0.5 | 首次<0.25 | top2_loss | mat_last | 失败签名 | 我方最大失分 | 对方回应最大失分 |
+|---|---:|---:|---|---:|---:|---:|---:|---:|---:|---:|---:|---|---|---|
+| p0000_A | 0 | 0 | wipe_out | 1176 | 0.53 | 0.00 | 0.00 | 70 | 456 | 440 | -20 | wipe_out / mat- / top2_lost / lt.25_300_600 | p144 COLONEL→BOMB -0.167 | p524 MAJOR→BOMB -0.056 |
+| p0000_B | 0 | 1 | wipe_out | 1477 | 0.52 | 0.00 | 0.00 | 21 | 165 | 165 | -24 | wipe_out / mat- / top2_lost / lt.25_100_300 | p87 COLONEL→BOMB -0.199 | p163 MAJOR→BOMB -0.236 |
+| p0001_A | 1 | 0 | wipe_out | 612 | 0.54 | 0.01 | 0.01 | 26 | 102 | 218 | -16 | wipe_out / mat- / top2_lost / lt.25_100_300 | p20 CAPTAIN→BOMB -0.062 | p204 SCOUT→BOMB -0.209 |
+| p0002_A | 2 | 0 | wipe_out | 404 | 0.52 | 0.00 | 0.00 | 30 | 148 | 140 | -42 | wipe_out / mat- / top2_lost / lt.25_100_300 | p146 CAPTAIN→BOMB -0.189 | p138 CAPTAIN→BOMB -0.140 |
+| p0002_B | 2 | 1 | flag_capture | 335 | 0.52 | 0.03 | 0.07 | 7 | 155 | 283 | +3 | flag_capture / mat+ / top2_lost / lt.25_100_300 | p43 MAJOR→MARSHAL -0.084 | p333 COLONEL→BOMB -0.636 |
+| p0003_A | 3 | 0 | wipe_out | 580 | 0.53 | 0.00 | 0.00 | 36 | 300 | 278 | -24 | wipe_out / mat- / top2_lost / lt.25_100_300 | p154 GENERAL→BOMB -0.127 | p296 MARSHAL→BOMB -0.301 |
+| p0003_B | 3 | 1 | flag_capture | 1129 | 0.54 | 0.00 | 0.00 | 33 | 245 | 413 | -17 | flag_capture / mat- / top2_lost / lt.25_100_300 | p11 LIEUTENANT→13(h) -0.055 | p245 MINER→BOMB -0.179 |
+| p0005_A | 5 | 0 | wipe_out | 908 | 0.51 | 0.00 | 0.00 | 2 | 240 | 150 | -30 | wipe_out / mat- / top2_lost / lt.25_100_300 | p220 SCOUT→BOMB -0.126 | p22 MAJOR→BOMB -0.080 |
+| p0005_B | 5 | 1 | flag_capture | 539 | 0.51 | 0.16 | 0.35 | 7 | 511 | - | +46 | flag_capture / mat+ / top2_kept / lt.25_300_600 | p423 SERGEANT→BOMB -0.147 | p189 LIEUTENANT→BOMB -0.640 |
+| p0006_A | 6 | 0 | wipe_out | 1436 | 0.51 | 0.00 | 0.00 | 10 | 318 | 318 | -20 | wipe_out / mat- / top2_lost / lt.25_300_600 | p316 GENERAL→MARSHAL -0.298 | p86 COLONEL→LIEUTENANT(h) -0.172 |
+| p0006_B | 6 | 1 | wipe_out | 1027 | 0.51 | 0.00 | 0.00 | 5 | 83 | 233 | -22 | wipe_out / mat- / top2_lost / lt.25_by100 | p83 CAPTAIN→GENERAL(h) -0.055 | p95 SERGEANT→LIEUTENANT(h) -0.182 |
+| p0007_B | 7 | 1 | flag_capture | 671 | 0.51 | 0.00 | 0.00 | 29 | 45 | 209 | -32 | flag_capture / mat- / top2_lost / lt.25_by100 | p35 SPY→CAPTAIN -0.183 | p207 MARSHAL→CAPTAIN(h) -0.107 |
+| p0008_A | 8 | 0 | wipe_out | 310 | 0.51 | 0.00 | 0.00 | 4 | 40 | - | -36 | wipe_out / mat- / top2_kept / lt.25_by100 | p176 SCOUT→BOMB -0.052 | p28 MAJOR→BOMB -0.170 |
+| p0008_B | 8 | 1 | flag_capture | 115 | 0.51 | 0.07 | 0.07 | 7 | 87 | - | -4 | flag_capture / mat- / top2_kept / lt.25_by100 | p35 CAPTAIN→BOMB -0.035 | p113 SCOUT→BOMB -0.277 |
+| p0009_A | 9 | 0 | wipe_out | 814 | 0.52 | 0.00 | 0.00 | 12 | 158 | 334 | -27 | wipe_out / mat- / top2_lost / lt.25_100_300 | p182 COLONEL→GENERAL(h) -0.229 | p812 LIEUTENANT→BOMB -0.005 |
+| p0009_B | 9 | 1 | flag_capture | 1361 | 0.52 | 0.00 | 0.00 | 5 | 105 | 303 | -17 | flag_capture / mat- / top2_lost / lt.25_100_300 | p5 MAJOR→COLONEL(h) -0.121 | p75 SCOUT→BOMB -0.113 |
+| p0010_A | 10 | 0 | wipe_out | 490 | 0.53 | 0.00 | 0.00 | 22 | 174 | 294 | -25 | wipe_out / mat- / top2_lost / lt.25_100_300 | p114 COLONEL→BOMB -0.131 | p218 GENERAL→BOMB -0.188 |
+| p0010_B | 10 | 1 | wipe_out | 623 | 0.52 | 0.01 | 0.01 | 41 | 353 | 377 | -22 | wipe_out / mat- / top2_lost / lt.25_300_600 | p145 COLONEL→BOMB -0.163 | p591 SCOUT→BOMB -0.011 |
+| p0011_A | 11 | 0 | wipe_out | 658 | 0.51 | 0.00 | 0.00 | 8 | 124 | - | -30 | wipe_out / mat- / top2_kept / lt.25_100_300 | p122 COLONEL→MARSHAL(h) -0.121 | p190 SPY→BOMB -0.072 |
+| p0011_B | 11 | 1 | flag_capture | 1663 | 0.50 | 0.00 | 0.00 | 1 | 221 | 839 | -29 | flag_capture / mat- / top2_lost / lt.25_100_300 | p219 COLONEL→13(h) -0.070 | p217 CAPTAIN→BOMB -0.049 |
+| p0012_A | 12 | 0 | wipe_out | 900 | 0.54 | 0.00 | 0.00 | 32 | 48 | 94 | -15 | wipe_out / mat- / top2_lost / lt.25_by100 | p92 MINER→BOMB -0.117 | p46 MARSHAL→BOMB -0.096 |
+| p0012_B | 12 | 1 | flag_capture | 601 | 0.54 | 0.00 | 0.00 | 15 | 165 | 593 | -26 | flag_capture / mat- / top2_lost / lt.25_100_300 | p127 MARSHAL→SERGEANT(h) -0.131 | p227 CAPTAIN→BOMB -0.299 |
+| p0013_A | 13 | 0 | wipe_out | 510 | 0.52 | 0.00 | 0.00 | 10 | 116 | 76 | -36 | wipe_out / mat- / top2_lost / lt.25_100_300 | p40 GENERAL→CAPTAIN(h) -0.291 | p114 LIEUTENANT→BOMB -0.236 |
+| p0013_B | 13 | 1 | flag_capture | 1375 | 0.51 | 0.00 | 0.00 | 29 | 63 | 63 | -17 | flag_capture / mat- / top2_lost / lt.25_by100 | p61 COLONEL→BOMB -0.293 | p167 COLONEL→BOMB -0.021 |
+| p0014_A | 14 | 0 | wipe_out | 846 | 0.53 | 0.00 | 0.00 | 16 | 20 | 436 | -26 | wipe_out / mat- / top2_lost / lt.25_by100 | p596 SCOUT→BOMB -0.210 | p36 GENERAL→BOMB -0.399 |
+| p0014_B | 14 | 1 | flag_capture | 1283 | 0.52 | 0.01 | 0.01 | 3 | 5 | 7 | -20 | flag_capture / mat- / top2_lost / lt.25_by100 | p3 GENERAL→BOMB -0.114 | p3 GENERAL→BOMB -0.220 |
+| p0015_B | 15 | 1 | wipe_out | 955 | 0.53 | 0.00 | 0.00 | 23 | 63 | 207 | -35 | wipe_out / mat- / top2_lost / lt.25_by100 | p61 GENERAL→13(h) -0.209 | p23 CAPTAIN→BOMB -0.047 |
+| p0018_B | 18 | 1 | flag_capture | 739 | 0.52 | 0.00 | 0.00 | 33 | 103 | 131 | -24 | flag_capture / mat- / top2_lost / lt.25_100_300 | p31 LIEUTENANT→SERGEANT(h) -0.084 | p57 SPY→BOMB -0.128 |
+| p0019_A | 19 | 0 | wipe_out | 2128 | 0.52 | 0.00 | 0.00 | 36 | 242 | 552 | -24 | wipe_out / mat- / top2_lost / lt.25_100_300 | p216 SERGEANT→BOMB -0.208 | p314 SERGEANT→BOMB -0.137 |
+| p0019_B | 19 | 1 | flag_capture | 1251 | 0.50 | 0.00 | 0.00 | 11 | 221 | 383 | -44 | flag_capture / mat- / top2_lost / lt.25_100_300 | p219 COLONEL→LIEUTENANT(h) -0.251 | p1249 SERGEANT→BOMB -0.003 |
+| p0020_A | 20 | 0 | wipe_out | 1084 | 0.54 | 0.00 | 0.00 | 34 | 212 | 232 | -30 | wipe_out / mat- / top2_lost / lt.25_100_300 | p32 SERGEANT→CAPTAIN(h) -0.087 | p210 LIEUTENANT→BOMB -0.148 |
+| p0020_B | 20 | 1 | wipe_out | 509 | 0.53 | 0.00 | 0.00 | 43 | 295 | 403 | -29 | wipe_out / mat- / top2_lost / lt.25_100_300 | p153 LIEUTENANT→BOMB -0.178 | p279 SPY→BOMB -0.156 |
+| p0021_B | 21 | 1 | wipe_out | 541 | 0.53 | 0.00 | 0.00 | 21 | 351 | 221 | -18 | wipe_out / mat- / top2_lost / lt.25_300_600 | p131 GENERAL→13(h) -0.335 | p109 MARSHAL→CAPTAIN(h) -0.296 |
+| p0022_A | 22 | 0 | wipe_out | 444 | 0.52 | 0.21 | 0.34 | 172 | 348 | - | +18 | wipe_out / mat+ / top2_kept / lt.25_300_600 | p138 MARSHAL→BOMB -0.042 | p442 MAJOR→BOMB -0.511 |
+| p0022_B | 22 | 1 | flag_capture | 359 | 0.52 | 0.02 | 0.02 | 21 | 181 | - | +2 | flag_capture / mat+ / top2_kept / lt.25_100_300 | p195 GENERAL→BOMB -0.070 | p357 MAJOR→BOMB -0.157 |
+| p0023_B | 23 | 1 | flag_capture | 1193 | 0.52 | 0.00 | 0.00 | 5 | 219 | 237 | -24 | flag_capture / mat- / top2_lost / lt.25_100_300 | p73 LIEUTENANT→BOMB -0.147 | p231 CAPTAIN→BOMB -0.135 |
+| p0024_A | 24 | 0 | wipe_out | 1698 | 0.52 | 0.00 | 0.00 | 20 | 236 | 120 | -17 | wipe_out / mat- / top2_lost / lt.25_100_300 | p24 CAPTAIN→BOMB -0.179 | p108 LIEUTENANT→BOMB -0.116 |
+| p0025_A | 25 | 0 | wipe_out | 496 | 0.51 | 0.00 | 0.00 | 110 | 362 | 486 | -8 | wipe_out / mat- / top2_lost / lt.25_300_600 | p276 MARSHAL→BOMB -0.120 | p452 CAPTAIN→BOMB -0.287 |
+| p0025_B | 25 | 1 | flag_capture | 213 | 0.51 | 0.42 | 0.57 | 207 | - | - | +76 | flag_capture / mat+ / top2_kept / never_lt.25 | p29 LIEUTENANT→BOMB -0.130 | p211 MAJOR→BOMB -0.978 |
+| p0026_A | 26 | 0 | wipe_out | 1974 | 0.50 | 0.00 | 0.00 | 2 | 382 | 310 | -21 | wipe_out / mat- / top2_lost / lt.25_300_600 | p548 SCOUT→BOMB -0.063 | p306 LIEUTENANT→BOMB -0.436 |
+| p0027_A | 27 | 0 | wipe_out | 956 | 0.53 | 0.00 | 0.00 | 42 | 212 | 224 | -29 | wipe_out / mat- / top2_lost / lt.25_100_300 | p206 COLONEL→BOMB -0.224 | p182 CAPTAIN→BOMB -0.047 |
+| p0027_B | 27 | 1 | flag_capture | 457 | 0.54 | 0.00 | 0.00 | 121 | 151 | 19 | -11 | flag_capture / mat- / top2_lost / lt.25_100_300 | p41 SCOUT→BOMB -0.174 | p141 SPY→BOMB -0.263 |
+| p0028_A | 28 | 0 | wipe_out | 496 | 0.52 | 0.01 | 0.01 | 442 | 484 | - | -6 | wipe_out / mat- / top2_kept / lt.25_300_600 | p430 MINER→BOMB -0.186 | p488 MARSHAL→BOMB -0.383 |
+| p0028_B | 28 | 1 | wipe_out | 925 | 0.52 | 0.00 | 0.00 | 17 | 195 | 183 | -20 | wipe_out / mat- / top2_lost / lt.25_100_300 | p183 LIEUTENANT→BOMB -0.110 | p181 LIEUTENANT→BOMB -0.371 |
+| p0029_A | 29 | 0 | wipe_out | 694 | 0.52 | 0.00 | 0.00 | 28 | 268 | 398 | -14 | wipe_out / mat- / top2_lost / lt.25_100_300 | p74 SCOUT→BOMB -0.088 | p358 MARSHAL→BOMB -0.149 |

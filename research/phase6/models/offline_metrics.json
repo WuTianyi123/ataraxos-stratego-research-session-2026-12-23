@@ -1,0 +1,471 @@
+{
+  "ridge": {
+    "alpha": 1.0,
+    "val": {
+      "n": 12515,
+      "mse_teacher": 0.012341765686869621,
+      "mae_teacher": 0.07679647952318192,
+      "r2_teacher": 0.9247065186500549,
+      "corr_teacher": 0.9655611829683988,
+      "auc_outcome": 0.9744026524083095,
+      "brier_outcome": 0.07750687610276752
+    },
+    "dev": {
+      "n": 28292,
+      "mse_teacher": 0.03053097054362297,
+      "mae_teacher": 0.12853215634822845,
+      "r2_teacher": 0.8024274110794067,
+      "corr_teacher": 0.897759707414083,
+      "auc_outcome": 0.942942478511269,
+      "brier_outcome": 0.10378035135634081
+    }
+  },
+  "group_ablations": {
+    "material_counts": {
+      "n_features": 86,
+      "val": {
+        "n": 12515,
+        "mse_teacher": 0.02467021346092224,
+        "mae_teacher": 0.10736555606126785,
+        "r2_teacher": 0.8494943380355835,
+        "corr_teacher": 0.9261057019613027,
+        "auc_outcome": 0.9454054273410762,
+        "brier_outcome": 0.10437253320055122
+      },
+      "dev": {
+        "n": 28292,
+        "mse_teacher": 0.024560388177633286,
+        "mae_teacher": 0.1134062185883522,
+        "r2_teacher": 0.8410643935203552,
+        "corr_teacher": 0.9245260275213577,
+        "auc_outcome": 0.9364413601580199,
+        "brier_outcome": 0.11293581288035166
+      }
+    },
+    "flag": {
+      "n_features": 44,
+      "val": {
+        "n": 12515,
+        "mse_teacher": 0.04413624480366707,
+        "mae_teacher": 0.16211208701133728,
+        "r2_teacher": 0.7307378053665161,
+        "corr_teacher": 0.8659264685128041,
+        "auc_outcome": 0.9447696286857193,
+        "brier_outcome": 0.11029142388446554
+      },
+      "dev": {
+        "n": 28292,
+        "mse_teacher": 0.09010069817304611,
+        "mae_teacher": 0.23861923813819885,
+        "r2_teacher": 0.41693878173828125,
+        "corr_teacher": 0.6698100367431098,
+        "auc_outcome": 0.8387250860412518,
+        "brier_outcome": 0.17254056085390096
+      }
+    },
+    "threat": {
+      "n_features": 11,
+      "val": {
+        "n": 12515,
+        "mse_teacher": 0.1420058161020279,
+        "mae_teacher": 0.3341219127178192,
+        "r2_teacher": 0.13366448879241943,
+        "corr_teacher": 0.3708366237980274,
+        "auc_outcome": 0.7002202253003504,
+        "brier_outcome": 0.21883039392139358
+      },
+      "dev": {
+        "n": 28292,
+        "mse_teacher": 0.15139639377593994,
+        "mae_teacher": 0.3422108292579651,
+        "r2_teacher": 0.02028101682662964,
+        "corr_teacher": 0.18591084136069738,
+        "auc_outcome": 0.5902846501796983,
+        "brier_outcome": 0.2436946298305069
+      }
+    },
+    "mobility_attack": {
+      "n_features": 12,
+      "val": {
+        "n": 12515,
+        "mse_teacher": 0.09849303215742111,
+        "mae_teacher": 0.26859623193740845,
+        "r2_teacher": 0.3991231322288513,
+        "corr_teacher": 0.6343024830238861,
+        "auc_outcome": 0.8078926528843507,
+        "brier_outcome": 0.1801923602066177
+      },
+      "dev": {
+        "n": 28292,
+        "mse_teacher": 0.10551824420690536,
+        "mae_teacher": 0.27372825145721436,
+        "r2_teacher": 0.3171684145927429,
+        "corr_teacher": 0.5677583425997831,
+        "auc_outcome": 0.7747342516480584,
+        "brier_outcome": 0.1948544035995973
+      }
+    },
+    "history": {
+      "n_features": 13,
+      "val": {
+        "n": 12515,
+        "mse_teacher": 0.04144982993602753,
+        "mae_teacher": 0.15127813816070557,
+        "r2_teacher": 0.7471268177032471,
+        "corr_teacher": 0.8702650466394527,
+        "auc_outcome": 0.9350770415686237,
+        "brier_outcome": 0.11253036482152905
+      },
+      "dev": {
+        "n": 28292,
+        "mse_teacher": 0.07801776379346848,
+        "mae_teacher": 0.20935839414596558,
+        "r2_teacher": 0.4951300621032715,
+        "corr_teacher": 0.7036976213655226,
+        "auc_outcome": 0.831162013713979,
+        "brier_outcome": 0.17089107627218877
+      }
+    },
+    "spatial": {
+      "n_features": 1320,
+      "val": {
+        "n": 12515,
+        "mse_teacher": 0.022715678438544273,
+        "mae_teacher": 0.10800843685865402,
+        "r2_teacher": 0.8614183664321899,
+        "corr_teacher": 0.9328386505609275,
+        "auc_outcome": 0.972232463240109,
+        "brier_outcome": 0.08357951954739697
+      },
+      "dev": {
+        "n": 28292,
+        "mse_teacher": 0.053908541798591614,
+        "mae_teacher": 0.17374670505523682,
+        "r2_teacher": 0.6511460542678833,
+        "corr_teacher": 0.8078573539428223,
+        "auc_outcome": 0.9089685291695216,
+        "brier_outcome": 0.1274087310671748
+      }
+    },
+    "theory_only": {
+      "n_features": 166,
+      "val": {
+        "n": 12515,
+        "mse_teacher": 0.011652312241494656,
+        "mae_teacher": 0.06995514780282974,
+        "r2_teacher": 0.9289126992225647,
+        "corr_teacher": 0.9667968765752465,
+        "auc_outcome": 0.9710293351786575,
+        "brier_outcome": 0.08052422193189111
+      },
+      "dev": {
+        "n": 28292,
+        "mse_teacher": 0.019189756363630295,
+        "mae_teacher": 0.09923990815877914,
+        "r2_teacher": 0.8758189082145691,
+        "corr_teacher": 0.9459221369023533,
+        "auc_outcome": 0.9484215886290547,
+        "brier_outcome": 0.10540127007563403
+      }
+    },
+    "all": {
+      "n_features": 1486,
+      "val": {
+        "n": 12515,
+        "mse_teacher": 0.01234256662428379,
+        "mae_teacher": 0.07680076360702515,
+        "r2_teacher": 0.9247016310691833,
+        "corr_teacher": 0.9655608339200253,
+        "auc_outcome": 0.9744025502535175,
+        "brier_outcome": 0.07750873108256216
+      },
+      "dev": {
+        "n": 28292,
+        "mse_teacher": 0.030829977244138718,
+        "mae_teacher": 0.1291256546974182,
+        "r2_teacher": 0.800492525100708,
+        "corr_teacher": 0.8966976608820947,
+        "auc_outcome": 0.9423026220890516,
+        "brier_outcome": 0.10419570017525326
+      }
+    }
+  },
+  "mlp": {
+    "val": {
+      "n": 12515,
+      "mse_teacher": 0.007317100651562214,
+      "mae_teacher": 0.04178771749138832,
+      "r2_teacher": 0.9553605318069458,
+      "corr_teacher": 0.9777870808643637,
+      "auc_outcome": 0.9737996199024503,
+      "brier_outcome": 0.07112049775377437
+    },
+    "dev": {
+      "n": 28292,
+      "mse_teacher": 0.01003117486834526,
+      "mae_teacher": 0.05641501024365425,
+      "r2_teacher": 0.9350860714912415,
+      "corr_teacher": 0.967101139527942,
+      "auc_outcome": 0.9498576213143484,
+      "brier_outcome": 0.0935026073093538
+    },
+    "epoch": 13
+  },
+  "top_coefficients": [
+    {
+      "feature": "own_value_cell_01",
+      "group": "spatial_own",
+      "coef": -0.20839174091815948
+    },
+    {
+      "feature": "own_hidden_value",
+      "group": "history",
+      "coef": 0.1998748779296875
+    },
+    {
+      "feature": "own_value_cell_09",
+      "group": "spatial_own",
+      "coef": 0.14409960806369781
+    },
+    {
+      "feature": "own_value_cell_08",
+      "group": "spatial_own",
+      "coef": 0.1349392682313919
+    },
+    {
+      "feature": "own_value_cell_06",
+      "group": "spatial_own",
+      "coef": -0.12543581426143646
+    },
+    {
+      "feature": "own_value_cell_04",
+      "group": "spatial_own",
+      "coef": 0.09692808240652084
+    },
+    {
+      "feature": "own_flag_cell_01",
+      "group": "spatial_own",
+      "coef": 0.09509304910898209
+    },
+    {
+      "feature": "own_flag_col_onehot_1",
+      "group": "flag_defense",
+      "coef": 0.09323526918888092
+    },
+    {
+      "feature": "own_flag_col_onehot_6",
+      "group": "flag_defense",
+      "coef": 0.07829445600509644
+    },
+    {
+      "feature": "own_flag_cell_06",
+      "group": "spatial_own",
+      "coef": 0.07752492278814316
+    },
+    {
+      "feature": "opp_row_9",
+      "group": "row_counts",
+      "coef": -0.0758199691772461
+    },
+    {
+      "feature": "own_value_cell_02",
+      "group": "spatial_own",
+      "coef": 0.07259242981672287
+    },
+    {
+      "feature": "own_value_cell_00",
+      "group": "spatial_own",
+      "coef": -0.06831075996160507
+    },
+    {
+      "feature": "own_flag_col_onehot_8",
+      "group": "flag_defense",
+      "coef": -0.061002448201179504
+    },
+    {
+      "feature": "own_flag_cell_08",
+      "group": "spatial_own",
+      "coef": -0.06044293940067291
+    },
+    {
+      "feature": "own_row_1",
+      "group": "row_counts",
+      "coef": 0.059579912573099136
+    },
+    {
+      "feature": "own_value_cell_07",
+      "group": "spatial_own",
+      "coef": 0.05897558853030205
+    },
+    {
+      "feature": "own_flag_col_onehot_9",
+      "group": "flag_defense",
+      "coef": -0.056611161679029465
+    },
+    {
+      "feature": "own_flag_cell_09",
+      "group": "spatial_own",
+      "coef": -0.056530557572841644
+    },
+    {
+      "feature": "own_count_7",
+      "group": "own_counts",
+      "coef": 0.05469566583633423
+    },
+    {
+      "feature": "own_flag_col",
+      "group": "flag_defense",
+      "coef": -0.05397569388151169
+    },
+    {
+      "feature": "own_value_cell_10",
+      "group": "spatial_own",
+      "coef": -0.051805123686790466
+    },
+    {
+      "feature": "top2_diff",
+      "group": "top2",
+      "coef": 0.05005568638443947
+    },
+    {
+      "feature": "own_flag_col_onehot_0",
+      "group": "flag_defense",
+      "coef": 0.04692348465323448
+    },
+    {
+      "feature": "own_flag_col_onehot_4",
+      "group": "flag_defense",
+      "coef": -0.043459370732307434
+    },
+    {
+      "feature": "own_flag_cell_04",
+      "group": "spatial_own",
+      "coef": -0.043398015201091766
+    },
+    {
+      "feature": "opp_row_8",
+      "group": "row_counts",
+      "coef": -0.041783105581998825
+    },
+    {
+      "feature": "own_bomb_cell_16",
+      "group": "spatial_own",
+      "coef": -0.04069087654352188
+    },
+    {
+      "feature": "own_bomb_cell_19",
+      "group": "spatial_own",
+      "coef": 0.036833591759204865
+    },
+    {
+      "feature": "opp_vis_bomb_cell_99",
+      "group": "spatial_opp",
+      "coef": 0.03574791178107262
+    },
+    {
+      "feature": "own_count_6",
+      "group": "own_counts",
+      "coef": 0.034143272787332535
+    },
+    {
+      "feature": "opp_vis_value_cell_99",
+      "group": "spatial_opp",
+      "coef": -0.03294583037495613
+    },
+    {
+      "feature": "opp_unknown_count_7",
+      "group": "opp_unknown_counts",
+      "coef": -0.02990940399467945
+    },
+    {
+      "feature": "own_bomb_cell_10",
+      "group": "spatial_own",
+      "coef": 0.029537077993154526
+    },
+    {
+      "feature": "own_row_0",
+      "group": "row_counts",
+      "coef": 0.029131395742297173
+    },
+    {
+      "feature": "own_count_8",
+      "group": "own_counts",
+      "coef": 0.027983199805021286
+    },
+    {
+      "feature": "mat_opp_total",
+      "group": "material",
+      "coef": -0.027632860466837883
+    },
+    {
+      "feature": "own_flag_col_onehot_2",
+      "group": "flag_defense",
+      "coef": -0.027178773656487465
+    },
+    {
+      "feature": "own_flag_cell_02",
+      "group": "spatial_own",
+      "coef": -0.027026338502764702
+    },
+    {
+      "feature": "opp_row_7",
+      "group": "row_counts",
+      "coef": -0.0265788696706295
+    },
+    {
+      "feature": "opp_total_count_7",
+      "group": "opp_total_counts",
+      "coef": -0.026570288464426994
+    },
+    {
+      "feature": "own_bomb_cell_18",
+      "group": "spatial_own",
+      "coef": 0.025521012023091316
+    },
+    {
+      "feature": "own_bomb_cell_00",
+      "group": "spatial_own",
+      "coef": 0.025520486757159233
+    },
+    {
+      "feature": "own_bomb_cell_09",
+      "group": "spatial_own",
+      "coef": 0.024291422218084335
+    },
+    {
+      "feature": "own_flag_adj_enemy_hidden",
+      "group": "flag_defense",
+      "coef": -0.023801807314157486
+    },
+    {
+      "feature": "own_value_cell_03",
+      "group": "spatial_own",
+      "coef": 0.023729775100946426
+    },
+    {
+      "feature": "own_flag_threat_hidden",
+      "group": "threat",
+      "coef": 0.023659057915210724
+    },
+    {
+      "feature": "own_bomb_cell_05",
+      "group": "spatial_own",
+      "coef": 0.022912364453077316
+    },
+    {
+      "feature": "opp_unknown_count_9",
+      "group": "opp_unknown_counts",
+      "coef": -0.022881289944052696
+    },
+    {
+      "feature": "opp_total_count_8",
+      "group": "opp_total_counts",
+      "coef": -0.022560754790902138
+    }
+  ],
+  "teacher_metrics_dev": {
+    "auc_outcome": 0.958864981829524,
+    "brier_outcome": 0.08367550099820104,
+    "mean": 0.4997725188732147
+  }
+}

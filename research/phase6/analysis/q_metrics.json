@@ -1,0 +1,474 @@
+{
+  "n_decisions": 3836,
+  "n_games": 20,
+  "n_candidates_mean": 11.521376433785193,
+  "models": {
+    "theory": {
+      "top1_agreement": 0.29822732012513037,
+      "top1_agreement_count": "1144/3836",
+      "flip_rate": 0.7017726798748697,
+      "model_top1_equals_v1_top1": 0.24191866527632952,
+      "mean_regret": 0.010499791598590373,
+      "median_regret": 0.0008318424224853516,
+      "mean_regret_conditional_on_flip": 0.014961812991156266,
+      "regret_gt_0.01": 0.1777893639207508,
+      "regret_gt_0.05": 0.048488008342022944,
+      "mean_selected_value": 0.46311981387910306,
+      "mean_v1_top1_value": 0.4571846022160881,
+      "mean_teacher_best_value": 0.47361960547769344,
+      "pairwise_accuracy": 0.4951336255120839,
+      "pairwise_accuracy_no_ties": 0.6896228515190215,
+      "pairwise_accuracy_margin_gt_0.01": 0.6809181415929203,
+      "pairwise_accuracy_margin_gt_0.05": 0.6980316304471499,
+      "top2_pair_accuracy": 0.48435870698644423,
+      "mean_rank_of_teacher_top1": 3.2122002085505734,
+      "median_rank_of_teacher_top1": 2.0,
+      "worse_than_v1_top1_rate": 0.18534932221063607,
+      "mean_pred_pair_tie_fraction": 0.2793778880718401,
+      "top1_tie_rate": 0.29718456725756,
+      "teacher_value_gain_over_v1": 0.016435003261605352,
+      "captured_value_gain": 0.005935211663014972,
+      "captured_fraction_of_teacher_gain": 0.361132369038254,
+      "kendall_mean": 0.36993278250152145,
+      "kendall_median": 0.39841269841269844,
+      "q_r2_overall": 0.825379412699271,
+      "q_rmse_overall": 0.15420175117110826,
+      "q_r2_within_decision": -0.09216733946530375,
+      "q_rmse_within_decision": 0.0263770948454325,
+      "margin_buckets": {
+        "[0,0.0001)": {
+          "n": 582,
+          "top1_agreement": 0.1563573883161512,
+          "mean_regret": 0.0013273469719690147
+        },
+        "[0.0001,0.001)": {
+          "n": 1304,
+          "top1_agreement": 0.2062883435582822,
+          "mean_regret": 0.004973994230885813
+        },
+        "[0.001,0.01)": {
+          "n": 1397,
+          "top1_agreement": 0.345025053686471,
+          "mean_regret": 0.011970777008562491
+        },
+        "[0.01,0.05)": {
+          "n": 430,
+          "top1_agreement": 0.5186046511627908,
+          "mean_regret": 0.020834039255630137
+        },
+        "[0.05,0.1)": {
+          "n": 70,
+          "top1_agreement": 0.6571428571428571,
+          "mean_regret": 0.039288453864199775
+        },
+        "[0.1,1)": {
+          "n": 53,
+          "top1_agreement": 0.6226415094339622,
+          "mean_regret": 0.08653947218971432
+        }
+      }
+    },
+    "mlp": {
+      "top1_agreement": 0.220281543274244,
+      "top1_agreement_count": "845/3836",
+      "flip_rate": 0.779718456725756,
+      "model_top1_equals_v1_top1": 0.11418143899895725,
+      "mean_regret": 0.012990827873209345,
+      "median_regret": 0.0015628635883331299,
+      "mean_regret_conditional_on_flip": 0.01666092133789069,
+      "regret_gt_0.01": 0.21949947862356622,
+      "regret_gt_0.05": 0.06126173096976017,
+      "mean_selected_value": 0.46062877760448406,
+      "mean_v1_top1_value": 0.4571846022160881,
+      "mean_teacher_best_value": 0.47361960547769344,
+      "pairwise_accuracy": 0.6041454612750995,
+      "pairwise_accuracy_no_ties": 0.6041683316158069,
+      "pairwise_accuracy_margin_gt_0.01": 0.6743731563421829,
+      "pairwise_accuracy_margin_gt_0.05": 0.5988167026965525,
+      "top2_pair_accuracy": 0.5523983315954119,
+      "mean_rank_of_teacher_top1": 4.639207507820647,
+      "median_rank_of_teacher_top1": 4.0,
+      "worse_than_v1_top1_rate": 0.25990615224191865,
+      "mean_pred_pair_tie_fraction": 3.7391643231059286e-05,
+      "top1_tie_rate": 0.0,
+      "teacher_value_gain_over_v1": 0.016435003261605352,
+      "captured_value_gain": 0.003444175388395976,
+      "captured_fraction_of_teacher_gain": 0.2095634137440112,
+      "kendall_mean": 0.2037220339618671,
+      "kendall_median": 0.21212121212121213,
+      "q_r2_overall": 0.8946407809855835,
+      "q_rmse_overall": 0.11977821999984341,
+      "q_r2_within_decision": -1.2379049417617214,
+      "q_rmse_within_decision": 0.037757496086538396,
+      "margin_buckets": {
+        "[0,0.0001)": {
+          "n": 582,
+          "top1_agreement": 0.13402061855670103,
+          "mean_regret": 0.0011808625150382314
+        },
+        "[0.0001,0.001)": {
+          "n": 1304,
+          "top1_agreement": 0.1526073619631902,
+          "mean_regret": 0.006453187753406405
+        },
+        "[0.001,0.01)": {
+          "n": 1397,
+          "top1_agreement": 0.23192555476020044,
+          "mean_regret": 0.0146282566557975
+        },
+        "[0.01,0.05)": {
+          "n": 430,
+          "top1_agreement": 0.40232558139534885,
+          "mean_regret": 0.027154119503359463
+        },
+        "[0.05,0.1)": {
+          "n": 70,
+          "top1_agreement": 0.5285714285714286,
+          "mean_regret": 0.058963005031858175
+        },
+        "[0.1,1)": {
+          "n": 53,
+          "top1_agreement": 0.6415094339622641,
+          "mean_regret": 0.08474038906817166
+        }
+      }
+    },
+    "all_linear": {
+      "top1_agreement": 0.1835245046923879,
+      "top1_agreement_count": "704/3836",
+      "flip_rate": 0.8164754953076121,
+      "model_top1_equals_v1_top1": 0.2567778936392075,
+      "mean_regret": 0.013192648136050162,
+      "median_regret": 0.0028635263442993164,
+      "mean_regret_conditional_on_flip": 0.016158045418227466,
+      "regret_gt_0.01": 0.26798748696558916,
+      "regret_gt_0.05": 0.06126173096976017,
+      "mean_selected_value": 0.4604269573416433,
+      "mean_v1_top1_value": 0.4571846022160881,
+      "mean_teacher_best_value": 0.47361960547769344,
+      "pairwise_accuracy": 0.49893166886782137,
+      "pairwise_accuracy_no_ties": 0.5851020277302345,
+      "pairwise_accuracy_margin_gt_0.01": 0.6103982300884956,
+      "pairwise_accuracy_margin_gt_0.05": 0.6394356582091251,
+      "top2_pair_accuracy": 0.5255474452554745,
+      "mean_rank_of_teacher_top1": 4.893378519290928,
+      "median_rank_of_teacher_top1": 4.0,
+      "worse_than_v1_top1_rate": 0.24843587069864442,
+      "mean_pred_pair_tie_fraction": 0.15218124188405732,
+      "top1_tie_rate": 0.14911366006256518,
+      "teacher_value_gain_over_v1": 0.016435003261605352,
+      "captured_value_gain": 0.0032423551255552074,
+      "captured_fraction_of_teacher_gain": 0.1972835097106332,
+      "kendall_mean": 0.16335839977005281,
+      "kendall_median": 0.18181818181818182,
+      "q_r2_overall": 0.7565582670041168,
+      "q_rmse_overall": 0.18207029629564606,
+      "q_r2_within_decision": -0.4674709164978963,
+      "q_rmse_within_decision": 0.030575046049791315,
+      "margin_buckets": {
+        "[0,0.0001)": {
+          "n": 582,
+          "top1_agreement": 0.14776632302405499,
+          "mean_regret": 0.0020184013160438473
+        },
+        "[0.0001,0.001)": {
+          "n": 1304,
+          "top1_agreement": 0.12576687116564417,
+          "mean_regret": 0.0061213688444963265
+        },
+        "[0.001,0.01)": {
+          "n": 1397,
+          "top1_agreement": 0.17752326413743735,
+          "mean_regret": 0.014947874323546929
+        },
+        "[0.01,0.05)": {
+          "n": 430,
+          "top1_agreement": 0.30697674418604654,
+          "mean_regret": 0.03221404540330865
+        },
+        "[0.05,0.1)": {
+          "n": 70,
+          "top1_agreement": 0.5285714285714286,
+          "mean_regret": 0.053665640098708015
+        },
+        "[0.1,1)": {
+          "n": 53,
+          "top1_agreement": 0.6981132075471698,
+          "mean_regret": 0.05583413113962929
+        }
+      }
+    },
+    "core": {
+      "top1_agreement": 0.27659019812304486,
+      "top1_agreement_count": "1061/3836",
+      "flip_rate": 0.7234098018769551,
+      "model_top1_equals_v1_top1": 0.26955161626694474,
+      "mean_regret": 0.011185041530692913,
+      "median_regret": 0.0010383129119873047,
+      "mean_regret_conditional_on_flip": 0.015461556508734419,
+      "regret_gt_0.01": 0.20046923879040668,
+      "regret_gt_0.05": 0.05291970802919708,
+      "mean_selected_value": 0.4624345639470005,
+      "mean_v1_top1_value": 0.4571846022160881,
+      "mean_teacher_best_value": 0.47361960547769344,
+      "pairwise_accuracy": 0.47210982780521044,
+      "pairwise_accuracy_no_ties": 0.698021218113752,
+      "pairwise_accuracy_margin_gt_0.01": 0.6658738938053097,
+      "pairwise_accuracy_margin_gt_0.05": 0.6594606894982364,
+      "top2_pair_accuracy": 0.4708029197080292,
+      "mean_rank_of_teacher_top1": 3.1256517205422316,
+      "median_rank_of_teacher_top1": 2.0,
+      "worse_than_v1_top1_rate": 0.19760166840458812,
+      "mean_pred_pair_tie_fraction": 0.32937260283454234,
+      "top1_tie_rate": 0.35818561001042754,
+      "teacher_value_gain_over_v1": 0.016435003261605352,
+      "captured_value_gain": 0.005249961730912411,
+      "captured_fraction_of_teacher_gain": 0.31943782713917157,
+      "kendall_mean": 0.39785365781634174,
+      "kendall_median": 0.42105263157894735,
+      "q_r2_overall": 0.8293645090168782,
+      "q_rmse_overall": 0.15243204170275307,
+      "q_r2_within_decision": -0.16249360318047312,
+      "q_rmse_within_decision": 0.027213077237322046,
+      "margin_buckets": {
+        "[0,0.0001)": {
+          "n": 582,
+          "top1_agreement": 0.13573883161512026,
+          "mean_regret": 0.0015602455157594582
+        },
+        "[0.0001,0.001)": {
+          "n": 1304,
+          "top1_agreement": 0.20322085889570551,
+          "mean_regret": 0.005648321632090156
+        },
+        "[0.001,0.01)": {
+          "n": 1397,
+          "top1_agreement": 0.3049391553328561,
+          "mean_regret": 0.012996134699542947
+        },
+        "[0.01,0.05)": {
+          "n": 430,
+          "top1_agreement": 0.48604651162790696,
+          "mean_regret": 0.0228283136216707
+        },
+        "[0.05,0.1)": {
+          "n": 70,
+          "top1_agreement": 0.6142857142857143,
+          "mean_regret": 0.04298496012176786
+        },
+        "[0.1,1)": {
+          "n": 53,
+          "top1_agreement": 0.7358490566037735,
+          "mean_regret": 0.06889854287201504
+        }
+      }
+    },
+    "ultra": {
+      "top1_agreement": 0.20359749739311783,
+      "top1_agreement_count": "781/3836",
+      "flip_rate": 0.7964025026068822,
+      "model_top1_equals_v1_top1": 0.32533889468196037,
+      "mean_regret": 0.013034316702387505,
+      "median_regret": 0.0024594366550445557,
+      "mean_regret_conditional_on_flip": 0.016366493901917665,
+      "regret_gt_0.01": 0.2703336809176225,
+      "regret_gt_0.05": 0.056308654848800835,
+      "mean_selected_value": 0.4605852887753059,
+      "mean_v1_top1_value": 0.4571846022160881,
+      "mean_teacher_best_value": 0.47361960547769344,
+      "pairwise_accuracy": 0.3610496563675059,
+      "pairwise_accuracy_no_ties": 0.5462360801781737,
+      "pairwise_accuracy_margin_gt_0.01": 0.503834808259587,
+      "pairwise_accuracy_margin_gt_0.05": 0.6111047900785073,
+      "top2_pair_accuracy": 0.40250260688216893,
+      "mean_rank_of_teacher_top1": 4.693169968717414,
+      "median_rank_of_teacher_top1": 4.0,
+      "worse_than_v1_top1_rate": 0.2283628779979145,
+      "mean_pred_pair_tie_fraction": 0.3442130977584575,
+      "top1_tie_rate": 0.47393117831074033,
+      "teacher_value_gain_over_v1": 0.016435003261605352,
+      "captured_value_gain": 0.003400686559217825,
+      "captured_fraction_of_teacher_gain": 0.20691730357987465,
+      "kendall_mean": 0.1106965427148771,
+      "kendall_median": 0.09740670461733081,
+      "q_r2_overall": 0.6788260376969107,
+      "q_rmse_overall": 0.20912779014229133,
+      "q_r2_within_decision": -0.43236754921039555,
+      "q_rmse_within_decision": 0.030207139769870436,
+      "margin_buckets": {
+        "[0,0.0001)": {
+          "n": 582,
+          "top1_agreement": 0.13917525773195877,
+          "mean_regret": 0.0016188508226084954
+        },
+        "[0.0001,0.001)": {
+          "n": 1304,
+          "top1_agreement": 0.15874233128834356,
+          "mean_regret": 0.006258974474586227
+        },
+        "[0.001,0.01)": {
+          "n": 1397,
+          "top1_agreement": 0.18611309949892627,
+          "mean_regret": 0.01537285028885498
+        },
+        "[0.01,0.05)": {
+          "n": 430,
+          "top1_agreement": 0.3697674418604651,
+          "mean_regret": 0.026249395778705907
+        },
+        "[0.05,0.1)": {
+          "n": 70,
+          "top1_agreement": 0.5714285714285714,
+          "mean_regret": 0.050895071881158015
+        },
+        "[0.1,1)": {
+          "n": 53,
+          "top1_agreement": 0.6415094339622641,
+          "mean_regret": 0.08622637559782784
+        }
+      }
+    },
+    "material": {
+      "top1_agreement": 0.1467674661105318,
+      "top1_agreement_count": "563/3836",
+      "flip_rate": 0.8532325338894682,
+      "model_top1_equals_v1_top1": 0.4994786235662148,
+      "mean_regret": 0.018783460966504652,
+      "median_regret": 0.0036867856979370117,
+      "mean_regret_conditional_on_flip": 0.02201446876489821,
+      "regret_gt_0.01": 0.28362877997914493,
+      "regret_gt_0.05": 0.07559958289885298,
+      "mean_selected_value": 0.45483614451118876,
+      "mean_v1_top1_value": 0.4571846022160881,
+      "mean_teacher_best_value": 0.47361960547769344,
+      "pairwise_accuracy": 0.2189532037315881,
+      "pairwise_accuracy_no_ties": 0.7369546136640335,
+      "pairwise_accuracy_margin_gt_0.01": 0.37809734513274335,
+      "pairwise_accuracy_margin_gt_0.05": 0.309363977699397,
+      "top2_pair_accuracy": 0.3044838373305527,
+      "mean_rank_of_teacher_top1": 3.4778415015641295,
+      "median_rank_of_teacher_top1": 2.0,
+      "worse_than_v1_top1_rate": 0.1478102189781022,
+      "mean_pred_pair_tie_fraction": 0.7130310440920451,
+      "top1_tie_rate": 0.72288842544317,
+      "teacher_value_gain_over_v1": 0.016435003261605352,
+      "captured_value_gain": -0.0023484577048993316,
+      "captured_fraction_of_teacher_gain": -0.1428936561506917,
+      "kendall_mean": 0.4227810632282186,
+      "kendall_median": 0.6363636363636364,
+      "q_r2_overall": 0.7532934658833876,
+      "q_rmse_overall": 0.1832871041077292,
+      "q_r2_within_decision": -0.548540235160139,
+      "q_rmse_within_decision": 0.03140824105120267,
+      "margin_buckets": {
+        "[0,0.0001)": {
+          "n": 582,
+          "top1_agreement": 0.11683848797250859,
+          "mean_regret": 0.0034643443896598424
+        },
+        "[0.0001,0.001)": {
+          "n": 1304,
+          "top1_agreement": 0.08512269938650306,
+          "mean_regret": 0.01015296705249994
+        },
+        "[0.001,0.01)": {
+          "n": 1397,
+          "top1_agreement": 0.11882605583392986,
+          "mean_regret": 0.022883801964366957
+        },
+        "[0.01,0.05)": {
+          "n": 430,
+          "top1_agreement": 0.3488372093023256,
+          "mean_regret": 0.03471652990163759
+        },
+        "[0.05,0.1)": {
+          "n": 70,
+          "top1_agreement": 0.5714285714285714,
+          "mean_regret": 0.05569814166852406
+        },
+        "[0.1,1)": {
+          "n": 53,
+          "top1_agreement": 0.5283018867924528,
+          "mean_regret": 0.11324508825563034
+        }
+      }
+    }
+  },
+  "teacher_margin": {
+    "median": 0.0010522790253162384,
+    "mean": 0.007897284334453601,
+    "q10": 5.4508447647094727e-05,
+    "q25": 0.0002260655164718628,
+    "q75": 0.0045857857912778854,
+    "q90": 0.01467868685722351,
+    "q95": 0.03284934163093567,
+    "q99": 0.12038555741310171,
+    "lt_0.01": 0.8558394160583942,
+    "lt_0.05": 0.9679353493222106,
+    "lt_0.14": 0.9908759124087592,
+    "changed_from_v1_top1": 0.8826903023983316,
+    "base_margin_median": 0.39000000000000057
+  },
+  "ranking_by_top1": [
+    {
+      "model": "theory",
+      "top1_agreement": 0.29822732012513037,
+      "mean_regret": 0.010499791598590373,
+      "kendall": 0.36993278250152145,
+      "q_r2_within": -0.09216733946530375,
+      "top2_pair_accuracy": 0.48435870698644423,
+      "mean_rank_of_teacher_top1": 3.2122002085505734,
+      "captured_fraction_of_teacher_gain": 0.361132369038254
+    },
+    {
+      "model": "core",
+      "top1_agreement": 0.27659019812304486,
+      "mean_regret": 0.011185041530692913,
+      "kendall": 0.39785365781634174,
+      "q_r2_within": -0.16249360318047312,
+      "top2_pair_accuracy": 0.4708029197080292,
+      "mean_rank_of_teacher_top1": 3.1256517205422316,
+      "captured_fraction_of_teacher_gain": 0.31943782713917157
+    },
+    {
+      "model": "mlp",
+      "top1_agreement": 0.220281543274244,
+      "mean_regret": 0.012990827873209345,
+      "kendall": 0.2037220339618671,
+      "q_r2_within": -1.2379049417617214,
+      "top2_pair_accuracy": 0.5523983315954119,
+      "mean_rank_of_teacher_top1": 4.639207507820647,
+      "captured_fraction_of_teacher_gain": 0.2095634137440112
+    },
+    {
+      "model": "ultra",
+      "top1_agreement": 0.20359749739311783,
+      "mean_regret": 0.013034316702387505,
+      "kendall": 0.1106965427148771,
+      "q_r2_within": -0.43236754921039555,
+      "top2_pair_accuracy": 0.40250260688216893,
+      "mean_rank_of_teacher_top1": 4.693169968717414,
+      "captured_fraction_of_teacher_gain": 0.20691730357987465
+    },
+    {
+      "model": "all_linear",
+      "top1_agreement": 0.1835245046923879,
+      "mean_regret": 0.013192648136050162,
+      "kendall": 0.16335839977005281,
+      "q_r2_within": -0.4674709164978963,
+      "top2_pair_accuracy": 0.5255474452554745,
+      "mean_rank_of_teacher_top1": 4.893378519290928,
+      "captured_fraction_of_teacher_gain": 0.1972835097106332
+    },
+    {
+      "model": "material",
+      "top1_agreement": 0.1467674661105318,
+      "mean_regret": 0.018783460966504652,
+      "kendall": 0.4227810632282186,
+      "q_r2_within": -0.548540235160139,
+      "top2_pair_accuracy": 0.3044838373305527,
+      "mean_rank_of_teacher_top1": 3.4778415015641295,
+      "captured_fraction_of_teacher_gain": -0.1428936561506917
+    }
+  ]
+}

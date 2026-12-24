@@ -1,0 +1,216 @@
+{
+  "schema": "phase8-manifest-v1",
+  "n_files": 42,
+  "files": [
+    {
+      "path": "CHECKSUMS.txt",
+      "size": 4033,
+      "sha256": "8d93495b866706329a209f37c3093a97d013895affff485cd1b7afd8c3a05311"
+    },
+    {
+      "path": "LOSS_ANALYSIS.md",
+      "size": 15885,
+      "sha256": "96f5667bb194543af303d0c746b90fadaa6fa8a5c1e70b2c1c6dd42e20371dd1"
+    },
+    {
+      "path": "README.md",
+      "size": 2530,
+      "sha256": "9e76876549cd6889c49af8bfbbac838c4bb57faea0f6a831a1602df4fbb91feb"
+    },
+    {
+      "path": "REPORT.md",
+      "size": 9601,
+      "sha256": "f22ea5d61ce3859b6a4be1dcefe49eab839dccda2a31aa66947d4a0f6fc9f814"
+    },
+    {
+      "path": "SUMMARY_FOR_FEISHU.md",
+      "size": 3097,
+      "sha256": "e117ff6b1f80ccdc9e2ec5c2c3a945b7c63f457a3181f81eaa10bfe2a12b5b70"
+    },
+    {
+      "path": "analyze_cv_paired_official.py",
+      "size": 2334,
+      "sha256": "1deac248bd91e9e7ee220132db3137e9233bb1883d253d06a64d63cedcf5f775"
+    },
+    {
+      "path": "analyze_online_official.py",
+      "size": 2200,
+      "sha256": "8363dbe6dc62522b5779b7962fec18948cb0524ecaf98758e538f49712dbbcc5"
+    },
+    {
+      "path": "loss_timeline.py",
+      "size": 4366,
+      "sha256": "0c78e74e76449a1c1a791037d34cb0ed51263a4947e19fa28d3917ba301689d2"
+    },
+    {
+      "path": "plot_official_cv.py",
+      "size": 1351,
+      "sha256": "1d9160e71f56716ae02bbe550f32581c20e71ecba78f4cb0339ac26819e55486"
+    },
+    {
+      "path": "train_ranking_official.py",
+      "size": 14169,
+      "sha256": "6cbd57bc460a8fb05e71b0cfcf2038267853477aeedcc2d71bf24cb4d365963e"
+    },
+    {
+      "path": "figures/loss_timeline.png",
+      "size": 102270,
+      "sha256": "a753fff94fb3679bc020a2d30b4c8ffd981fb226ed5865750ea87ae2a9c0c036"
+    },
+    {
+      "path": "figures/official_cv.png",
+      "size": 62201,
+      "sha256": "9dbbaffdcf6568f73469d4ec10b8b1bac261ac99a0646c7349a57aeef0668ba9"
+    },
+    {
+      "path": "models/ranking_mse_q_official_linear.npz",
+      "size": 26558,
+      "sha256": "a2048baed41a5127888dc4a8456ed4b2a879b2ddd61c69897f7e35ed0fe9ee35"
+    },
+    {
+      "path": "models/ranking_pairwise_all_official_linear.npz",
+      "size": 26330,
+      "sha256": "5265bbc367d0e7adfd22cf8f181ac07d3b4a0b7f3d61d71af534c8b26070f637"
+    },
+    {
+      "path": "models/ranking_pairwise_margin_official_linear.npz",
+      "size": 26333,
+      "sha256": "6d1bc26374ac31201b553cdec8d2f006baf29cd892228bca535d588c6a292a13"
+    },
+    {
+      "path": "code/analyze_cv_paired_official.py",
+      "size": 2334,
+      "sha256": "1deac248bd91e9e7ee220132db3137e9233bb1883d253d06a64d63cedcf5f775"
+    },
+    {
+      "path": "code/analyze_losses.py",
+      "size": 11845,
+      "sha256": "1a734b270ed11aba4f3e9a10af1d2deda1d645b57b2da6a5b309c02b95876c42"
+    },
+    {
+      "path": "code/analyze_online_official.py",
+      "size": 2200,
+      "sha256": "8363dbe6dc62522b5779b7962fec18948cb0524ecaf98758e538f49712dbbcc5"
+    },
+    {
+      "path": "code/diagnostic_value.py",
+      "size": 4098,
+      "sha256": "f55e7e7451426f72ccbe3d58fdf69efc9c3b0982fee5cf063a747a6f291ec333"
+    },
+    {
+      "path": "code/distilled_value.py",
+      "size": 5584,
+      "sha256": "9a62b21f4228cc6753c82d9df830253afb2afbd3629cb733d783dda87f16bed8"
+    },
+    {
+      "path": "code/loss_timeline.py",
+      "size": 4366,
+      "sha256": "0c78e74e76449a1c1a791037d34cb0ed51263a4947e19fa28d3917ba301689d2"
+    },
+    {
+      "path": "code/plot_official_cv.py",
+      "size": 1351,
+      "sha256": "1d9160e71f56716ae02bbe550f32581c20e71ecba78f4cb0339ac26819e55486"
+    },
+    {
+      "path": "code/q_features_official_probe.py",
+      "size": 6225,
+      "sha256": "fde67ef877d6130f34a2cf4b96e9948fd97dec47ebe8c85b378ff6686ad6a357"
+    },
+    {
+      "path": "code/train_ranking_official.py",
+      "size": 14169,
+      "sha256": "6cbd57bc460a8fb05e71b0cfcf2038267853477aeedcc2d71bf24cb4d365963e"
+    },
+    {
+      "path": "code/value_features.py",
+      "size": 26851,
+      "sha256": "ba5bf9801fe79419c736008566ac6c2a9b3179123193d9e11f48144dce48a335"
+    },
+    {
+      "path": "code/value_trajectory.py",
+      "size": 6832,
+      "sha256": "f1346a06c01ca8ca381e2c433c4c6f1375c3abf13e2c959f35fda475eab2fca9"
+    },
+    {
+      "path": "analysis/loss_timeline.json",
+      "size": 6757,
+      "sha256": "7a10ea6e6a802b5458390ecd0fec2eae47feaa4008c3b439528cdacb53321272"
+    },
+    {
+      "path": "analysis/losses_ranking_loss_table.md",
+      "size": 8787,
+      "sha256": "27bc9a806a01853d3f18ce13bd743eb289b0ccd2db6694fd20926f4c01a61944"
+    },
+    {
+      "path": "analysis/losses_ranking_per_game.json",
+      "size": 75480,
+      "sha256": "80dd8779ea71d253951988e4c0cd454e3c8050a14a08c0e2ec8bb242293ce27c"
+    },
+    {
+      "path": "analysis/losses_ranking_summary.json",
+      "size": 19740,
+      "sha256": "d59786c0f1f9573fde9f23e8a8ff68d42e23ced251cd2b685ebef00605930130"
+    },
+    {
+      "path": "analysis/losses_theory_loss_table.md",
+      "size": 7609,
+      "sha256": "a82e9f13ffc2134dda0e20183caa36e81c2ce033079fddb84c10de0cec68c928"
+    },
+    {
+      "path": "analysis/losses_theory_per_game.json",
+      "size": 75052,
+      "sha256": "2b7523ef2ad55a554165f08efeac2676667b0671f058d2194f870f2f5e70920d"
+    },
+    {
+      "path": "analysis/losses_theory_summary.json",
+      "size": 19286,
+      "sha256": "e1e68d37a1e616191bf8d4c01dd05734fcfa37f3aa2b1fbf4c2a873ba7d9fd9a"
+    },
+    {
+      "path": "analysis/official_cv_paired.json",
+      "size": 3707,
+      "sha256": "72778f0ab5f211c2b98fa54fb26fa0f13c424f3b9d34faa3b1413778e59ebf15"
+    },
+    {
+      "path": "analysis/ranking_official.log",
+      "size": 2222,
+      "sha256": "d366e2b261c8069128db2cfde079d00fa6b375f8357e461f64b56a2dbd2bdd79"
+    },
+    {
+      "path": "analysis/ranking_official_cv.json",
+      "size": 11451,
+      "sha256": "f76d6084b4d98f7889d85a060665449682d7ccb4136ad165c231389f7a3052d1"
+    },
+    {
+      "path": "analysis/ranking_official_cv_preds.npz",
+      "size": 1713568,
+      "sha256": "387cfa3d2f58eee59c578d31fc45b9cb67053b92bdf5184cfeed04fd4d0fe12a"
+    },
+    {
+      "path": "analysis/ranking_official_final_models.json",
+      "size": 519,
+      "sha256": "a360b1ff660114297a44e20415acfe7a3804941e3ae3a7bae14676b5e246167d"
+    },
+    {
+      "path": "results/q_features_official_dev.npz",
+      "size": 2051654,
+      "sha256": "bda737692a1efdf8c3790cef408ea50ff5ea304de3ca6054c045ed83b2c7e09a"
+    },
+    {
+      "path": "results/q_features_official_dev_meta.json",
+      "size": 1447493,
+      "sha256": "df3847f339650ba0db4b405aa6f3fc2b21163094f3e49be7b7f5b9dc272f98a5"
+    },
+    {
+      "path": "results/traj_holdout_ranked.jsonl",
+      "size": 9376561,
+      "sha256": "6ff5d775db714f53bc0875106d1c7dac7fc4f229368b6552d1907cd40656c5dd"
+    },
+    {
+      "path": "results/traj_holdout_theory.jsonl",
+      "size": 6727206,
+      "sha256": "51d2b40d526789528335de6f733bc73f879d9cf4b98ff45f167bb89e4ee78a12"
+    }
+  ]
+}

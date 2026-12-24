@@ -1,17 +1,37 @@
 # Ataraxos / Stratego 研究 — 完整会话归档
 
-**打包日期：** 2026-12-23（Asia/Shanghai）  
+**打包日期：** 2026-12-23（Asia/Shanghai）；**Phase 5–9 更新：** 2026-12-24  
 **主会话：** `session-b2aeab7a-67f0-454c-badb-8143a3562ee3`  
 **本次会话：** 6 个 turn，主会话 5,148 个事件 + 8 个 subagent 会话（共 17,770 个事件，快照时刻）
 
 这是把这一整次 DeepSeek Harness 研究 session 的**研究成果**和**完整会话内容**打成一个包的可审计归档：
 
-- `research/` — 最终研究成果：报告、代码、实验数据、图、审计、理论稿（412 个文件；另附加 1 个完整决策事件文件）
+- `research/` — 研究成果（627 个文件：Phase 1–4 的 413 个文件 + Phase 5–9 综合整理 1 个 + Phase 5–9 目录 213 个；另含 1 个完整决策事件文件）
 - `session/` — 主会话与 8 个 subagent 的 **完整原始事件流 JSONL**（包含 internal reasoning、所有工具调用/结果），以及可读版 dialogue 摘录
-- `MANIFEST.json`、`SHA256SUMS.txt` — 全包文件清单与校验
+- `MANIFEST.json`、`SHA256SUMS.txt` — 当前仓库研究/会话文件的清单与校验；Phase 5–9 另有各自目录内的 `MANIFEST.json`/`CHECKSUMS.txt`。原始 2026-12-23 冻结归档仍保存在 `ataraxos_research_session_2026-12-23.zip`。
 
 > 本归档是逐字可复现的会话记录：包含模型内部 reasoning 与工具输出，因此可能有长文本、重复与失败尝试。  
 > 已对本机 `.dsh/.credentials.yaml` 里的本地凭证值和常见 token 形态做扫描与脱敏（见 `session/redaction_report.json`）；不包含本机 GitHub token。
+
+---
+
+## 2026-12-24 更新：Phase 5–9
+
+在 2026-12-23 的 Phase 1–4 归档之上，追加了 2026-12-23/24 的 Phase 5–9 研究交付物：
+
+| 阶段 | 做法 | 结果 |
+|---|---|---|
+| Phase 5 | 公开 Ataraxos value head 做 1 步 afterstate 评估 | teacher **0.583**，同信念 openbook 0.192；模型使用/标签属 model access |
+| Phase 6 | 把 value head 状态价值蒸馏为程序 | 166 维 theory R² .876 / AUC .948；MLP R² .935 / AUC .950；在线 theory **0.308**、teacher 0.583；状态指标不等于决策质量 |
+| Phase 7 | 候选 Q 排序蒸馏（pairwise ranking） | CV pairwise_all top1 **.3243** / regret **.00883**；在线 **0.217** vs theory .308（p=.217） |
+| Phase 8 | 逐局失败复盘 + 官方 398 通道全局和 | 输局 45 vs 39；64% wipe-out；top2 丢失 37/45 vs 38/39；最差步 target BOMB 17/25 vs 15/25；official channel sum CV 未改善 |
+| Phase 9 | 学生自己 occupancy 的 on-policy Q/DAgger | 在线 **0.325（18–3–39）**；vs theory .308 +.017（p=.924），vs Phase 7 学生 .217 +.108（p=.099）；仍低于 policy mirror .517、teacher .583 |
+
+综合整理见 [`research/PHASE5_9_SYNTHESIS.md`](research/PHASE5_9_SYNTHESIS.md)。Phase 5–9 的详细报告在
+[`research/phase5/REPORT.md`](research/phase5/REPORT.md)、[`research/phase6/REPORT.md`](research/phase6/REPORT.md)、
+[`research/phase7/REPORT.md`](research/phase7/REPORT.md)、[`research/phase8/REPORT.md`](research/phase8/REPORT.md)、
+[`research/phase9/REPORT.md`](research/phase9/REPORT.md)。原始 session 事件流只覆盖 Phase 1–4；Phase 5–9 以
+报告、代码、数据、模型和分析文件的形式保存（未追加原始事件流）。
 
 ---
 
@@ -26,9 +46,11 @@
 | Phase 3 | 检验“对手太强/会及时换策略”假说；直接对决（候选 vs v1）；final2 机制重放 | Ataraxos 是固定 EMA 策略、不跨局适应；safety1 对 v1 打平 .500，search_openbook .575（不显著）；safety1 防守有效但被进攻代价抵消 |
 | Phase 4 | 回到 17 胜局 / 81 次被偷旗的逐局结构，提炼突破链、top2 分水岭、MINER 资本；实现理论指导的 HeuristicV3Agent 并 screen | 发现并纠正链统计 bug；v3 的 tie/ace/miner 等理论项在 10-pair screen 上未带来可靠提升（miner 硬罚反而更差），记录为负面结果与下一步 |
 
-**核心结论：** 我们实现了一个合法、可审计、无训练、可解释的启发式 agent，并跑完官方 Ataraxos policy-only 环境的探索性评测；最好合法条件约 **13–29% score**（依赖场景集；合并约 19.5%），**离 50% 很远**。这轮研究最重要的产出是逐局失败机制、被证伪的假设，以及下一版该做的理论项；不是“已经战胜 Ataraxos”。
+**核心结论（Phase 1–4，纯 LLM 启发式）：** 我们实现了一个合法、可审计、无训练、可解释的启发式 agent，并跑完官方 Ataraxos policy-only 环境的探索性评测；最好合法条件约 **13–29% score**（依赖场景集；合并约 19.5%），**离 50% 很远**。这轮研究最重要的产出是逐局失败机制、被证伪的假设，以及下一版该做的理论项；不是“已经战胜 Ataraxos”。
 
-**重要限定：** 本地对手是公开的 **Ataraxos-42400 EMA move network（policy-only，无 search、无 57.1M belief 网络）**；不是 2218 Elo 的完整 Ataraxos。setup 来自官方公开 EMA setup 池（T2）；openbook 使用公开 arrangement 池，属开卷信息，不是一般防泄漏的 closed-book 条件。
+**Phase 5–9 更新（model-access 蒸馏/排序/on-policy）：** 用公开 value head 作为 teacher/标签后，教师在线 0.583、蒸馏 theory 0.308、on-policy 微调 0.325（30 对/60 局，vs theory +0.017 不显著）；policy mirror 0.517 和 teacher 0.583 仍明显更高。**最好的无 value-head 部署程序是 on-policy 微调 ranker 0.325（蒸馏纯程序点估计），仍不是对完整 Ataraxos 的胜利；Phase 5 fresh holdout 上纯 LLM openbook 为 0.192（Phase 1 原 holdout 为 0.133，两者场景/seed 不同）。**
+
+**重要限定：** 本地对手是公开的 **Ataraxos-42400 EMA move network（policy-only，无 search、无 57.1M belief 网络）**；不是 2218 Elo 的完整 Ataraxos。setup 来自官方公开 EMA setup 池（T2）；openbook 使用公开 arrangement 池，属开卷信息，不是一般防泄漏的 closed-book 条件。Phase 5–9 的 teacher/标签来自公开 value head（model access），部署模型不加载 value head；on-policy 训练只用 dev10 的 20 局；Phase 5–9 的主 holdout 都是 30 对/60 局，多个差异不显著。
 
 ---
 
@@ -40,7 +62,13 @@
 4. [research/report_phase4.md](research/report_phase4.md) — 突破链理论、top2 分水岭、MINER 资本、v3
 5. [research/phase4/THEORY_OF_VICTORY.md](research/phase4/THEORY_OF_VICTORY.md) — 理论全文（附 [ERRATA_chain.md](research/phase4/ERRATA_chain.md)）
 6. [research/study/AUDIT.md](research/study/AUDIT.md) — 信息泄漏 / 公平性 / 复现性审计
-7. [session/README.md](session/README.md) — 完整会话事件的读法、文件说明、subagent 索引
+7. [research/PHASE5_9_SYNTHESIS.md](research/PHASE5_9_SYNTHESIS.md) — Phase 5–9 综合整理（value-head 蒸馏 → 排序 → on-policy DAgger）
+8. [research/phase5/REPORT.md](research/phase5/REPORT.md) — value head afterstate 评估；0.192→0.583
+9. [research/phase6/REPORT.md](research/phase6/REPORT.md) — value head 状态价值蒸馏；离线 R²/AUC 与在线/决策指标
+10. [research/phase7/REPORT.md](research/phase7/REPORT.md) — 候选 Q 排序蒸馏；CV 改善、在线未迁移
+11. [research/phase8/REPORT.md](research/phase8/REPORT.md) — 逐局失败复盘；[LOSS_ANALYSIS.md](research/phase8/LOSS_ANALYSIS.md)；官方通道实验
+12. [research/phase9/REPORT.md](research/phase9/REPORT.md) — on-policy Q/DAgger；在线 0.325
+13. [session/README.md](session/README.md) — 完整会话事件的读法、文件说明、subagent 索引
 
 ## 目录
 
@@ -49,11 +77,13 @@ ataraxos-research-session-2026-12-23/
 ├── README.md
 ├── MANIFEST.json
 ├── SHA256SUMS.txt
-├── research/                     # 412+1 files: reports, code, data, figures, audits
+├── research/                     # 627 files: Phase 1–4 + Phase 5–9
 │   ├── report.md ... report_phase4.md
+│   ├── PHASE5_9_SYNTHESIS.md     # Phase 5–9 综合整理
 │   ├── study/                    # agents (v1, v2, v3, search_v2), tests, audit
 │   ├── experiments/              # scenarios, results, analysis
 │   ├── phase2/ phase3/ phase4/   # analyses, patches, screens, theory
+│   ├── phase5/ phase6/ phase7/ phase8/ phase9/  # reports, code, data, models, figures
 │   ├── figures/ env/ scripts/ research/
 │   └── phase2/analysis/decision_events.jsonl  # full 32,631-decision evidence (27MB)
 └── session/
@@ -68,10 +98,11 @@ ataraxos-research-session-2026-12-23/
 
 ## 验证
 
-- 全包文件哈希见 `SHA256SUMS.txt`（每行 `SHA-256  path`）；结构/大小见 `MANIFEST.json`。
+- 当前仓库文件哈希见 `SHA256SUMS.txt`（每行 `SHA-256  path`）；结构/大小见 `MANIFEST.json`（不含 `.git`、归档 zip 和 `.gitattributes`；Phase 5–9 另有目录内清单）。
 - 主会话 JSONL 共 **5,148** 个事件（turn 1–6，2026-12-23 15:04→19:41 +08）；8 个 subagent 共 12,622 事件。
 - 所有 sessions 的 JSONL 解析通过；本地凭证值已用精确匹配替换（main 里 2 处），并扫描 `ghp_/github_pat_/sk-/xox*/PRIVATE KEY` 等 token 形态（0 命中，见 redaction report）。
-- 研究文件来自工作区最终交付版（`deliverables.zip`），并以原会话的 180 局/360 局/phase 2–4 数据为准。
+- Phase 1–4 研究文件来自工作区最终交付版（`deliverables.zip`），并以原会话的 180 局/360 局/phase 2–4 数据为准。
+- Phase 5–9 每个目录包含自己的 `MANIFEST.json`/`CHECKSUMS.txt`；根 `MANIFEST.json`/`SHA256SUMS.txt` 已按 2026-12-24 当前树重新生成。原始 2026-12-23 冻结归档在 `ataraxos_research_session_2026-12-23.zip`（其内部保留旧版清单/校验）。
 
 ## 复现入口
 
@@ -84,4 +115,4 @@ python phase2/scripts/replay_analysis.py --workers 4 --out-dir phase2/analysis
 # v3 screen: research/phase4/run_v3_screen.sh
 ```
 
-更多内容与限制请直接读四份报告；原始对话在 `session/` 中逐字可查。
+Phase 5–9 的代码/数据/结果分别在各 `research/phaseX/` 目录（`REPORT.md` 的“文件/复现”章节列出入口）；它们没有追加原始 session 事件流。更多内容与限制请直接读 Phase 1–4 与 Phase 5–9 报告；原始对话在 `session/` 中逐字可查。

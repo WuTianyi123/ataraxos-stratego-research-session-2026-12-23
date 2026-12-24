@@ -1,0 +1,678 @@
+{
+  "v1_openbook_dev10": {
+    "games": 20,
+    "rows": 2745,
+    "by_outcome": {
+      "win": {
+        "n_games": 4,
+        "start_value": 0.5067427139729261,
+        "mean_value": 0.536498428547268,
+        "last_value": 0.6775314089245512,
+        "min_value": 0.30286515038460493
+      },
+      "loss": {
+        "n_games": 16,
+        "start_value": 0.514244411373511,
+        "mean_value": 0.14381574604227113,
+        "last_value": 0.005373150853301922,
+        "min_value": 0.00532887819554162
+      }
+    },
+    "auc_start": 0.296875,
+    "auc_by_ply": {
+      "10": 0.421875,
+      "30": 0.796875,
+      "50": 0.96875,
+      "100": 0.9375,
+      "150": 0.96875,
+      "200": 0.984375
+    },
+    "auc_mean_value": 0.96875,
+    "auc_last_value": 1.0,
+    "before_top2_loss": {
+      "loss": {
+        "n": 11,
+        "prev_value_mean": 0.21747219278900462,
+        "prev_value_lt_0.25": 6,
+        "prev_value_lt_0.5": 10,
+        "five_before_mean": 0.27298847209154203
+      },
+      "draw": {
+        "n": 0,
+        "prev_value_mean": null,
+        "prev_value_lt_0.25": null,
+        "prev_value_lt_0.5": null,
+        "five_before_mean": null
+      },
+      "win": {
+        "n": 3,
+        "prev_value_mean": 0.7243174103399118,
+        "prev_value_lt_0.25": 0,
+        "prev_value_lt_0.5": 0,
+        "five_before_mean": 0.7277077709635099
+      }
+    },
+    "material_value_corr": 0.7967429972207024,
+    "positive_material_low_value": 160,
+    "large_positive_material_low_value": 73,
+    "delta_ours_mean": -0.0027050399267004328,
+    "delta_next_mean": 0.000426394594143828,
+    "worst_ours": [
+      {
+        "delta": -0.3250463530421257,
+        "game": "p0001_B",
+        "ply": 107,
+        "attacker": 8,
+        "target": -1,
+        "hidden": false
+      },
+      {
+        "delta": -0.30307137221097946,
+        "game": "p0004_A",
+        "ply": 42,
+        "attacker": 8,
+        "target": -1,
+        "hidden": false
+      },
+      {
+        "delta": -0.2543891444802284,
+        "game": "p0009_B",
+        "ply": 185,
+        "attacker": 7,
+        "target": 1,
+        "hidden": true
+      },
+      {
+        "delta": -0.24807588011026382,
+        "game": "p0004_A",
+        "ply": 66,
+        "attacker": 7,
+        "target": 2,
+        "hidden": true
+      },
+      {
+        "delta": -0.2457161843776703,
+        "game": "p0004_A",
+        "ply": 64,
+        "attacker": 7,
+        "target": -1,
+        "hidden": false
+      },
+      {
+        "delta": -0.21640456467866898,
+        "game": "p0004_A",
+        "ply": 68,
+        "attacker": 2,
+        "target": -1,
+        "hidden": false
+      },
+      {
+        "delta": -0.20501968264579773,
+        "game": "p0001_A",
+        "ply": 66,
+        "attacker": 9,
+        "target": -1,
+        "hidden": false
+      },
+      {
+        "delta": -0.2047351971268654,
+        "game": "p0004_A",
+        "ply": 70,
+        "attacker": 1,
+        "target": -1,
+        "hidden": false
+      },
+      {
+        "delta": -0.20311954617500305,
+        "game": "p0001_A",
+        "ply": 64,
+        "attacker": 8,
+        "target": 1,
+        "hidden": true
+      },
+      {
+        "delta": -0.20048388838768005,
+        "game": "p0009_B",
+        "ply": 177,
+        "attacker": 6,
+        "target": -1,
+        "hidden": false
+      }
+    ],
+    "worst_next": [
+      {
+        "delta": -0.6920525804162025,
+        "game": "p0003_A",
+        "ply": 290,
+        "attacker": 8,
+        "target": 3,
+        "hidden": true
+      },
+      {
+        "delta": -0.5658073369413614,
+        "game": "p0003_A",
+        "ply": 288,
+        "attacker": 8,
+        "target": -1,
+        "hidden": false
+      },
+      {
+        "delta": -0.5015548733063042,
+        "game": "p0002_B",
+        "ply": 179,
+        "attacker": 0,
+        "target": -1,
+        "hidden": false
+      },
+      {
+        "delta": -0.4462093636393547,
+        "game": "p0002_B",
+        "ply": 181,
+        "attacker": 6,
+        "target": -1,
+        "hidden": false
+      },
+      {
+        "delta": -0.41978518292307854,
+        "game": "p0003_A",
+        "ply": 284,
+        "attacker": 5,
+        "target": -1,
+        "hidden": false
+      },
+      {
+        "delta": -0.4155018385499716,
+        "game": "p0002_B",
+        "ply": 175,
+        "attacker": 1,
+        "target": -1,
+        "hidden": false
+      },
+      {
+        "delta": -0.3956756293773651,
+        "game": "p0002_B",
+        "ply": 173,
+        "attacker": 8,
+        "target": -1,
+        "hidden": false
+      },
+      {
+        "delta": -0.35938470624387264,
+        "game": "p0003_A",
+        "ply": 286,
+        "attacker": 3,
+        "target": -1,
+        "hidden": false
+      },
+      {
+        "delta": -0.349103270098567,
+        "game": "p0002_B",
+        "ply": 177,
+        "attacker": 1,
+        "target": -1,
+        "hidden": false
+      },
+      {
+        "delta": -0.34022294357419014,
+        "game": "p0002_B",
+        "ply": 171,
+        "attacker": 6,
+        "target": -1,
+        "hidden": false
+      }
+    ]
+  },
+  "value_openbook_dev10": {
+    "games": 20,
+    "rows": 3837,
+    "by_outcome": {
+      "win": {
+        "n_games": 13,
+        "start_value": 0.513159900617141,
+        "mean_value": 0.7535839220631054,
+        "last_value": 0.8610192706871133,
+        "min_value": 0.3796706388059717
+      },
+      "loss": {
+        "n_games": 7,
+        "start_value": 0.5119718185492924,
+        "mean_value": 0.22208681257522253,
+        "last_value": 0.014084102211719645,
+        "min_value": 0.012343328924284183
+      }
+    },
+    "auc_start": 0.5494505494505495,
+    "auc_by_ply": {
+      "10": 0.5714285714285714,
+      "30": 0.6043956043956044,
+      "50": 0.6483516483516484,
+      "100": 0.8351648351648352,
+      "150": 0.9010989010989011,
+      "200": 0.989010989010989
+    },
+    "auc_mean_value": 0.9230769230769231,
+    "auc_last_value": 1.0,
+    "before_top2_loss": {
+      "loss": {
+        "n": 6,
+        "prev_value_mean": 0.2398026220422859,
+        "prev_value_lt_0.25": 4,
+        "prev_value_lt_0.5": 5,
+        "five_before_mean": 0.25150430761277676
+      },
+      "draw": {
+        "n": 0,
+        "prev_value_mean": null,
+        "prev_value_lt_0.25": null,
+        "prev_value_lt_0.5": null,
+        "five_before_mean": null
+      },
+      "win": {
+        "n": 6,
+        "prev_value_mean": 0.8124184013189127,
+        "prev_value_lt_0.25": 0,
+        "prev_value_lt_0.5": 1,
+        "five_before_mean": 0.7304499982468163
+      }
+    },
+    "material_value_corr": 0.8991697209266826,
+    "positive_material_low_value": 33,
+    "large_positive_material_low_value": 7,
+    "delta_ours_mean": 0.01938261673425077,
+    "delta_next_mean": -0.018667183176228327,
+    "worst_ours": [
+      {
+        "delta": -0.18567341566085815,
+        "game": "p0000_A",
+        "ply": 10,
+        "attacker": 9,
+        "target": -1,
+        "hidden": false
+      },
+      {
+        "delta": -0.16379650309681892,
+        "game": "p0000_A",
+        "ply": 14,
+        "attacker": 4,
+        "target": -1,
+        "hidden": false
+      },
+      {
+        "delta": -0.14986029267311096,
+        "game": "p0002_A",
+        "ply": 98,
+        "attacker": 1,
+        "target": -1,
+        "hidden": false
+      },
+      {
+        "delta": -0.14267559349536896,
+        "game": "p0009_B",
+        "ply": 431,
+        "attacker": 9,
+        "target": -1,
+        "hidden": false
+      },
+      {
+        "delta": -0.13396039605140686,
+        "game": "p0002_A",
+        "ply": 120,
+        "attacker": 0,
+        "target": -1,
+        "hidden": false
+      },
+      {
+        "delta": -0.1289731189608574,
+        "game": "p0000_A",
+        "ply": 16,
+        "attacker": 2,
+        "target": -1,
+        "hidden": false
+      },
+      {
+        "delta": -0.12653335183858871,
+        "game": "p0000_A",
+        "ply": 12,
+        "attacker": 4,
+        "target": -1,
+        "hidden": false
+      },
+      {
+        "delta": -0.12484356760978699,
+        "game": "p0002_A",
+        "ply": 144,
+        "attacker": 1,
+        "target": 7,
+        "hidden": true
+      },
+      {
+        "delta": -0.11982328444719315,
+        "game": "p0002_A",
+        "ply": 102,
+        "attacker": 1,
+        "target": -1,
+        "hidden": false
+      },
+      {
+        "delta": -0.11482743173837662,
+        "game": "p0000_A",
+        "ply": 38,
+        "attacker": 1,
+        "target": -1,
+        "hidden": false
+      }
+    ],
+    "worst_next": [
+      {
+        "delta": -0.969153711135732,
+        "game": "p0002_B",
+        "ply": 219,
+        "attacker": 6,
+        "target": -1,
+        "hidden": false
+      },
+      {
+        "delta": -0.9503360994858667,
+        "game": "p0002_B",
+        "ply": 211,
+        "attacker": 9,
+        "target": -1,
+        "hidden": false
+      },
+      {
+        "delta": -0.9417900488188025,
+        "game": "p0002_B",
+        "ply": 217,
+        "attacker": 2,
+        "target": -1,
+        "hidden": false
+      },
+      {
+        "delta": -0.914771975891199,
+        "game": "p0002_B",
+        "ply": 213,
+        "attacker": 2,
+        "target": -1,
+        "hidden": false
+      },
+      {
+        "delta": -0.9143924254458398,
+        "game": "p0008_A",
+        "ply": 428,
+        "attacker": 7,
+        "target": -1,
+        "hidden": false
+      },
+      {
+        "delta": -0.90948993928032,
+        "game": "p0002_B",
+        "ply": 215,
+        "attacker": 2,
+        "target": -1,
+        "hidden": false
+      },
+      {
+        "delta": -0.8191439472138882,
+        "game": "p0007_B",
+        "ply": 273,
+        "attacker": 3,
+        "target": -1,
+        "hidden": false
+      },
+      {
+        "delta": -0.7756615504622459,
+        "game": "p0007_B",
+        "ply": 275,
+        "attacker": 5,
+        "target": -1,
+        "hidden": false
+      },
+      {
+        "delta": -0.7381865255301818,
+        "game": "p0002_B",
+        "ply": 195,
+        "attacker": 2,
+        "target": -1,
+        "hidden": false
+      },
+      {
+        "delta": -0.6808182003442198,
+        "game": "p0002_B",
+        "ply": 197,
+        "attacker": 2,
+        "target": -1,
+        "hidden": false
+      }
+    ]
+  },
+  "v1_openbook_holdout30": {
+    "games": 60,
+    "rows": 10384,
+    "by_outcome": {
+      "win": {
+        "n_games": 11,
+        "start_value": 0.5171626467596401,
+        "mean_value": 0.7142071586930934,
+        "last_value": 0.7680313971359283,
+        "min_value": 0.3083770356395028
+      },
+      "draw": {
+        "n_games": 1,
+        "start_value": 0.5133617669343948,
+        "mean_value": 0.8711108455792819,
+        "last_value": 0.9939520533662289,
+        "min_value": 0.3869391158223152
+      },
+      "loss": {
+        "n_games": 48,
+        "start_value": 0.5204066368751228,
+        "mean_value": 0.15319232563032603,
+        "last_value": 0.02074171118662586,
+        "min_value": 0.008793997488889241
+      }
+    },
+    "auc_start": 0.437847866419295,
+    "auc_by_ply": {
+      "10": 0.48608534322820035,
+      "30": 0.7977736549165121,
+      "50": 0.849721706864564,
+      "100": 0.9183673469387755,
+      "150": 0.9406307977736549,
+      "200": 0.9684601113172542
+    },
+    "auc_mean_value": 0.9499072356215214,
+    "auc_last_value": 0.9777365491651205,
+    "before_top2_loss": {
+      "loss": {
+        "n": 46,
+        "prev_value_mean": 0.21303024542841897,
+        "prev_value_lt_0.25": 32,
+        "prev_value_lt_0.5": 40,
+        "five_before_mean": 0.22148147672313548
+      },
+      "draw": {
+        "n": 1,
+        "prev_value_mean": 0.8214177042245865,
+        "prev_value_lt_0.25": 0,
+        "prev_value_lt_0.5": 0,
+        "five_before_mean": 0.9534637220203876
+      },
+      "win": {
+        "n": 4,
+        "prev_value_mean": 0.8925177306809928,
+        "prev_value_lt_0.25": 0,
+        "prev_value_lt_0.5": 0,
+        "five_before_mean": 0.9210955110029317
+      }
+    },
+    "material_value_corr": 0.8663815544787132,
+    "positive_material_low_value": 456,
+    "large_positive_material_low_value": 217,
+    "delta_ours_mean": -0.00567359925108003,
+    "delta_next_mean": 0.0037782150589289964,
+    "worst_ours": [
+      {
+        "delta": -0.4780694912187755,
+        "game": "p0006_B",
+        "ply": 509,
+        "attacker": 2,
+        "target": -1,
+        "hidden": false
+      },
+      {
+        "delta": -0.38748040795326233,
+        "game": "p0013_A",
+        "ply": 14,
+        "attacker": 8,
+        "target": 4,
+        "hidden": true
+      },
+      {
+        "delta": -0.3796125501394272,
+        "game": "p0014_B",
+        "ply": 7,
+        "attacker": 8,
+        "target": 9,
+        "hidden": true
+      },
+      {
+        "delta": -0.37608468905091286,
+        "game": "p0022_A",
+        "ply": 22,
+        "attacker": 9,
+        "target": 6,
+        "hidden": true
+      },
+      {
+        "delta": -0.3535153269767761,
+        "game": "p0014_A",
+        "ply": 8,
+        "attacker": 8,
+        "target": 9,
+        "hidden": true
+      },
+      {
+        "delta": -0.3411066085100174,
+        "game": "p0006_A",
+        "ply": 104,
+        "attacker": 2,
+        "target": -1,
+        "hidden": false
+      },
+      {
+        "delta": -0.30250265449285507,
+        "game": "p0027_B",
+        "ply": 63,
+        "attacker": 9,
+        "target": 7,
+        "hidden": false
+      },
+      {
+        "delta": -0.26135382801294327,
+        "game": "p0019_B",
+        "ply": 23,
+        "attacker": 7,
+        "target": 8,
+        "hidden": true
+      },
+      {
+        "delta": -0.26042571663856506,
+        "game": "p0015_B",
+        "ply": 37,
+        "attacker": 9,
+        "target": 4,
+        "hidden": true
+      },
+      {
+        "delta": -0.2595056742429733,
+        "game": "p0012_B",
+        "ply": 23,
+        "attacker": 7,
+        "target": 11,
+        "hidden": true
+      }
+    ],
+    "worst_next": [
+      {
+        "delta": -0.9812442912370898,
+        "game": "p0005_B",
+        "ply": 301,
+        "attacker": 1,
+        "target": -1,
+        "hidden": false
+      },
+      {
+        "delta": -0.3962815065169707,
+        "game": "p0010_A",
+        "ply": 276,
+        "attacker": 5,
+        "target": -1,
+        "hidden": false
+      },
+      {
+        "delta": -0.371361224912107,
+        "game": "p0006_B",
+        "ply": 207,
+        "attacker": 6,
+        "target": -1,
+        "hidden": false
+      },
+      {
+        "delta": -0.3494214406237006,
+        "game": "p0006_B",
+        "ply": 205,
+        "attacker": 6,
+        "target": -1,
+        "hidden": false
+      },
+      {
+        "delta": -0.3487291233614087,
+        "game": "p0006_B",
+        "ply": 201,
+        "attacker": 6,
+        "target": -1,
+        "hidden": false
+      },
+      {
+        "delta": -0.3430720145988744,
+        "game": "p0005_B",
+        "ply": 235,
+        "attacker": 0,
+        "target": 9,
+        "hidden": false
+      },
+      {
+        "delta": -0.33439103700220585,
+        "game": "p0006_B",
+        "ply": 203,
+        "attacker": 6,
+        "target": -1,
+        "hidden": false
+      },
+      {
+        "delta": -0.3306443181645591,
+        "game": "p0005_B",
+        "ply": 273,
+        "attacker": 1,
+        "target": 8,
+        "hidden": false
+      },
+      {
+        "delta": -0.3249261695891619,
+        "game": "p0006_B",
+        "ply": 199,
+        "attacker": 2,
+        "target": -1,
+        "hidden": false
+      },
+      {
+        "delta": -0.3194439820945263,
+        "game": "p0006_B",
+        "ply": 209,
+        "attacker": 6,
+        "target": -1,
+        "hidden": false
+      }
+    ]
+  }
+}

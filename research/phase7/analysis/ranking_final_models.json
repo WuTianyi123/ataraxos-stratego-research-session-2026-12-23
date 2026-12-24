@@ -1,0 +1,44 @@
+{
+  "mse_q": {
+    "file": "phase7/models/ranking_mse_q_linear.npz",
+    "calibration": [
+      1.0000143440720484,
+      -6.76121860804815e-06
+    ]
+  },
+  "pairwise_all": {
+    "file": "phase7/models/ranking_pairwise_all_linear.npz",
+    "calibration": [
+      0.009247941156288542,
+      0.4713599522083412
+    ]
+  },
+  "pairwise_margin": {
+    "file": "phase7/models/ranking_pairwise_margin_linear.npz",
+    "calibration": [
+      0.01087873180041822,
+      0.47136008540573787
+    ]
+  },
+  "pairwise_top": {
+    "file": "phase7/models/ranking_pairwise_top_linear.npz",
+    "calibration": [
+      0.02017300368472354,
+      0.47136013120309406
+    ]
+  },
+  "listnet": {
+    "file": "phase7/models/ranking_listnet_linear.npz",
+    "calibration": [
+      0.09338070524618067,
+      0.47134634865683256
+    ]
+  },
+  "top1": {
+    "file": "phase7/models/ranking_top1_linear.npz",
+    "calibration": [
+      0.1905954926537,
+      0.4715743499169252
+    ]
+  }
+}

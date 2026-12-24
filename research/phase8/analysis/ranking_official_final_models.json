@@ -1,0 +1,23 @@
+{
+  "mse_q": {
+    "file": "phase8/models/ranking_mse_q_official_linear.npz",
+    "calibration": [
+      1.0000179893954297,
+      -8.4794773929377e-06
+    ]
+  },
+  "pairwise_all": {
+    "file": "phase8/models/ranking_pairwise_all_official_linear.npz",
+    "calibration": [
+      0.010217113518134886,
+      0.4713599676652388
+    ]
+  },
+  "pairwise_margin": {
+    "file": "phase8/models/ranking_pairwise_margin_official_linear.npz",
+    "calibration": [
+      0.014651184163351833,
+      0.4713601745923487
+    ]
+  }
+}

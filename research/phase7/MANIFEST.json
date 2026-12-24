@@ -1,0 +1,236 @@
+{
+  "schema": "phase7-manifest-v1",
+  "n_files": 46,
+  "files": [
+    {
+      "path": "CHECKSUMS.txt",
+      "size": 4410,
+      "sha256": "462aff8e0f0df7d2c8f3872cbcff50d271b426a9a8111a2e01e105e380c791c8"
+    },
+    {
+      "path": "README.md",
+      "size": 2839,
+      "sha256": "1f2be3c2d6fc66871a163fa416ef8a5c97130576280f06b09d251ba2f240440c"
+    },
+    {
+      "path": "REPORT.md",
+      "size": 16418,
+      "sha256": "68301fc5d47d2565954d5cf6c05aa0aa54aa31905ccd39667bf8a2679d83d592"
+    },
+    {
+      "path": "SUMMARY_FOR_FEISHU.md",
+      "size": 4615,
+      "sha256": "16c07dff82a44bc6ccb6eeeeb34d7907aa90eb4a6e7b5f8097bd7ce1091cc7d7"
+    },
+    {
+      "path": "analyze_cv_paired.py",
+      "size": 4776,
+      "sha256": "adc9f1a672962f443bff35aaffbc69dc88a18239b19232b6a7227a86481fce43"
+    },
+    {
+      "path": "analyze_losses.py",
+      "size": 11845,
+      "sha256": "1a734b270ed11aba4f3e9a10af1d2deda1d645b57b2da6a5b309c02b95876c42"
+    },
+    {
+      "path": "analyze_online.py",
+      "size": 2196,
+      "sha256": "d787208d3d152c2a52d1674bb8b8ba945d1b64d2024c8c7c310ea8c99232859a"
+    },
+    {
+      "path": "plot_ranking_cv.py",
+      "size": 1428,
+      "sha256": "afea017461cf0ef98f20126be4f3b264b73a4894bf0e32af6e03b099d5723e0a"
+    },
+    {
+      "path": "train_ranking_models.py",
+      "size": 13857,
+      "sha256": "ae092b1ce46804be2e8644e7de1c5ee3902dc6f3d31044ab9357005f5dc2be34"
+    },
+    {
+      "path": "train_theory_init_ranker.py",
+      "size": 5782,
+      "sha256": "d123204ed6adba018711d114b4e0352a72142106f3b1fe76c037fe24522f6969"
+    },
+    {
+      "path": "figures/ranking_cv_models.png",
+      "size": 69966,
+      "sha256": "37a3abd4a3b2f0ef01cfb01d785011372bc4adafc0de339aa52c3724dcbe0fde"
+    },
+    {
+      "path": "models/ranking_listnet_linear.npz",
+      "size": 14114,
+      "sha256": "903792814d766531c59c237922670243e511b732a1cef36b150ece8fdd2d8c20"
+    },
+    {
+      "path": "models/ranking_mse_q_linear.npz",
+      "size": 14190,
+      "sha256": "7d28f514103c03de4abc71434c19dbf10d4da2829c2cc37621960f0659d7def3"
+    },
+    {
+      "path": "models/ranking_pairwise_all_linear.npz",
+      "size": 14130,
+      "sha256": "e2663356b34744920b5d2055820c5db2053fb4ecba3fa421af46bcde16f915c2"
+    },
+    {
+      "path": "models/ranking_pairwise_all_theory_init_linear.npz",
+      "size": 13388,
+      "sha256": "dd128dfa46df0767f760aba175c5dec4bd16f2d9ce0e8c0349dffc0cd6f89360"
+    },
+    {
+      "path": "models/ranking_pairwise_margin_linear.npz",
+      "size": 14131,
+      "sha256": "e0503f0e724f2b0ad9c3b27cd012c2c94a6b46e12d95806a9c338f6b3098b1ee"
+    },
+    {
+      "path": "models/ranking_pairwise_top_linear.npz",
+      "size": 14132,
+      "sha256": "f3dc9003c6ffb554b31aa91a01b811f77ad0418c7152b2de98db2f5a8bd6728c"
+    },
+    {
+      "path": "models/ranking_top1_linear.npz",
+      "size": 14107,
+      "sha256": "8c2f3c35fa554fd6c2bb8bd75d346e3d0c7201af58ce42161a9e7e74d963bb87"
+    },
+    {
+      "path": "code/analyze_cv_paired.py",
+      "size": 4776,
+      "sha256": "adc9f1a672962f443bff35aaffbc69dc88a18239b19232b6a7227a86481fce43"
+    },
+    {
+      "path": "code/analyze_online.py",
+      "size": 2196,
+      "sha256": "d787208d3d152c2a52d1674bb8b8ba945d1b64d2024c8c7c310ea8c99232859a"
+    },
+    {
+      "path": "code/diagnostic_value.py",
+      "size": 3772,
+      "sha256": "97e9ee42b116e368e552ec7414ae08eb979d7f7ffb74052d94f8c8393d811584"
+    },
+    {
+      "path": "code/plot_ranking_cv.py",
+      "size": 1428,
+      "sha256": "afea017461cf0ef98f20126be4f3b264b73a4894bf0e32af6e03b099d5723e0a"
+    },
+    {
+      "path": "code/q_features_probe.py",
+      "size": 6046,
+      "sha256": "ca77f518f524ba933f9c15b9d9819b14fe0f891eb58cc0813dc8fa2e34c35a66"
+    },
+    {
+      "path": "code/train_ranking_models.py",
+      "size": 13857,
+      "sha256": "ae092b1ce46804be2e8644e7de1c5ee3902dc6f3d31044ab9357005f5dc2be34"
+    },
+    {
+      "path": "code/train_theory_init_ranker.py",
+      "size": 5782,
+      "sha256": "d123204ed6adba018711d114b4e0352a72142106f3b1fe76c037fe24522f6969"
+    },
+    {
+      "path": "analysis/losses.log",
+      "size": 6733,
+      "sha256": "4344c2505a66462323cb4cbd827935b07569c03fc445ed736cdf0f0e06697708"
+    },
+    {
+      "path": "analysis/losses_ranking_loss_table.md",
+      "size": 8787,
+      "sha256": "27bc9a806a01853d3f18ce13bd743eb289b0ccd2db6694fd20926f4c01a61944"
+    },
+    {
+      "path": "analysis/losses_ranking_per_game.json",
+      "size": 75480,
+      "sha256": "80dd8779ea71d253951988e4c0cd454e3c8050a14a08c0e2ec8bb242293ce27c"
+    },
+    {
+      "path": "analysis/losses_ranking_summary.json",
+      "size": 19740,
+      "sha256": "d59786c0f1f9573fde9f23e8a8ff68d42e23ced251cd2b685ebef00605930130"
+    },
+    {
+      "path": "analysis/losses_theory_loss_table.md",
+      "size": 7609,
+      "sha256": "a82e9f13ffc2134dda0e20183caa36e81c2ce033079fddb84c10de0cec68c928"
+    },
+    {
+      "path": "analysis/losses_theory_per_game.json",
+      "size": 75052,
+      "sha256": "2b7523ef2ad55a554165f08efeac2676667b0671f058d2194f870f2f5e70920d"
+    },
+    {
+      "path": "analysis/losses_theory_summary.json",
+      "size": 19286,
+      "sha256": "e1e68d37a1e616191bf8d4c01dd05734fcfa37f3aa2b1fbf4c2a873ba7d9fd9a"
+    },
+    {
+      "path": "analysis/online_ranking.log",
+      "size": 3953,
+      "sha256": "186ab71e814ce5a0bafa0b463247453fc60603af36a88244f5704b01f66c43a3"
+    },
+    {
+      "path": "analysis/online_ranking_pairwise_all.json",
+      "size": 3952,
+      "sha256": "8f191f7c4eb87226314285ec81eac9f2d3a65bdf99eb000012cb321222573127"
+    },
+    {
+      "path": "analysis/ranking_cv.json",
+      "size": 19458,
+      "sha256": "cb290743d50d006b10681642b111450428e92c5618c5c2825252ac036176b55a"
+    },
+    {
+      "path": "analysis/ranking_cv.log",
+      "size": 2201,
+      "sha256": "39ad755605aef1ebde8e309c74ce24a32f736dbe26b909f49b1f8a9e33af0bfd"
+    },
+    {
+      "path": "analysis/ranking_cv_paired.json",
+      "size": 9086,
+      "sha256": "d209339b3cb41d12bbd96b9bedb58d558236efee0052f153f688ac4fd8e58b80"
+    },
+    {
+      "path": "analysis/ranking_cv_preds.npz",
+      "size": 1984419,
+      "sha256": "08ccc47ceccf7f580b983593035fe0ed2093795ea54b4d6af69a9a18bdc5f127"
+    },
+    {
+      "path": "analysis/ranking_final.log",
+      "size": 643,
+      "sha256": "3cef624fe3967381027830b03f4a380b0dbfd406034919490bae29860d81a25d"
+    },
+    {
+      "path": "analysis/ranking_final_models.json",
+      "size": 960,
+      "sha256": "286aa15cfff8555c064367b95481f94affe5f83dc18d1afc952d4288151ae2de"
+    },
+    {
+      "path": "analysis/ranking_theory_init.log",
+      "size": 723,
+      "sha256": "456dad4adf561bee700a130f07ac72a6b056da13326fd87a6c46173c4239d9e3"
+    },
+    {
+      "path": "analysis/ranking_theory_init_cv.json",
+      "size": 3254,
+      "sha256": "ed447f936727d170dcd94698c16e9d9846e475ba74c9670d01ea132f716fe225"
+    },
+    {
+      "path": "analysis/ranking_theory_init_preds.npz",
+      "size": 361176,
+      "sha256": "1375fa1c974a425d5dc2b353d1caac38a9b8278e02d476f5af4d73f7e0f7bf60"
+    },
+    {
+      "path": "results/holdout_ranked_pairwise_all.jsonl",
+      "size": 219060,
+      "sha256": "0079d3d278e88481c4ae24e75f1fac7547570521a16d3a23fe16007973f6df1b"
+    },
+    {
+      "path": "results/q_features_dev.npz",
+      "size": 931437,
+      "sha256": "90412d8726a0c5663f51f0688b6f08ca2b67e9ca823a377038dcfbd3a2067aaf"
+    },
+    {
+      "path": "results/q_features_dev_meta.json",
+      "size": 1428159,
+      "sha256": "ad28d2f190809966dc0dc8a2cd771e697c4e9301c22ac0b5429ddc9068221185"
+    }
+  ]
+}

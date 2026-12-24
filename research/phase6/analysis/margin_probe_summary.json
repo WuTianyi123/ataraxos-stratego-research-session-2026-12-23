@@ -1,0 +1,28 @@
+{
+  "source": "scripts_new/teacher_margin_probe.py (dev10 pairs 0-4, teacher ValueSearchAgent openbook topK=12 W=8)",
+  "n_decisions": 1466,
+  "n_games": 10,
+  "value_margin": {
+    "mean": 0.010457520417635308,
+    "median": 0.0015156567096710205,
+    "q10": 8.320808410644531e-05,
+    "q25": 0.00030383653938770294,
+    "q75": 0.005996840074658394,
+    "q90": 0.021995633840560913,
+    "q95": 0.050868451595306396,
+    "q99": 0.1385197132825851,
+    "lt_0.01": 0.8171896316507503,
+    "lt_0.05": 0.9495225102319236,
+    "lt_0.10": 0.9815825375170532,
+    "lt_0.14": 0.990450204638472
+  },
+  "base_margin_median": 0.8675,
+  "teacher_changed_from_v1_top1": 0.878581173260573,
+  "model_rmse_dev": {
+    "theory_all": 0.139,
+    "theory_value_openbook": 0.156,
+    "mlp_all": 0.1,
+    "mlp_value_openbook": 0.112
+  },
+  "note": "state-value RMSE and candidate value margin are on the expected-score scale; Q-difference error may be smaller than absolute RMSE due to correlated errors, but the online results confirm ranking failure."
+}

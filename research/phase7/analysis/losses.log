@@ -1,0 +1,209 @@
+ranking pairwise_all {
+  "n_games": 60,
+  "by_outcome": {
+    "win": {
+      "n": 11,
+      "termination": {
+        "wipe_out": 5,
+        "flag_capture": 6
+      },
+      "plies_median": 175.0,
+      "plies_mean": 213.0,
+      "value_start_mean": 0.5138435939496214,
+      "value_mean_mean": 0.5376028872940888,
+      "value_last_mean": 0.7192908210457641,
+      "value_min_mean": 0.3633544241840189,
+      "first_below_0.5_median": 12.0,
+      "top2_lost_n": 3,
+      "top2_loss_median_ply": 148.0,
+      "material_last_mean": 21.5,
+      "material_last_median": 20.0
+    },
+    "draw": {
+      "n": 4,
+      "termination": {
+        "battle_timeout": 4
+      },
+      "plies_median": 518.5,
+      "plies_mean": 552.25,
+      "value_start_mean": 0.5214870851486921,
+      "value_mean_mean": 0.8376748615213498,
+      "value_last_mean": 0.7660385223571211,
+      "value_min_mean": 0.44947744719684124,
+      "first_below_0.5_median": 12.5,
+      "top2_lost_n": 2,
+      "top2_loss_median_ply": 176.5,
+      "material_last_mean": 20.125,
+      "material_last_median": 20.25
+    },
+    "loss": {
+      "n": 45,
+      "termination": {
+        "wipe_out": 29,
+        "flag_capture": 16
+      },
+      "plies_median": 739.0,
+      "plies_mean": 865.6666666666666,
+      "value_start_mean": 0.5209653683834605,
+      "value_mean_mean": 0.21876279494777462,
+      "value_last_mean": 0.03416750903739335,
+      "value_min_mean": 0.02256933415289192,
+      "first_below_0.5_median": 21.0,
+      "top2_lost_n": 37,
+      "top2_loss_median_ply": 237.0,
+      "material_last_mean": -17.488888888888887,
+      "material_last_median": -22.0
+    }
+  },
+  "loss_by_termination": {
+    "flag_capture": {
+      "n": 16,
+      "plies_median": 705.0,
+      "value_start_mean": 0.518478175625205,
+      "value_min_mean": 0.04490327224812063,
+      "value_last_mean": 0.06896893949488003,
+      "first_below_0.5_median": 13.0,
+      "top2_lost_n": 12,
+      "material_last_mean": -8.5625
+    },
+    "wipe_out": {
+      "n": 29,
+      "plies_median": 814.0,
+      "value_start_mean": 0.5223376126638775,
+      "value_min_mean": 0.010247161410696773,
+      "value_last_mean": 0.014966719819469666,
+      "first_below_0.5_median": 23.0,
+      "top2_lost_n": 25,
+      "material_last_mean": -22.413793103448278
+    }
+  },
+  "failure_signatures": {
+    "wipe_out|mat_lt-10": 26,
+    "collapse|below05_by100": 40,
+    "top2|lost": 37,
+    "flag_capture|mat_ge0": 4,
+    "flag_capture|mat_lt0": 12,
+    "top2|kept": 8,
+    "wipe_out|mat_ge0": 1,
+    "collapse|below05_100_300": 4,
+    "wipe_out|mat_m10_0": 2,
+    "collapse|below05_300_600": 1
+  },
+  "loss_signature_counts": {
+    "wipe_out|mat-|top2_lost|lt.25_300_600": 6,
+    "wipe_out|mat-|top2_lost|lt.25_100_300": 15,
+    "flag_capture|mat+|top2_lost|lt.25_100_300": 1,
+    "flag_capture|mat-|top2_lost|lt.25_100_300": 8,
+    "flag_capture|mat+|top2_kept|lt.25_300_600": 1,
+    "wipe_out|mat-|top2_lost|lt.25_by100": 4,
+    "flag_capture|mat-|top2_lost|lt.25_by100": 3,
+    "wipe_out|mat-|top2_kept|lt.25_by100": 1,
+    "flag_capture|mat-|top2_kept|lt.25_by100": 1,
+    "wipe_out|mat-|top2_kept|lt.25_100_300": 1,
+    "wipe_out|mat+|top2_kept|lt.25_300_600": 1,
+    "flag_capture|mat+|top2_kept|lt.25_100_300": 1,
+    "flag_capture|mat+|top2_kept|never_lt.25": 1,
+    "wipe_out|mat-|top2_kept|lt.25_300_600": 1
+  }
+}
+wrote /home/wtyopenclaw/project/西洋陆军棋研究/work/root/phase7/analysis/losses_ranking_summary.json /home/wtyopenclaw/project/西洋陆军棋研究/work/root/phase7/analysis/losses_ranking_loss_table.md
+theory (Phase 6 pure program) {
+  "n_games": 60,
+  "by_outcome": {
+    "win": {
+      "n": 16,
+      "termination": {
+        "flag_capture": 6,
+        "wipe_out": 10
+      },
+      "plies_median": 145.0,
+      "plies_mean": 193.375,
+      "value_start_mean": 0.5216235066764057,
+      "value_mean_mean": 0.605307057424898,
+      "value_last_mean": 0.735684140063313,
+      "value_min_mean": 0.3536527148244204,
+      "first_below_0.5_median": 6.0,
+      "top2_lost_n": 4,
+      "top2_loss_median_ply": 161.5,
+      "material_last_mean": 30.6875,
+      "material_last_median": 27.0
+    },
+    "draw": {
+      "n": 5,
+      "termination": {
+        "battle_timeout": 5
+      },
+      "plies_median": 631.0,
+      "plies_mean": 603.8,
+      "value_start_mean": 0.5198882147669792,
+      "value_mean_mean": 0.8391371732585713,
+      "value_last_mean": 0.7874779425561428,
+      "value_min_mean": 0.41454976201057436,
+      "first_below_0.5_median": 7.0,
+      "top2_lost_n": 1,
+      "top2_loss_median_ply": 155.0,
+      "material_last_mean": 28.0,
+      "material_last_median": 22.5
+    },
+    "loss": {
+      "n": 39,
+      "termination": {
+        "flag_capture": 14,
+        "wipe_out": 25
+      },
+      "plies_median": 590.0,
+      "plies_mean": 644.974358974359,
+      "value_start_mean": 0.5188782633497164,
+      "value_mean_mean": 0.21103756310450555,
+      "value_last_mean": 0.008143228938420996,
+      "value_min_mean": 0.008050927377786512,
+      "first_below_0.5_median": 9.0,
+      "top2_lost_n": 38,
+      "top2_loss_median_ply": 107.5,
+      "material_last_mean": -22.923076923076923,
+      "material_last_median": -23.5
+    }
+  },
+  "loss_by_termination": {
+    "flag_capture": {
+      "n": 14,
+      "plies_median": 633.0,
+      "value_start_mean": 0.5171386381345136,
+      "value_min_mean": 0.0026547781152268207,
+      "value_last_mean": 0.002741639317329308,
+      "first_below_0.5_median": 12.0,
+      "top2_lost_n": 14,
+      "material_last_mean": -26.071428571428573
+    },
+    "wipe_out": {
+      "n": 25,
+      "plies_median": 590.0,
+      "value_start_mean": 0.5198524534702301,
+      "value_min_mean": 0.011072770964819938,
+      "value_last_mean": 0.011168119126232341,
+      "first_below_0.5_median": 6.0,
+      "top2_lost_n": 24,
+      "material_last_mean": -21.16
+    }
+  },
+  "failure_signatures": {
+    "flag_capture|mat_lt0": 14,
+    "collapse|below05_by100": 37,
+    "top2|lost": 38,
+    "wipe_out|mat_lt-10": 24,
+    "collapse|below05_100_300": 2,
+    "top2|kept": 1,
+    "wipe_out|mat_ge0": 1
+  },
+  "loss_signature_counts": {
+    "flag_capture|mat-|top2_lost|lt.25_100_300": 8,
+    "wipe_out|mat-|top2_lost|lt.25_by100": 11,
+    "wipe_out|mat-|top2_lost|lt.25_300_600": 2,
+    "wipe_out|mat-|top2_lost|lt.25_100_300": 10,
+    "flag_capture|mat-|top2_lost|lt.25_by100": 5,
+    "wipe_out|mat-|top2_kept|lt.25_300_600": 1,
+    "flag_capture|mat-|top2_lost|lt.25_300_600": 1,
+    "wipe_out|mat+|top2_lost|lt.25_300_600": 1
+  }
+}
+wrote /home/wtyopenclaw/project/西洋陆军棋研究/work/root/phase7/analysis/losses_theory_summary.json /home/wtyopenclaw/project/西洋陆军棋研究/work/root/phase7/analysis/losses_theory_loss_table.md

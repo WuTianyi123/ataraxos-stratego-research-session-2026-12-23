@@ -1,0 +1,142 @@
+[
+  {
+    "game_id": "p0000_A",
+    "pair_id": 0,
+    "color": 0,
+    "outcome": 1,
+    "plies": 343
+  },
+  {
+    "game_id": "p0000_B",
+    "pair_id": 0,
+    "color": 1,
+    "outcome": -1,
+    "plies": 765
+  },
+  {
+    "game_id": "p0001_A",
+    "pair_id": 1,
+    "color": 0,
+    "outcome": 1,
+    "plies": 207
+  },
+  {
+    "game_id": "p0001_B",
+    "pair_id": 1,
+    "color": 1,
+    "outcome": 1,
+    "plies": 302
+  },
+  {
+    "game_id": "p0002_A",
+    "pair_id": 2,
+    "color": 0,
+    "outcome": -1,
+    "plies": 250
+  },
+  {
+    "game_id": "p0002_B",
+    "pair_id": 2,
+    "color": 1,
+    "outcome": -1,
+    "plies": 221
+  },
+  {
+    "game_id": "p0003_A",
+    "pair_id": 3,
+    "color": 0,
+    "outcome": 1,
+    "plies": 77
+  },
+  {
+    "game_id": "p0003_B",
+    "pair_id": 3,
+    "color": 1,
+    "outcome": 1,
+    "plies": 112
+  },
+  {
+    "game_id": "p0004_A",
+    "pair_id": 4,
+    "color": 0,
+    "outcome": 1,
+    "plies": 205
+  },
+  {
+    "game_id": "p0004_B",
+    "pair_id": 4,
+    "color": 1,
+    "outcome": 1,
+    "plies": 166
+  },
+  {
+    "game_id": "p0005_A",
+    "pair_id": 5,
+    "color": 0,
+    "outcome": 1,
+    "plies": 537
+  },
+  {
+    "game_id": "p0005_B",
+    "pair_id": 5,
+    "color": 1,
+    "outcome": -1,
+    "plies": 901
+  },
+  {
+    "game_id": "p0006_A",
+    "pair_id": 6,
+    "color": 0,
+    "outcome": 1,
+    "plies": 115
+  },
+  {
+    "game_id": "p0006_B",
+    "pair_id": 6,
+    "color": 1,
+    "outcome": 1,
+    "plies": 88
+  },
+  {
+    "game_id": "p0007_A",
+    "pair_id": 7,
+    "color": 0,
+    "outcome": 1,
+    "plies": 65
+  },
+  {
+    "game_id": "p0007_B",
+    "pair_id": 7,
+    "color": 1,
+    "outcome": -1,
+    "plies": 277
+  },
+  {
+    "game_id": "p0008_A",
+    "pair_id": 8,
+    "color": 0,
+    "outcome": 1,
+    "plies": 637
+  },
+  {
+    "game_id": "p0008_B",
+    "pair_id": 8,
+    "color": 1,
+    "outcome": 1,
+    "plies": 484
+  },
+  {
+    "game_id": "p0009_A",
+    "pair_id": 9,
+    "color": 0,
+    "outcome": -1,
+    "plies": 1350
+  },
+  {
+    "game_id": "p0009_B",
+    "pair_id": 9,
+    "color": 1,
+    "outcome": -1,
+    "plies": 569
+  }
+]

@@ -1,0 +1,70 @@
+fold 0 done: val=1269 train=2551
+fold 1 done: val=353 train=3467
+fold 2 done: val=405 train=3415
+fold 3 done: val=652 train=3168
+fold 4 done: val=1141 train=2679
+{
+  "mse_q": {
+    "top1": 0.22643979057591623,
+    "mean_regret": 0.012013978986996007,
+    "captured": 0.2719072573574125,
+    "within_q_r2": -0.14753544728242152
+  },
+  "pairwise_all": {
+    "top1": 0.3044502617801047,
+    "mean_regret": 0.010989018467240309,
+    "captured": 0.3340237565403282,
+    "within_q_r2": 0.015974464706426272
+  },
+  "pairwise_margin": {
+    "top1": 0.30471204188481676,
+    "mean_regret": 0.010052827094237842,
+    "captured": 0.3907605083812862,
+    "within_q_r2": -0.13350879373195035
+  },
+  "theory": {
+    "top1": 0.2960732984293194,
+    "mean_regret": 0.01054054512520423,
+    "captured": 0.3612029438818883,
+    "within_q_r2": -0.10945714215036961
+  },
+  "mlp": {
+    "top1": 0.2170157068062827,
+    "mean_regret": 0.013045239717704464,
+    "captured": 0.2094089414694073,
+    "within_q_r2": -1.2787320998211427
+  },
+  "all_linear": {
+    "top1": 0.18010471204188483,
+    "mean_regret": 0.013247905301017911,
+    "captured": 0.1971266376170646,
+    "within_q_r2": -0.4728751546122787
+  },
+  "core": {
+    "top1": 0.2743455497382199,
+    "mean_regret": 0.011228665214090447,
+    "captured": 0.31950025376340624,
+    "within_q_r2": -0.1799181929500686
+  },
+  "ultra": {
+    "top1": 0.2007853403141361,
+    "mean_regret": 0.013088788072632246,
+    "captured": 0.20676974581147878,
+    "within_q_r2": -0.4548467123458777
+  },
+  "material": {
+    "top1": 0.14397905759162305,
+    "mean_regret": 0.01885891049047103,
+    "captured": -0.14292158136123675,
+    "within_q_r2": -0.5600936498541422
+  },
+  "phase7_pairwise": {
+    "top1": 0.3243455497382199,
+    "mean_regret": 0.008832675052796984,
+    "captured": 0.4647063549035114,
+    "within_q_r2": 0.053450453532974174
+  }
+}
+saved /home/wtyopenclaw/project/西洋陆军棋研究/work/root/phase8/models/ranking_mse_q_official_linear.npz
+saved /home/wtyopenclaw/project/西洋陆军棋研究/work/root/phase8/models/ranking_pairwise_all_official_linear.npz
+saved /home/wtyopenclaw/project/西洋陆军棋研究/work/root/phase8/models/ranking_pairwise_margin_official_linear.npz

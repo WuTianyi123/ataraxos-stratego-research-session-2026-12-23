@@ -1,0 +1,66 @@
+fold 0 n 1651 top1 0.1787 regret 0.00629
+fold 1 n 1096 top1 0.2464 regret 0.01117
+fold 2 n 1031 top1 0.259 regret 0.01375
+fold 3 n 900 top1 0.1878 regret 0.01727
+fold 4 n 866 top1 0.3418 regret 0.00916
+{
+  "student_actual": {
+    "n": 5544,
+    "top1": 0.20869408369408368,
+    "mean_regret": 0.011761430621383682,
+    "median_regret": 0.0013417303562164307,
+    "regret_gt_0.01": 0.22168109668109667,
+    "mean_selected": 0.3430510066922695
+  },
+  "folds": [
+    {
+      "n": 1651,
+      "top1": 0.17867958812840704,
+      "mean_regret": 0.006290915331322088,
+      "median_regret": 0.0006082653999328613,
+      "regret_gt_0.01": 0.14778921865536038,
+      "mean_selected": 0.15473591085006655
+    },
+    {
+      "n": 1096,
+      "top1": 0.24635036496350365,
+      "mean_regret": 0.011167336017382842,
+      "median_regret": 0.0042050182819366455,
+      "regret_gt_0.01": 0.23448905109489052,
+      "mean_selected": 0.5347485936443953
+    },
+    {
+      "n": 1031,
+      "top1": 0.25897187196896215,
+      "mean_regret": 0.013754866496957008,
+      "median_regret": 0.0005202889442443848,
+      "regret_gt_0.01": 0.22987390882638215,
+      "mean_selected": 0.20841947123480584
+    },
+    {
+      "n": 900,
+      "top1": 0.18777777777777777,
+      "mean_regret": 0.01726744876967536,
+      "median_regret": 0.001070469617843628,
+      "regret_gt_0.01": 0.15444444444444444,
+      "mean_selected": 0.26916695228881304
+    },
+    {
+      "n": 866,
+      "top1": 0.3418013856812933,
+      "mean_regret": 0.00915783777075882,
+      "median_regret": 0.0020807795226573944,
+      "regret_gt_0.01": 0.2517321016166282,
+      "mean_selected": 0.702214333566452
+    }
+  ],
+  "theory_init_finetuned": {
+    "n": 5544,
+    "top1": 0.23394660894660896,
+    "mean_regret": 0.010872720102383117,
+    "median_regret": 0.0011573433876037598,
+    "regret_gt_0.01": 0.1975108225108225,
+    "mean_selected": 0.34393971721127004
+  }
+}
+saved /home/wtyopenclaw/project/西洋陆军棋研究/work/root/phase9/models/ranking_onpolicy_theory_init_linear.npz

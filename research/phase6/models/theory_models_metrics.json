@@ -1,0 +1,418 @@
+{
+  "theory_only": {
+    "n_features": 166,
+    "alpha": 3.0,
+    "val": {
+      "n": 12515,
+      "mse_teacher": 0.01165225263684988,
+      "mae_teacher": 0.06995512545108795,
+      "r2_teacher": 0.9289130568504333,
+      "corr_teacher": 0.9667986233421488,
+      "auc_outcome": 0.9710274580843566,
+      "brier_outcome": 0.08052856260158701
+    },
+    "dev": {
+      "n": 28292,
+      "mse_teacher": 0.019189337268471718,
+      "mae_teacher": 0.09924125671386719,
+      "r2_teacher": 0.875821590423584,
+      "corr_teacher": 0.945925617165542,
+      "auc_outcome": 0.9484303063798419,
+      "brier_outcome": 0.10539785408942817
+    },
+    "top_coefficients": [
+      {
+        "feature": "own_hidden_value",
+        "coef": 0.1438130885362625
+      },
+      {
+        "feature": "mat_diff",
+        "coef": 0.0707743689417839
+      },
+      {
+        "feature": "own_count_7",
+        "coef": 0.05063280835747719
+      },
+      {
+        "feature": "top2_diff",
+        "coef": 0.04755622521042824
+      },
+      {
+        "feature": "own_high",
+        "coef": 0.04598332941532135
+      },
+      {
+        "feature": "own_moved",
+        "coef": -0.04090602695941925
+      },
+      {
+        "feature": "own_count_6",
+        "coef": 0.03586751967668533
+      },
+      {
+        "feature": "opp_back_hidden_total",
+        "coef": -0.03536563366651535
+      },
+      {
+        "feature": "opp_back_hidden_unmoved",
+        "coef": -0.03467020392417908
+      },
+      {
+        "feature": "own_unmoved",
+        "coef": 0.03395329415798187
+      },
+      {
+        "feature": "own_flag_guard_3",
+        "coef": 0.032286759465932846
+      },
+      {
+        "feature": "n_legal_nonattacks",
+        "coef": 0.03020360693335533
+      },
+      {
+        "feature": "opp_hidden_moved",
+        "coef": 0.030115528032183647
+      },
+      {
+        "feature": "dead_enemy_count_7",
+        "coef": 0.02855152264237404
+      },
+      {
+        "feature": "opp_total_count_7",
+        "coef": -0.028483418747782707
+      },
+      {
+        "feature": "n_legal",
+        "coef": 0.02661573514342308
+      },
+      {
+        "feature": "opp_unknown_count_7",
+        "coef": -0.02643304318189621
+      },
+      {
+        "feature": "mat_own",
+        "coef": 0.02581423707306385
+      },
+      {
+        "feature": "opp_high_unknown",
+        "coef": -0.02533990889787674
+      },
+      {
+        "feature": "own_top2",
+        "coef": 0.02468600682914257
+      }
+    ]
+  },
+  "core_theory": {
+    "n_features": 53,
+    "alpha": 100.0,
+    "val": {
+      "n": 12515,
+      "mse_teacher": 0.01471043098717928,
+      "mae_teacher": 0.08125380426645279,
+      "r2_teacher": 0.910256028175354,
+      "corr_teacher": 0.9582522915165895,
+      "auc_outcome": 0.9644372353807809,
+      "brier_outcome": 0.08695813814300013
+    },
+    "dev": {
+      "n": 28292,
+      "mse_teacher": 0.021759552881121635,
+      "mae_teacher": 0.10680460184812546,
+      "r2_teacher": 0.8591892123222351,
+      "corr_teacher": 0.93884110987246,
+      "auc_outcome": 0.942610721744062,
+      "brier_outcome": 0.10991049816041223
+    },
+    "top_coefficients": [
+      {
+        "feature": "mat_diff",
+        "coef": 0.2416694164276123
+      },
+      {
+        "feature": "own_high",
+        "coef": 0.09936756640672684
+      },
+      {
+        "feature": "opp_high_unknown",
+        "coef": -0.08856219053268433
+      },
+      {
+        "feature": "own_hidden_count",
+        "coef": 0.08169890195131302
+      },
+      {
+        "feature": "opp_unknown_bombs",
+        "coef": 0.06409550458192825
+      },
+      {
+        "feature": "opp_known_bombs",
+        "coef": 0.060758013278245926
+      },
+      {
+        "feature": "own_moved",
+        "coef": -0.060739971697330475
+      },
+      {
+        "feature": "n_legal",
+        "coef": 0.05789715796709061
+      },
+      {
+        "feature": "opp_back_hidden_total",
+        "coef": -0.04839447885751724
+      },
+      {
+        "feature": "top2_diff",
+        "coef": 0.04236729070544243
+      },
+      {
+        "feature": "own_miners",
+        "coef": -0.0382833406329155
+      },
+      {
+        "feature": "opp_back_hidden_unmoved",
+        "coef": -0.03509343042969704
+      },
+      {
+        "feature": "opp_top2_unknown",
+        "coef": -0.03287210315465927
+      },
+      {
+        "feature": "own_bombs",
+        "coef": -0.029089583083987236
+      },
+      {
+        "feature": "opp_high_known",
+        "coef": -0.028785299509763718
+      },
+      {
+        "feature": "own_revealed_count",
+        "coef": -0.025521932169795036
+      },
+      {
+        "feature": "opp_unknown_miners",
+        "coef": 0.020736008882522583
+      },
+      {
+        "feature": "own_flag_guard_2",
+        "coef": 0.01758253574371338
+      },
+      {
+        "feature": "own_high_within_3_opp_back",
+        "coef": -0.01471820380538702
+      },
+      {
+        "feature": "opp_moved",
+        "coef": 0.013857085257768631
+      }
+    ]
+  },
+  "ultra_theory": {
+    "n_features": 24,
+    "alpha": 100.0,
+    "val": {
+      "n": 12515,
+      "mse_teacher": 0.020823612809181213,
+      "mae_teacher": 0.1013253852725029,
+      "r2_teacher": 0.8729612827301025,
+      "corr_teacher": 0.9397176624639538,
+      "auc_outcome": 0.9476331935038542,
+      "brier_outcome": 0.10162679688628123
+    },
+    "dev": {
+      "n": 28292,
+      "mse_teacher": 0.02763071283698082,
+      "mae_teacher": 0.12174040824174881,
+      "r2_teacher": 0.8211956024169922,
+      "corr_teacher": 0.9169576690411553,
+      "auc_outcome": 0.9364555299386776,
+      "brier_outcome": 0.11487144394441466
+    },
+    "top_coefficients": [
+      {
+        "feature": "mat_diff",
+        "coef": 0.20461314916610718
+      },
+      {
+        "feature": "opp_back_hidden_unmoved",
+        "coef": -0.1344578117132187
+      },
+      {
+        "feature": "own_high",
+        "coef": 0.11904878914356232
+      },
+      {
+        "feature": "opp_high_unknown",
+        "coef": -0.10932306945323944
+      },
+      {
+        "feature": "opp_hidden_unmoved",
+        "coef": 0.05456366762518883
+      },
+      {
+        "feature": "n_legal",
+        "coef": 0.04111604392528534
+      },
+      {
+        "feature": "top2_diff",
+        "coef": 0.03965272754430771
+      },
+      {
+        "feature": "num_moves_norm",
+        "coef": -0.033969342708587646
+      },
+      {
+        "feature": "own_flag_guard_2",
+        "coef": 0.033596210181713104
+      },
+      {
+        "feature": "own_threat_value",
+        "coef": -0.02526097185909748
+      },
+      {
+        "feature": "n_visible_winning_attacks",
+        "coef": 0.02103637345135212
+      },
+      {
+        "feature": "own_high_min_dist_to_opp_back",
+        "coef": 0.019848709926009178
+      },
+      {
+        "feature": "opp_high_known",
+        "coef": -0.01867849752306938
+      },
+      {
+        "feature": "own_miner_min_dist_to_opp_back",
+        "coef": 0.011326733976602554
+      },
+      {
+        "feature": "own_flag_threat_total",
+        "coef": -0.009671569801867008
+      },
+      {
+        "feature": "opp_unknown_miners",
+        "coef": 0.0071906279772520065
+      },
+      {
+        "feature": "n_legal_attacks",
+        "coef": -0.006305068731307983
+      },
+      {
+        "feature": "moves_since_attack_norm",
+        "coef": 0.003947214223444462
+      },
+      {
+        "feature": "opp_unknown_bombs",
+        "coef": -0.0025634190533310175
+      },
+      {
+        "feature": "own_miners",
+        "coef": -0.002182879252359271
+      }
+    ]
+  },
+  "material_counts": {
+    "n_features": 86,
+    "alpha": 0.1,
+    "val": {
+      "n": 12515,
+      "mse_teacher": 0.02467014268040657,
+      "mae_teacher": 0.10736502707004547,
+      "r2_teacher": 0.8494947552680969,
+      "corr_teacher": 0.9261056950440956,
+      "auc_outcome": 0.9454071128951425,
+      "brier_outcome": 0.10437235226495592
+    },
+    "dev": {
+      "n": 28292,
+      "mse_teacher": 0.02456022799015045,
+      "mae_teacher": 0.1134055107831955,
+      "r2_teacher": 0.8410654067993164,
+      "corr_teacher": 0.9245262031225515,
+      "auc_outcome": 0.9364409703703664,
+      "brier_outcome": 0.11293557253182734
+    },
+    "top_coefficients": [
+      {
+        "feature": "mat_diff",
+        "coef": 0.09337679296731949
+      },
+      {
+        "feature": "own_count_7",
+        "coef": 0.07075759768486023
+      },
+      {
+        "feature": "own_high",
+        "coef": 0.06492718309164047
+      },
+      {
+        "feature": "own_count_6",
+        "coef": 0.05617627128958702
+      },
+      {
+        "feature": "top2_diff",
+        "coef": 0.05138149484992027
+      },
+      {
+        "feature": "own_scouts",
+        "coef": 0.0419485904276371
+      },
+      {
+        "feature": "own_count_1",
+        "coef": 0.0419485867023468
+      },
+      {
+        "feature": "mat_own",
+        "coef": 0.039761342108249664
+      },
+      {
+        "feature": "own_piece_count",
+        "coef": 0.03440728411078453
+      },
+      {
+        "feature": "dead_enemy_count_7",
+        "coef": 0.03118743933737278
+      },
+      {
+        "feature": "opp_total_count_7",
+        "coef": -0.03112027794122696
+      },
+      {
+        "feature": "own_count_5",
+        "coef": 0.02968638949096203
+      },
+      {
+        "feature": "dead_enemy_count_6",
+        "coef": 0.027676725760102272
+      },
+      {
+        "feature": "opp_total_count_6",
+        "coef": -0.027676725760102272
+      },
+      {
+        "feature": "opp_high_unknown",
+        "coef": -0.02688116952776909
+      },
+      {
+        "feature": "own_top2",
+        "coef": 0.026667125523090363
+      },
+      {
+        "feature": "opp_unknown_count_6",
+        "coef": -0.025732090696692467
+      },
+      {
+        "feature": "own_count_8",
+        "coef": 0.025339817628264427
+      },
+      {
+        "feature": "opp_visible_count_1",
+        "coef": 0.025088774040341377
+      },
+      {
+        "feature": "opp_unknown_count_7",
+        "coef": -0.019960779696702957
+      }
+    ]
+  }
+}

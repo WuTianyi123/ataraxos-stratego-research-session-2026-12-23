@@ -1,0 +1,99 @@
+decisions 5554 kept 5544 candidates 65029
+student actual {
+  "n": 5544,
+  "top1": 0.20869408369408368,
+  "mean_regret": 0.011761430621383682,
+  "median_regret": 0.0013417303562164307,
+  "regret_gt_0.01": 0.22168109668109667,
+  "mean_selected": 0.3430510066922695
+}
+theory on student occupancy {
+  "n": 5544,
+  "top1": 0.26136363636363635,
+  "mean_regret": 0.009001215704828286,
+  "median_regret": 0.0010299384593963623,
+  "regret_gt_0.01": 0.17261904761904762,
+  "mean_selected": 0.3458112216088249
+}
+fold 0 n 1651 top1 0.1793 regret 0.00623
+fold 1 n 1096 top1 0.2409 regret 0.01152
+fold 2 n 1031 top1 0.2551 regret 0.0138
+fold 3 n 900 top1 0.1911 regret 0.01719
+fold 4 n 866 top1 0.3406 regret 0.00917
+{
+  "student_actual": {
+    "n": 5544,
+    "top1": 0.20869408369408368,
+    "mean_regret": 0.011761430621383682,
+    "median_regret": 0.0013417303562164307,
+    "regret_gt_0.01": 0.22168109668109667,
+    "mean_selected": 0.3430510066922695
+  },
+  "student_scores_argmax": {
+    "n": 5544,
+    "top1": 0.20869408369408368,
+    "mean_regret": 0.011761430621383682,
+    "median_regret": 0.0013417303562164307,
+    "regret_gt_0.01": 0.22168109668109667,
+    "mean_selected": 0.3430510066922695
+  },
+  "theory": {
+    "n": 5544,
+    "top1": 0.26136363636363635,
+    "mean_regret": 0.009001215704828286,
+    "median_regret": 0.0010299384593963623,
+    "regret_gt_0.01": 0.17261904761904762,
+    "mean_selected": 0.3458112216088249
+  },
+  "folds": [
+    {
+      "n": 1651,
+      "top1": 0.17928528164748636,
+      "mean_regret": 0.006232621302790962,
+      "median_regret": 0.0005920529365539551,
+      "regret_gt_0.01": 0.1441550575408843,
+      "mean_selected": 0.15479420487859769
+    },
+    {
+      "n": 1096,
+      "top1": 0.24087591240875914,
+      "mean_regret": 0.011515437271853867,
+      "median_regret": 0.004229813814163208,
+      "regret_gt_0.01": 0.23996350364963503,
+      "mean_selected": 0.5344004923899244
+    },
+    {
+      "n": 1031,
+      "top1": 0.2550921435499515,
+      "mean_regret": 0.013795959267306398,
+      "median_regret": 0.0005348324775695801,
+      "regret_gt_0.01": 0.23375363724539283,
+      "mean_selected": 0.20837837846445645
+    },
+    {
+      "n": 900,
+      "top1": 0.19111111111111112,
+      "mean_regret": 0.01719418738451269,
+      "median_regret": 0.0010644495487213135,
+      "regret_gt_0.01": 0.15333333333333332,
+      "mean_selected": 0.2692402136739757
+    },
+    {
+      "n": 866,
+      "top1": 0.3406466512702079,
+      "mean_regret": 0.009173109843535455,
+      "median_regret": 0.0020807795226573944,
+      "regret_gt_0.01": 0.2528868360277136,
+      "mean_selected": 0.7021990614936754
+    }
+  ],
+  "finetuned": {
+    "n": 5544,
+    "top1": 0.2326839826839827,
+    "mean_regret": 0.01092231111039245,
+    "median_regret": 0.0011667609214782715,
+    "regret_gt_0.01": 0.19823232323232323,
+    "mean_selected": 0.3438901262032607
+  }
+}
+saved /home/wtyopenclaw/project/西洋陆军棋研究/work/root/phase9/models/ranking_onpolicy_finetune_linear.npz

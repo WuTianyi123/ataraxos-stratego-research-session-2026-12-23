@@ -5,11 +5,14 @@
 > 以及一个 LLM-authored 无训练启发式对 Ataraxos-42400 EMA 策略网络的 360 局探索性评测。
 > **最好合法条件 score 13.3%，主条件 5.0%，远未战胜 Ataraxos。**
 
+**2026-12-24 更新：** 本目录已追加 Phase 5–9（value-head 蒸馏、候选 Q 排序、逐局失败复盘、on-policy Q/DAgger）。
+综合整理：[PHASE5_9_SYNTHESIS.md](PHASE5_9_SYNTHESIS.md)；详细报告在 `phase5/` … `phase9/`。
+
 - 主报告：[report.md](report.md)（约 34 KB，中文，含结果、图表、限制）
 - **Phase 2 深化研究**：[report_phase2.md](report_phase2.md)（逐局复盘、失败机制、补丁/搜索实验与 fresh holdout；含 termination 标签修正）
 - Phase 2 报告图：[loss_anatomy.png](phase2/figures/loss_anatomy.png)
 - **Phase 3 后续：对手是否会适应？**：[report_phase3.md](report_phase3.md)（直接对决 + final2 机制重放）
-- 一键包：[deliverables.zip](deliverables.zip)（报告+代码+结果+图；不含大体积官方 repo 与论文快照）
+- 一键包/完整归档：[../ataraxos_research_session_2026-12-23.zip](../ataraxos_research_session_2026-12-23.zip)（Phase 1–4 完整会话归档；含 research + session；不含官方 repo 与论文快照）
 - 复现说明：[study/README.md](study/README.md)、[env/engine_build.md](env/engine_build.md)
 - 论文/模型审计：[research/ataraxos_dossier.md](research/ataraxos_dossier.md)
 - 策略与评测方法：[research/methods_dossier.md](research/methods_dossier.md)
@@ -31,3 +34,23 @@
 Ataraxos 对手是官方公开的 EMA move network（policy-only；no search/no belief）。
 完整 Ataraxos 的 belief 权重未公开，本地也算力不足，因此本结果**不是**对 2218 Elo 完整系统的结论。
 - **Phase 4 理论驱动的 v3：** [report_phase4.md](report_phase4.md) — 17 胜/81 被偷旗的突破链、top2 分水岭、Miner 资本规律；[THEORY_OF_VICTORY.md](phase4/THEORY_OF_VICTORY.md)
+
+
+## Phase 5–9（2026-12-24 追加）
+
+| 阶段 | 内容 | 关键结果 |
+|---|---|---|
+| Phase 5 | 公开 Ataraxos value head 的 1 步 afterstate 评估 | teacher **0.583**；同信念 openbook 0.192 |
+| Phase 6 | value head 状态价值蒸馏 | theory R² .876/AUC .948；MLP .935/.950；在线 theory 0.308、teacher 0.583；状态指标不是决策质量 |
+| Phase 7 | 候选 Q 排序蒸馏 | CV pairwise_all top1 **.3243**/regret **.00883**；在线 0.217 vs theory 0.308 |
+| Phase 8 | 逐局失败复盘 + 官方通道求和 | 输局 45 vs 39；hidden BOMB/top2/flag；official channel sum CV 无改善 |
+| Phase 9 | 学生自己 occupancy 的 on-policy Q/DAgger | 在线 **0.325（18–3–39）**；vs theory .308 +.017（p=.924） |
+
+- [PHASE5_9_SYNTHESIS.md](PHASE5_9_SYNTHESIS.md) — 综合整理与下一步
+- [phase5/REPORT.md](phase5/REPORT.md) — afterstate 价值；0.192→0.583
+- [phase6/REPORT.md](phase6/REPORT.md) — 状态价值蒸馏与决策指标
+- [phase7/REPORT.md](phase7/REPORT.md) — 候选 Q 排序蒸馏
+- [phase8/REPORT.md](phase8/REPORT.md) / [LOSS_ANALYSIS.md](phase8/LOSS_ANALYSIS.md) — 逐局失败复盘与官方通道实验
+- [phase9/REPORT.md](phase9/REPORT.md) — on-policy Q/DAgger；在线 0.325
+
+**边界：** Phase 5–9 的 teacher/标签来自公开 value head（model access），部署模型不加载 value head；对手是 Ataraxos-42400 EMA policy-only；openbook 使用公开 setup 池（T2）；holdout 30 对/60 局，多个差异不显著。

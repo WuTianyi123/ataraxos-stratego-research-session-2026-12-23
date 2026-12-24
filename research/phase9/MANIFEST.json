@@ -1,0 +1,156 @@
+{
+  "schema": "phase9-manifest-v1",
+  "n_files": 30,
+  "files": [
+    {
+      "path": "CHECKSUMS.txt",
+      "size": 2826,
+      "sha256": "210699d4c81d1faf8f8e3e2eb84cbf0772e15881700d77867da02e0602d21a39"
+    },
+    {
+      "path": "README.md",
+      "size": 2179,
+      "sha256": "769c18bf45a1a15f3a9cdff3b5481982fba70c129e646a5c7752e5fe97df7c12"
+    },
+    {
+      "path": "REPORT.md",
+      "size": 9134,
+      "sha256": "9283c94c23c3379845ec90ce71aa4154834982074dfe53efbc61c69caa9eab83"
+    },
+    {
+      "path": "SUMMARY_FOR_FEISHU.md",
+      "size": 3055,
+      "sha256": "129a9a49507071334d5907f2a9c805dc8b96fd962593fe67adf1e72d186361ab"
+    },
+    {
+      "path": "analyze_online_onpolicy.py",
+      "size": 2187,
+      "sha256": "12b4af86625ddf9ec00407e9770463e796d7888c7edea83a00f0c87428fc8b6d"
+    },
+    {
+      "path": "analyze_onpolicy.py",
+      "size": 4232,
+      "sha256": "6c07fef04cbaa0d075557e7b22c07bea195484cfaf7b17ac76bcc256f23c4109"
+    },
+    {
+      "path": "plot_onpolicy.py",
+      "size": 1556,
+      "sha256": "4dbde853d8c853642b446346697706caf56ad86b51b50d5a81c21e6aff64ceae"
+    },
+    {
+      "path": "train_onpolicy_finetune.py",
+      "size": 7765,
+      "sha256": "87d6f7d277b3ee61f337db783720272c3ac303e5803662e67d52c8632e1e4138"
+    },
+    {
+      "path": "train_theory_init_onpolicy.py",
+      "size": 2896,
+      "sha256": "940e955bee9334440dbb8e6d2622473b7c74647001c3d1c129f6f5d7fc07ff27"
+    },
+    {
+      "path": "figures/onpolicy_models.png",
+      "size": 71131,
+      "sha256": "dad18a6ba5e7e57de3f3c6107ba19ff5d44235eda42a47637e95fb572078655c"
+    },
+    {
+      "path": "models/ranking_onpolicy_finetune_linear.npz",
+      "size": 14138,
+      "sha256": "125f8c00593be49f7dbdceca0b9ee52bfd17d47bee52d9d86aa774d561e78fc4"
+    },
+    {
+      "path": "models/ranking_onpolicy_theory_init_linear.npz",
+      "size": 13391,
+      "sha256": "7e5de30266b4ea04be390dfd0e47564f7b3e147757c631923c5cda0d58a925c4"
+    },
+    {
+      "path": "code/analyze_online_onpolicy.py",
+      "size": 2187,
+      "sha256": "12b4af86625ddf9ec00407e9770463e796d7888c7edea83a00f0c87428fc8b6d"
+    },
+    {
+      "path": "code/analyze_onpolicy.py",
+      "size": 4232,
+      "sha256": "6c07fef04cbaa0d075557e7b22c07bea195484cfaf7b17ac76bcc256f23c4109"
+    },
+    {
+      "path": "code/diagnostic_distilled.py",
+      "size": 4036,
+      "sha256": "ff8ff5a3c3333fe8781889f44d17e8fa3013d3072cdc740033dcc3f6fdd5215d"
+    },
+    {
+      "path": "code/plot_onpolicy.py",
+      "size": 1556,
+      "sha256": "4dbde853d8c853642b446346697706caf56ad86b51b50d5a81c21e6aff64ceae"
+    },
+    {
+      "path": "code/q_onpolicy_probe.py",
+      "size": 6320,
+      "sha256": "38de55fdcb0aa0d5c92e49bfbb774badb521e2a3a40cf2d6b5a361a7f797f171"
+    },
+    {
+      "path": "code/train_onpolicy_finetune.py",
+      "size": 7765,
+      "sha256": "87d6f7d277b3ee61f337db783720272c3ac303e5803662e67d52c8632e1e4138"
+    },
+    {
+      "path": "code/train_theory_init_onpolicy.py",
+      "size": 2896,
+      "sha256": "940e955bee9334440dbb8e6d2622473b7c74647001c3d1c129f6f5d7fc07ff27"
+    },
+    {
+      "path": "analysis/online_onpolicy.log",
+      "size": 4869,
+      "sha256": "b260f9adbc64c87b7746e5f685704173432076915ebad23940ca720a79490efe"
+    },
+    {
+      "path": "analysis/online_onpolicy_finetune.json",
+      "size": 4868,
+      "sha256": "98ed871fc1794b782d6f4a2812e34af2f9215a4786f497f031e8183c42cd6486"
+    },
+    {
+      "path": "analysis/onpolicy_cv.json",
+      "size": 2182,
+      "sha256": "45ad2d1946ee101454b306268119ce25f250c2f6c2684114a0c7939a35997082"
+    },
+    {
+      "path": "analysis/onpolicy_diagnostic.json",
+      "size": 5266,
+      "sha256": "5a94e252be3630002dcbbf9213bcc7c1603055fbf200177e33791c52a446ae88"
+    },
+    {
+      "path": "analysis/onpolicy_diagnostic.log",
+      "size": 5267,
+      "sha256": "c14cf6aed4b7725533ecf4a5f262b1040ba4721e5b73ec340885175f7c9042e9"
+    },
+    {
+      "path": "analysis/onpolicy_finetune.log",
+      "size": 3001,
+      "sha256": "38a0135833ae235cca1d3ab3153f14e8eca185ebe30d94637ac1ca1e10b9a05d"
+    },
+    {
+      "path": "analysis/onpolicy_theory_init.log",
+      "size": 2033,
+      "sha256": "0523fba4c4038728614e34a5f3edfe153b9d475b997e3dfbe721643c3bfe47af"
+    },
+    {
+      "path": "analysis/onpolicy_theory_init_cv.json",
+      "size": 1712,
+      "sha256": "32d8ddb74575577a003cf425929f6c1aafacc43e3ebc0f39c5cdbbd74d93a692"
+    },
+    {
+      "path": "results/holdout_ranking_onpolicy_finetune.jsonl",
+      "size": 153007,
+      "sha256": "ab998e436023913d913982f5299803772a3d529e0b2c60f8af3bad4683980a1e"
+    },
+    {
+      "path": "results/q_onpolicy_dev.npz",
+      "size": 1705185,
+      "sha256": "dba68574ba6198597df0dfd93cf7a6a0a17886d01f8a7348eefb7213947b593d"
+    },
+    {
+      "path": "results/q_onpolicy_dev_meta.json",
+      "size": 2293721,
+      "sha256": "44bfc3262c006f73c6b1bb4532db34faea57c72e1ed8b63754fc47969f8b8ccb"
+    }
+  ]
+}

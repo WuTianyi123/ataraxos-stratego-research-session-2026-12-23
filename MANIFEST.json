@@ -1,34 +1,24 @@
 {
-  "schema": "ataraxos-research-session-archive-v1",
-  "created_at": "2026-12-23T11:43:00.642Z",
-  "package_root": "ataraxos-research-session-2026-12-23",
-  "snapshot": {
-    "main_events": 5148,
-    "main_first_event_time": "2026-12-23T07:04:57.194Z",
-    "main_last_event_time": "2026-12-23T11:41:50.860Z",
-    "subagent_sessions": 8,
-    "subagent_events": 12622,
-    "turns": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6
-    ]
-  },
-  "file_count": 436,
-  "total_bytes": 116390329,
+  "schema": "ataraxos-stratego-research-repo-v2",
+  "created_at": "2026-12-24T02:37:09.054373+00:00",
+  "package_root": "ataraxos-stratego-research-session-2026-12-23",
+  "file_count": 650,
+  "total_bytes": 168471082,
   "files": [
     {
       "path": "README.md",
-      "size": 6533,
-      "sha256": "04870b9872ec3aecb00d1c2e0bc601925e83b8d64954002f4ae7feed5bbebf5a"
+      "size": 10787,
+      "sha256": "bc98e1fa6b4c0f1f08bc9d915bdad81b2a4016f3a427526d832b62ec8e71850f"
+    },
+    {
+      "path": "research/PHASE5_9_SYNTHESIS.md",
+      "size": 11184,
+      "sha256": "de04b90307b1f4ed919174643bb6aa6f94feae57029294bdf658b07698e1237f"
     },
     {
       "path": "research/README.md",
-      "size": 2549,
-      "sha256": "96d34c46797ae50a39e6be03d04d537ab70d9b198ff654f17994575633384118"
+      "size": 4395,
+      "sha256": "e47d775067eec72b252ae962b6d83e641c23a4a4792283103fe3224e98079348"
     },
     {
       "path": "research/env/engine_build.md",
@@ -1356,11 +1346,6 @@
       "sha256": "ca850ef7da4ac3718c59c2b6ddd348becfaf30eacf01f666a3ae8f3eaaf29833"
     },
     {
-      "path": "research/phase3/final2_metrics.log",
-      "size": 61135,
-      "sha256": "88e4b188736215f1a27f7b03591013a19878c772041b155ddcbc3c2b208d9e87"
-    },
-    {
       "path": "research/phase3/final2_metrics/games.json",
       "size": 100643,
       "sha256": "0ca8109981cf29d9ba788c2cbba2a35877b7274f92462bf8e137b1c3014d2805"
@@ -1369,6 +1354,11 @@
       "path": "research/phase3/final2_metrics/summary.json",
       "size": 2522,
       "sha256": "9ef06a21915da17ea7a14d7df7fafd2b16640a8190901af2f8811538e71a7c6a"
+    },
+    {
+      "path": "research/phase3/final2_metrics.log",
+      "size": 61135,
+      "sha256": "88e4b188736215f1a27f7b03591013a19878c772041b155ddcbc3c2b208d9e87"
     },
     {
       "path": "research/phase3/final2_replay_metrics.py",
@@ -1549,6 +1539,1071 @@
       "path": "research/phase4/test_v3_smoke.sh",
       "size": 1297,
       "sha256": "d206d291aea61950cf77be826306c2a8e615fd7f681facc2476b2d06cd78e8d1"
+    },
+    {
+      "path": "research/phase5/CHECKSUMS.txt",
+      "size": 3433,
+      "sha256": "619f5b1ed8089c2272d5cb3a0c4469953da2622d17b8ef6a719f15789ff162ab"
+    },
+    {
+      "path": "research/phase5/MANIFEST.json",
+      "size": 6026,
+      "sha256": "b8d668da413c563db96048fe8cfd4ef37c1fda17e4a65af3136d7d1a890791cb"
+    },
+    {
+      "path": "research/phase5/README.md",
+      "size": 1706,
+      "sha256": "aecf3212f6faf755d25cdf0dc4f2199a232bf6249ad7ec6027b2ba9d4d8ca45b"
+    },
+    {
+      "path": "research/phase5/REPORT.md",
+      "size": 27940,
+      "sha256": "79c258cad284d88be94138edcfddc103375eedcca406305984ac9be9a6bfaec7"
+    },
+    {
+      "path": "research/phase5/analysis/belief_collapse.json",
+      "size": 125078,
+      "sha256": "a86c9a3d080b6b790bfc586908487a2a4aa815471bea9f24d31fdbbe676dac48"
+    },
+    {
+      "path": "research/phase5/analysis/summary.json",
+      "size": 23393,
+      "sha256": "1fe3c2992ecba7e6905ebd7356868c7931b65eb847bb613c30ebee8d22fb60b9"
+    },
+    {
+      "path": "research/phase5/analysis/trajectory_summary.json",
+      "size": 15611,
+      "sha256": "2e3202e6a25ed0623b01550c2e9c8797ac38e054776951260f49ec9a19502272"
+    },
+    {
+      "path": "research/phase5/analyze_results.py",
+      "size": 5299,
+      "sha256": "091d43fc75cb3d0c098e29aecfda4ed2b482a8080576ed6d5a28b346e05f4222"
+    },
+    {
+      "path": "research/phase5/analyze_trajectories.py",
+      "size": 5293,
+      "sha256": "a1133d2862c5fb2f7cd3e58331ec1b62f9707f0e25f162183f5e7eb760b843b2"
+    },
+    {
+      "path": "research/phase5/code/analyze_results.py",
+      "size": 5299,
+      "sha256": "091d43fc75cb3d0c098e29aecfda4ed2b482a8080576ed6d5a28b346e05f4222"
+    },
+    {
+      "path": "research/phase5/code/analyze_trajectories.py",
+      "size": 5293,
+      "sha256": "a1133d2862c5fb2f7cd3e58331ec1b62f9707f0e25f162183f5e7eb760b843b2"
+    },
+    {
+      "path": "research/phase5/code/belief_collapse.py",
+      "size": 2625,
+      "sha256": "73a49035829b18be11305e66bd7ee81f8714e4cbc3ab0660e819b50c16994318"
+    },
+    {
+      "path": "research/phase5/code/plot_phase5.py",
+      "size": 4692,
+      "sha256": "215e8fefbdc6b53174a9d3fb49e5786925eb93641957bb21da4ce0f766f06120"
+    },
+    {
+      "path": "research/phase5/code/run_agents.py",
+      "size": 2718,
+      "sha256": "1bc0d4dbff373dc50fa84ccd75c13f96deea2a45ea5648bab6e4ae89c4ff2474"
+    },
+    {
+      "path": "research/phase5/code/value_search.py",
+      "size": 7403,
+      "sha256": "8e0ef0469b2d92064a8cd559a91d01d93fdb7562bbf681dbf21174db1a924ebe"
+    },
+    {
+      "path": "research/phase5/code/value_trajectory.py",
+      "size": 6822,
+      "sha256": "b4a052e867629405e8e90e4ff925ed5f5b1e7fbb9ee05aaf716a25ebb470b139"
+    },
+    {
+      "path": "research/phase5/figures/diagnosis_value.png",
+      "size": 187696,
+      "sha256": "2cf15027e1e7f6d51cabdd092bca736461b0a631b05b41d8fe021b0405d9ce83"
+    },
+    {
+      "path": "research/phase5/figures/score_2x2.png",
+      "size": 56764,
+      "sha256": "66786bf01d2510e8b0797a8e0a5a286d4a88c3a4afeccdffc1267ae9962b3fe8"
+    },
+    {
+      "path": "research/phase5/plot_phase5.py",
+      "size": 4692,
+      "sha256": "215e8fefbdc6b53174a9d3fb49e5786925eb93641957bb21da4ce0f766f06120"
+    },
+    {
+      "path": "research/phase5/results/dev10_generic.jsonl",
+      "size": 37583,
+      "sha256": "a1e6fbcada4e3094df694533a1f2ed4072073cd2f126704752706735ffe7f12d"
+    },
+    {
+      "path": "research/phase5/results/dev10_openbook.jsonl",
+      "size": 34119,
+      "sha256": "a4c76e53c0cd91b53c0383ed9216ad0e479d1a7abe42d204382ca8c6acd6f837"
+    },
+    {
+      "path": "research/phase5/results/dev10_policy_mirror.jsonl",
+      "size": 217667,
+      "sha256": "163eef46bb3a6518449bd92f2752f253664cc341ccdbfb01478c96e93db3b384"
+    },
+    {
+      "path": "research/phase5/results/dev10_value_generic.jsonl",
+      "size": 49129,
+      "sha256": "dfe3e3ff4de6bbaa546018880f79bcec6409df7ba8695daefd7a79afaa3d26f3"
+    },
+    {
+      "path": "research/phase5/results/dev10_value_openbook.jsonl",
+      "size": 44264,
+      "sha256": "259f02e1c9e678b629708b9a97dea39a93b6327f4de3e166412d2d34d04db018"
+    },
+    {
+      "path": "research/phase5/results/holdout_ataraxos.jsonl",
+      "size": 664131,
+      "sha256": "5b0ea818e1b84fe33375ec7a8d0a4f5179febeb43d8ccb174d15ade08a21f292"
+    },
+    {
+      "path": "research/phase5/results/holdout_generic.jsonl",
+      "size": 124469,
+      "sha256": "c8d9bf7df0e97046c52727ddebdae5c24819d3ff2d563d9805086ab0ee832416"
+    },
+    {
+      "path": "research/phase5/results/holdout_openbook.jsonl",
+      "size": 119926,
+      "sha256": "9e9b491c429d732189b1a980cc86350df47395b12c262026f15eaee1d2fc74ae"
+    },
+    {
+      "path": "research/phase5/results/holdout_pure_miner03.jsonl",
+      "size": 117520,
+      "sha256": "fc124e2bb5b4b83db98d584f8401a6d4b6f236dfa37584a0a819e1b7960987c0"
+    },
+    {
+      "path": "research/phase5/results/holdout_pure_safety1_def05.jsonl",
+      "size": 149070,
+      "sha256": "aabfff1fcd3a3a39a4f7217dcee18894e3492902230c49541db68f4b23cd8368"
+    },
+    {
+      "path": "research/phase5/results/holdout_value_generic.jsonl",
+      "size": 90408,
+      "sha256": "da9cc60c97ab7d95864fb4e246f2f9f2c3687320bf2491350495200e344cfa02"
+    },
+    {
+      "path": "research/phase5/results/holdout_value_openbook.jsonl",
+      "size": 171162,
+      "sha256": "e106a4e53252de7d6e1623ab87ec681a213b78d81e25d3f63e084e4ade4f571b"
+    },
+    {
+      "path": "research/phase5/results/traj_dev10_v1openbook.jsonl",
+      "size": 1152354,
+      "sha256": "adc7f7c405c7191717e5e556c32b5be6eb9843e8bd003f96c109d0b6960b3b9d"
+    },
+    {
+      "path": "research/phase5/results/traj_dev10_valueopenbook.jsonl",
+      "size": 1654510,
+      "sha256": "f184ad251ea61c908d3f84a038c7ac477aee3f1ce4b5caa611b93ab5f3bb79b9"
+    },
+    {
+      "path": "research/phase5/results/traj_holdout_v1openbook.jsonl",
+      "size": 4364783,
+      "sha256": "0e52234275f29a6724d544133b56fb6963d81ced4a0f30b93eb87a5406f1614c"
+    },
+    {
+      "path": "research/phase5/scenarios/dev10.json",
+      "size": 1893,
+      "sha256": "5f39ab523b06734c8f90d5ca8b70253115c60c6b5922133e8f28f5b00512b286"
+    },
+    {
+      "path": "research/phase5/scenarios/freeze_phase5.sha256",
+      "size": 284,
+      "sha256": "c6e1913b54bb869aa3ce4fd7cb75a627f70d31f3285eea32c2117c828f233d93"
+    },
+    {
+      "path": "research/phase5/scenarios/holdout30.json",
+      "size": 5233,
+      "sha256": "37739259d429a563f17dad2a243d52199380417e790c6367b5ea614d10c3d0ec"
+    },
+    {
+      "path": "research/phase5/session_lessons.md",
+      "size": 46558,
+      "sha256": "069866e7506792cce6fc249c52a857aefe141a79eb501fb9ac8abe4db140728d"
+    },
+    {
+      "path": "research/phase6/CHECKSUMS.txt",
+      "size": 4950,
+      "sha256": "5c5cfcd8ad6a4c00a0d200e38c1fc1a93ed049aa63bc7f64835ba38f102c7db3"
+    },
+    {
+      "path": "research/phase6/DECISION_METRICS.md",
+      "size": 14735,
+      "sha256": "59a9b58594bf133445d669ab867000a016aa8893e18e4b436fc0a816f2cf1a0a"
+    },
+    {
+      "path": "research/phase6/MANIFEST.json",
+      "size": 8579,
+      "sha256": "bc05a25ff035641f8570fbc986bf6ec12b7e9cd4c20a82e051b6b1100bb586fd"
+    },
+    {
+      "path": "research/phase6/README.md",
+      "size": 3939,
+      "sha256": "a32bf5e67e3c41874444b4ceafdba972ab57c2338da325d261f61da36fd9f453"
+    },
+    {
+      "path": "research/phase6/REPORT.md",
+      "size": 22964,
+      "sha256": "9dc4b93e9eeefdf9c44e5f4459e207de229554567f8f3cbbd794ae5d6137ec05"
+    },
+    {
+      "path": "research/phase6/SUMMARY_FOR_FEISHU.md",
+      "size": 4975,
+      "sha256": "a6cbcaf79e55cab1dd960125d8691c1cb5ff33d1ae5cc13d84d94f4e9ccfddc6"
+    },
+    {
+      "path": "research/phase6/analysis/margin_probe_summary.json",
+      "size": 1033,
+      "sha256": "47d837b7f300809f405642a54f97ea5efbef7eee7f50657135198f8d3ea675c0"
+    },
+    {
+      "path": "research/phase6/analysis/margin_summary.json",
+      "size": 1760,
+      "sha256": "2755b2c4c36da30313861f7b68841232713aa978bb3258bc2be2190a70cc5e49"
+    },
+    {
+      "path": "research/phase6/analysis/per_agent_auc.json",
+      "size": 521,
+      "sha256": "ec15ef62b7a5d6dabe8387d07f6cc4eef89da21c40ae2c96ba553f20256b8fec"
+    },
+    {
+      "path": "research/phase6/analysis/q_metrics.json",
+      "size": 17871,
+      "sha256": "d5c2aefc452538fc019260b0800e69f25af2ac1930d2f8dba836c9fd5ccbbedc"
+    },
+    {
+      "path": "research/phase6/analysis/summary.json",
+      "size": 19198,
+      "sha256": "41d7dce9eb1ce3410542e4519f35585c5145896ef83c7811915161f5d6f586ac"
+    },
+    {
+      "path": "research/phase6/analysis/teacher_margins_probe.jsonl",
+      "size": 352524,
+      "sha256": "706ad6a86c452c5a07d50b4c3fdef971905d4f71cb70fe11b2f6765419b94f7f"
+    },
+    {
+      "path": "research/phase6/analyze_phase6.py",
+      "size": 4869,
+      "sha256": "d002b2fc3a5f60afd0b2c9e01d43e303a38dcce769e764ebf0c148360bb5fc78"
+    },
+    {
+      "path": "research/phase6/analyze_q_metrics.py",
+      "size": 10540,
+      "sha256": "8a3591562f6016176eed309c29ef472d9992ac719270a78e7078def8c246e654"
+    },
+    {
+      "path": "research/phase6/code/analyze_phase6.py",
+      "size": 4869,
+      "sha256": "d002b2fc3a5f60afd0b2c9e01d43e303a38dcce769e764ebf0c148360bb5fc78"
+    },
+    {
+      "path": "research/phase6/code/analyze_q_metrics.py",
+      "size": 10540,
+      "sha256": "8a3591562f6016176eed309c29ef472d9992ac719270a78e7078def8c246e654"
+    },
+    {
+      "path": "research/phase6/code/collect_value_dataset.py",
+      "size": 6027,
+      "sha256": "73fa8a0bc007c9ef7867f94f902f92d58dd2be083a5f7c903a836f0b0b7fadd4"
+    },
+    {
+      "path": "research/phase6/code/diagnostic_value.py",
+      "size": 3018,
+      "sha256": "e6cc0d6aab6c541dcf91bee19fb10d7769bce057a0df6c2a7937db828e4bddcb"
+    },
+    {
+      "path": "research/phase6/code/distill_theory_models.py",
+      "size": 7408,
+      "sha256": "253a978f40f1816df0c4380626a54eff08a1998b518ee38829ee9422eb0c7352"
+    },
+    {
+      "path": "research/phase6/code/distill_value_model.py",
+      "size": 9301,
+      "sha256": "e2b78bfbffbd5efedf0855d778e430aeaf3b0ea6558a9b7d2527db22868218bd"
+    },
+    {
+      "path": "research/phase6/code/distilled_value.py",
+      "size": 5110,
+      "sha256": "c2c9c1fc2e008779a194b426c274d2e07445a31b87512a31e7ffa1e0537e470b"
+    },
+    {
+      "path": "research/phase6/code/plot_decision_metrics.py",
+      "size": 2164,
+      "sha256": "87a48ccb35066cafe7f4d367bd35ff037314e482abc663c659aea41d4211adc1"
+    },
+    {
+      "path": "research/phase6/code/plot_decision_reversal.py",
+      "size": 1738,
+      "sha256": "27bb42a0d5d21feebd9ee2e51408662dae9be9fafb75eae4fb12295fe2bf9fe6"
+    },
+    {
+      "path": "research/phase6/code/plot_phase6.py",
+      "size": 7371,
+      "sha256": "cd7266d20fec3956cb76ef6faecb6160ec761e1455640d1ce2f1c81b8ea52d8a"
+    },
+    {
+      "path": "research/phase6/code/q_dataset_probe.py",
+      "size": 5618,
+      "sha256": "feaac03b5d46f6d918dc1d175e5a2d9a57de5fb3177128c0459406dd11840137"
+    },
+    {
+      "path": "research/phase6/code/run_agents.py",
+      "size": 3517,
+      "sha256": "67ae89add9cda401ca3244bd9e9798fb4300dfe0fd6194887ad95840a112842f"
+    },
+    {
+      "path": "research/phase6/code/teacher_margin_probe.py",
+      "size": 4701,
+      "sha256": "32dd2aac1e9e5efc28b39a12fb81cdd9c569ede51c2c0b2dc396ec6cfd4a9914"
+    },
+    {
+      "path": "research/phase6/code/value_features.py",
+      "size": 23323,
+      "sha256": "37c40e291eed3ee9d66ff4d442297bd705598b5f2c08a12ca705d3764f0c68a3"
+    },
+    {
+      "path": "research/phase6/code/value_search.py",
+      "size": 7403,
+      "sha256": "8e0ef0469b2d92064a8cd559a91d01d93fdb7562bbf681dbf21174db1a924ebe"
+    },
+    {
+      "path": "research/phase6/figures/decision_margins.png",
+      "size": 109359,
+      "sha256": "9e708efd877bcc497a1d36057f2b5861fd25e1d554ca32de3144466b4483dd41"
+    },
+    {
+      "path": "research/phase6/figures/decision_metric_reversal.png",
+      "size": 74321,
+      "sha256": "0837a06bd6dc178647994291fc2504ce9747462f522826942aa8f51e5852826c"
+    },
+    {
+      "path": "research/phase6/figures/group_ablations.png",
+      "size": 56912,
+      "sha256": "1c3b402fb549cbd41de6ad53362448767b6dffa5b580d1450445469105ac9ad8"
+    },
+    {
+      "path": "research/phase6/figures/offline_models.png",
+      "size": 67498,
+      "sha256": "35e64957f6fd3049d3de12bb81d701d3fe88e6f835090a9204f889bded18c5bb"
+    },
+    {
+      "path": "research/phase6/figures/online_dev.png",
+      "size": 57589,
+      "sha256": "17748f2be34c668b9ba460003ed45c6eedd3a1406d4fa23e1b9a7a3bb636233d"
+    },
+    {
+      "path": "research/phase6/figures/online_holdout.png",
+      "size": 50016,
+      "sha256": "ba429ddede6172d5d0418e0265886a555a82310e19ef8421d5fdee2e924ac336"
+    },
+    {
+      "path": "research/phase6/figures/per_agent_auc.png",
+      "size": 49634,
+      "sha256": "12dc212b42e7c9973324df43b086d64eb1249678f6f14140d0fe84cafce853dd"
+    },
+    {
+      "path": "research/phase6/models/distilled_core_theory_linear.npz",
+      "size": 65691,
+      "sha256": "f1ecdd8a3c0830115fc24da9b4baf06af541d51c54a70825a81345cd5f4eed96"
+    },
+    {
+      "path": "research/phase6/models/distilled_linear.npz",
+      "size": 63893,
+      "sha256": "cbae5696566ce49f090d865a666545bcda04c108ebfb5b4752a9bcdeaab64fdb"
+    },
+    {
+      "path": "research/phase6/models/distilled_material_counts_linear.npz",
+      "size": 66276,
+      "sha256": "a4bb677daaf80cea33fcac176659fa78a4667c36a730937b8ba97f497082a2d4"
+    },
+    {
+      "path": "research/phase6/models/distilled_mlp.pt",
+      "size": 1715268,
+      "sha256": "da01f90e34fb8d5a04d4131da8dd4dc60f3c0b8ec1886c3276459729f7a80ad0"
+    },
+    {
+      "path": "research/phase6/models/distilled_theory_only_linear.npz",
+      "size": 68508,
+      "sha256": "9f9262eae985050b27a3dc210b4f6b6b5c9645ff6d422c340caf7777850c8afe"
+    },
+    {
+      "path": "research/phase6/models/distilled_ultra_theory_linear.npz",
+      "size": 64919,
+      "sha256": "4ba61cab397814e753e9696d135e7e919d17a7684d26edb4593286fcc0d78f56"
+    },
+    {
+      "path": "research/phase6/models/offline_metrics.json",
+      "size": 12469,
+      "sha256": "0031cd4d9a5a11cb5da89c465578df029fddb5291ec7d5f54cb57f9ab80a425a"
+    },
+    {
+      "path": "research/phase6/models/theory_models_metrics.json",
+      "size": 9978,
+      "sha256": "cbb814d47a8b702abafdad7770001fece255e10f3c6db8edab553e9fb65d206b"
+    },
+    {
+      "path": "research/phase6/plot_decision_metrics.py",
+      "size": 2164,
+      "sha256": "87a48ccb35066cafe7f4d367bd35ff037314e482abc663c659aea41d4211adc1"
+    },
+    {
+      "path": "research/phase6/plot_decision_reversal.py",
+      "size": 1738,
+      "sha256": "27bb42a0d5d21feebd9ee2e51408662dae9be9fafb75eae4fb12295fe2bf9fe6"
+    },
+    {
+      "path": "research/phase6/plot_phase6.py",
+      "size": 7371,
+      "sha256": "cd7266d20fec3956cb76ef6faecb6160ec761e1455640d1ce2f1c81b8ea52d8a"
+    },
+    {
+      "path": "research/phase6/results/dev10_distilled_mlp.jsonl",
+      "size": 57971,
+      "sha256": "1cc0aa657d471ecb500e835cb6584faa0c24da9c62884c5795c16c05f532152d"
+    },
+    {
+      "path": "research/phase6/results/dev10_distilled_theory.jsonl",
+      "size": 57555,
+      "sha256": "c03186b850aab38011900e8e6e67580bc6dfd4c3042d41d3c1270308c89d5be4"
+    },
+    {
+      "path": "research/phase6/results/holdout_distilled_theory.jsonl",
+      "size": 166740,
+      "sha256": "ed671495235741fbbb97e4fad80aa751aced6c97dc023e84ee37f0f0b93c6e07"
+    },
+    {
+      "path": "research/phase6/results/q_dataset_dev.jsonl",
+      "size": 7359365,
+      "sha256": "82377870656c7507d68f4d2871dfcc04921a1e032fa0cea7ae717d81f9300410"
+    },
+    {
+      "path": "research/phase6/results/q_dataset_games.json",
+      "size": 2087,
+      "sha256": "68ddda975ae4653a02d85eb6e685232925e0f274df5c5350301a32b1bc9e4c77"
+    },
+    {
+      "path": "research/phase6/scenarios/dev10.json",
+      "size": 1893,
+      "sha256": "5f39ab523b06734c8f90d5ca8b70253115c60c6b5922133e8f28f5b00512b286"
+    },
+    {
+      "path": "research/phase6/scenarios/holdout30.json",
+      "size": 5233,
+      "sha256": "37739259d429a563f17dad2a243d52199380417e790c6367b5ea614d10c3d0ec"
+    },
+    {
+      "path": "research/phase7/CHECKSUMS.txt",
+      "size": 4410,
+      "sha256": "462aff8e0f0df7d2c8f3872cbcff50d271b426a9a8111a2e01e105e380c791c8"
+    },
+    {
+      "path": "research/phase7/MANIFEST.json",
+      "size": 7578,
+      "sha256": "a9e2a1f91fbab3adb2973ad0aa7cc6bf22fef1503865ef7aed6d60a2c72d5605"
+    },
+    {
+      "path": "research/phase7/README.md",
+      "size": 2839,
+      "sha256": "1f2be3c2d6fc66871a163fa416ef8a5c97130576280f06b09d251ba2f240440c"
+    },
+    {
+      "path": "research/phase7/REPORT.md",
+      "size": 16418,
+      "sha256": "68301fc5d47d2565954d5cf6c05aa0aa54aa31905ccd39667bf8a2679d83d592"
+    },
+    {
+      "path": "research/phase7/SUMMARY_FOR_FEISHU.md",
+      "size": 4615,
+      "sha256": "16c07dff82a44bc6ccb6eeeeb34d7907aa90eb4a6e7b5f8097bd7ce1091cc7d7"
+    },
+    {
+      "path": "research/phase7/analysis/losses.log",
+      "size": 6733,
+      "sha256": "4344c2505a66462323cb4cbd827935b07569c03fc445ed736cdf0f0e06697708"
+    },
+    {
+      "path": "research/phase7/analysis/losses_ranking_loss_table.md",
+      "size": 8787,
+      "sha256": "27bc9a806a01853d3f18ce13bd743eb289b0ccd2db6694fd20926f4c01a61944"
+    },
+    {
+      "path": "research/phase7/analysis/losses_ranking_per_game.json",
+      "size": 75480,
+      "sha256": "80dd8779ea71d253951988e4c0cd454e3c8050a14a08c0e2ec8bb242293ce27c"
+    },
+    {
+      "path": "research/phase7/analysis/losses_ranking_summary.json",
+      "size": 19740,
+      "sha256": "d59786c0f1f9573fde9f23e8a8ff68d42e23ced251cd2b685ebef00605930130"
+    },
+    {
+      "path": "research/phase7/analysis/losses_theory_loss_table.md",
+      "size": 7609,
+      "sha256": "a82e9f13ffc2134dda0e20183caa36e81c2ce033079fddb84c10de0cec68c928"
+    },
+    {
+      "path": "research/phase7/analysis/losses_theory_per_game.json",
+      "size": 75052,
+      "sha256": "2b7523ef2ad55a554165f08efeac2676667b0671f058d2194f870f2f5e70920d"
+    },
+    {
+      "path": "research/phase7/analysis/losses_theory_summary.json",
+      "size": 19286,
+      "sha256": "e1e68d37a1e616191bf8d4c01dd05734fcfa37f3aa2b1fbf4c2a873ba7d9fd9a"
+    },
+    {
+      "path": "research/phase7/analysis/online_ranking.log",
+      "size": 3953,
+      "sha256": "186ab71e814ce5a0bafa0b463247453fc60603af36a88244f5704b01f66c43a3"
+    },
+    {
+      "path": "research/phase7/analysis/online_ranking_pairwise_all.json",
+      "size": 3952,
+      "sha256": "8f191f7c4eb87226314285ec81eac9f2d3a65bdf99eb000012cb321222573127"
+    },
+    {
+      "path": "research/phase7/analysis/ranking_cv.json",
+      "size": 19458,
+      "sha256": "cb290743d50d006b10681642b111450428e92c5618c5c2825252ac036176b55a"
+    },
+    {
+      "path": "research/phase7/analysis/ranking_cv.log",
+      "size": 2201,
+      "sha256": "39ad755605aef1ebde8e309c74ce24a32f736dbe26b909f49b1f8a9e33af0bfd"
+    },
+    {
+      "path": "research/phase7/analysis/ranking_cv_paired.json",
+      "size": 9086,
+      "sha256": "d209339b3cb41d12bbd96b9bedb58d558236efee0052f153f688ac4fd8e58b80"
+    },
+    {
+      "path": "research/phase7/analysis/ranking_cv_preds.npz",
+      "size": 1984419,
+      "sha256": "08ccc47ceccf7f580b983593035fe0ed2093795ea54b4d6af69a9a18bdc5f127"
+    },
+    {
+      "path": "research/phase7/analysis/ranking_final.log",
+      "size": 643,
+      "sha256": "3cef624fe3967381027830b03f4a380b0dbfd406034919490bae29860d81a25d"
+    },
+    {
+      "path": "research/phase7/analysis/ranking_final_models.json",
+      "size": 960,
+      "sha256": "286aa15cfff8555c064367b95481f94affe5f83dc18d1afc952d4288151ae2de"
+    },
+    {
+      "path": "research/phase7/analysis/ranking_theory_init.log",
+      "size": 723,
+      "sha256": "456dad4adf561bee700a130f07ac72a6b056da13326fd87a6c46173c4239d9e3"
+    },
+    {
+      "path": "research/phase7/analysis/ranking_theory_init_cv.json",
+      "size": 3254,
+      "sha256": "ed447f936727d170dcd94698c16e9d9846e475ba74c9670d01ea132f716fe225"
+    },
+    {
+      "path": "research/phase7/analysis/ranking_theory_init_preds.npz",
+      "size": 361176,
+      "sha256": "1375fa1c974a425d5dc2b353d1caac38a9b8278e02d476f5af4d73f7e0f7bf60"
+    },
+    {
+      "path": "research/phase7/analyze_cv_paired.py",
+      "size": 4776,
+      "sha256": "adc9f1a672962f443bff35aaffbc69dc88a18239b19232b6a7227a86481fce43"
+    },
+    {
+      "path": "research/phase7/analyze_losses.py",
+      "size": 11845,
+      "sha256": "1a734b270ed11aba4f3e9a10af1d2deda1d645b57b2da6a5b309c02b95876c42"
+    },
+    {
+      "path": "research/phase7/analyze_online.py",
+      "size": 2196,
+      "sha256": "d787208d3d152c2a52d1674bb8b8ba945d1b64d2024c8c7c310ea8c99232859a"
+    },
+    {
+      "path": "research/phase7/code/analyze_cv_paired.py",
+      "size": 4776,
+      "sha256": "adc9f1a672962f443bff35aaffbc69dc88a18239b19232b6a7227a86481fce43"
+    },
+    {
+      "path": "research/phase7/code/analyze_online.py",
+      "size": 2196,
+      "sha256": "d787208d3d152c2a52d1674bb8b8ba945d1b64d2024c8c7c310ea8c99232859a"
+    },
+    {
+      "path": "research/phase7/code/diagnostic_value.py",
+      "size": 3772,
+      "sha256": "97e9ee42b116e368e552ec7414ae08eb979d7f7ffb74052d94f8c8393d811584"
+    },
+    {
+      "path": "research/phase7/code/plot_ranking_cv.py",
+      "size": 1428,
+      "sha256": "afea017461cf0ef98f20126be4f3b264b73a4894bf0e32af6e03b099d5723e0a"
+    },
+    {
+      "path": "research/phase7/code/q_features_probe.py",
+      "size": 6046,
+      "sha256": "ca77f518f524ba933f9c15b9d9819b14fe0f891eb58cc0813dc8fa2e34c35a66"
+    },
+    {
+      "path": "research/phase7/code/train_ranking_models.py",
+      "size": 13857,
+      "sha256": "ae092b1ce46804be2e8644e7de1c5ee3902dc6f3d31044ab9357005f5dc2be34"
+    },
+    {
+      "path": "research/phase7/code/train_theory_init_ranker.py",
+      "size": 5782,
+      "sha256": "d123204ed6adba018711d114b4e0352a72142106f3b1fe76c037fe24522f6969"
+    },
+    {
+      "path": "research/phase7/figures/ranking_cv_models.png",
+      "size": 69966,
+      "sha256": "37a3abd4a3b2f0ef01cfb01d785011372bc4adafc0de339aa52c3724dcbe0fde"
+    },
+    {
+      "path": "research/phase7/models/ranking_listnet_linear.npz",
+      "size": 14114,
+      "sha256": "903792814d766531c59c237922670243e511b732a1cef36b150ece8fdd2d8c20"
+    },
+    {
+      "path": "research/phase7/models/ranking_mse_q_linear.npz",
+      "size": 14190,
+      "sha256": "7d28f514103c03de4abc71434c19dbf10d4da2829c2cc37621960f0659d7def3"
+    },
+    {
+      "path": "research/phase7/models/ranking_pairwise_all_linear.npz",
+      "size": 14130,
+      "sha256": "e2663356b34744920b5d2055820c5db2053fb4ecba3fa421af46bcde16f915c2"
+    },
+    {
+      "path": "research/phase7/models/ranking_pairwise_all_theory_init_linear.npz",
+      "size": 13388,
+      "sha256": "dd128dfa46df0767f760aba175c5dec4bd16f2d9ce0e8c0349dffc0cd6f89360"
+    },
+    {
+      "path": "research/phase7/models/ranking_pairwise_margin_linear.npz",
+      "size": 14131,
+      "sha256": "e0503f0e724f2b0ad9c3b27cd012c2c94a6b46e12d95806a9c338f6b3098b1ee"
+    },
+    {
+      "path": "research/phase7/models/ranking_pairwise_top_linear.npz",
+      "size": 14132,
+      "sha256": "f3dc9003c6ffb554b31aa91a01b811f77ad0418c7152b2de98db2f5a8bd6728c"
+    },
+    {
+      "path": "research/phase7/models/ranking_top1_linear.npz",
+      "size": 14107,
+      "sha256": "8c2f3c35fa554fd6c2bb8bd75d346e3d0c7201af58ce42161a9e7e74d963bb87"
+    },
+    {
+      "path": "research/phase7/plot_ranking_cv.py",
+      "size": 1428,
+      "sha256": "afea017461cf0ef98f20126be4f3b264b73a4894bf0e32af6e03b099d5723e0a"
+    },
+    {
+      "path": "research/phase7/results/holdout_ranked_pairwise_all.jsonl",
+      "size": 219060,
+      "sha256": "0079d3d278e88481c4ae24e75f1fac7547570521a16d3a23fe16007973f6df1b"
+    },
+    {
+      "path": "research/phase7/results/q_features_dev.npz",
+      "size": 931437,
+      "sha256": "90412d8726a0c5663f51f0688b6f08ca2b67e9ca823a377038dcfbd3a2067aaf"
+    },
+    {
+      "path": "research/phase7/results/q_features_dev_meta.json",
+      "size": 1428159,
+      "sha256": "ad28d2f190809966dc0dc8a2cd771e697c4e9301c22ac0b5429ddc9068221185"
+    },
+    {
+      "path": "research/phase7/train_ranking_models.py",
+      "size": 13857,
+      "sha256": "ae092b1ce46804be2e8644e7de1c5ee3902dc6f3d31044ab9357005f5dc2be34"
+    },
+    {
+      "path": "research/phase7/train_theory_init_ranker.py",
+      "size": 5782,
+      "sha256": "d123204ed6adba018711d114b4e0352a72142106f3b1fe76c037fe24522f6969"
+    },
+    {
+      "path": "research/phase8/CHECKSUMS.txt",
+      "size": 4033,
+      "sha256": "8d93495b866706329a209f37c3093a97d013895affff485cd1b7afd8c3a05311"
+    },
+    {
+      "path": "research/phase8/LOSS_ANALYSIS.md",
+      "size": 15885,
+      "sha256": "96f5667bb194543af303d0c746b90fadaa6fa8a5c1e70b2c1c6dd42e20371dd1"
+    },
+    {
+      "path": "research/phase8/MANIFEST.json",
+      "size": 6945,
+      "sha256": "54da87d122bdbf62117aa7e8ed544805cfcec7f2cf4c847c94e7f190f831087c"
+    },
+    {
+      "path": "research/phase8/README.md",
+      "size": 2530,
+      "sha256": "9e76876549cd6889c49af8bfbbac838c4bb57faea0f6a831a1602df4fbb91feb"
+    },
+    {
+      "path": "research/phase8/REPORT.md",
+      "size": 9601,
+      "sha256": "f22ea5d61ce3859b6a4be1dcefe49eab839dccda2a31aa66947d4a0f6fc9f814"
+    },
+    {
+      "path": "research/phase8/SUMMARY_FOR_FEISHU.md",
+      "size": 3097,
+      "sha256": "e117ff6b1f80ccdc9e2ec5c2c3a945b7c63f457a3181f81eaa10bfe2a12b5b70"
+    },
+    {
+      "path": "research/phase8/analysis/loss_timeline.json",
+      "size": 6757,
+      "sha256": "7a10ea6e6a802b5458390ecd0fec2eae47feaa4008c3b439528cdacb53321272"
+    },
+    {
+      "path": "research/phase8/analysis/losses_ranking_loss_table.md",
+      "size": 8787,
+      "sha256": "27bc9a806a01853d3f18ce13bd743eb289b0ccd2db6694fd20926f4c01a61944"
+    },
+    {
+      "path": "research/phase8/analysis/losses_ranking_per_game.json",
+      "size": 75480,
+      "sha256": "80dd8779ea71d253951988e4c0cd454e3c8050a14a08c0e2ec8bb242293ce27c"
+    },
+    {
+      "path": "research/phase8/analysis/losses_ranking_summary.json",
+      "size": 19740,
+      "sha256": "d59786c0f1f9573fde9f23e8a8ff68d42e23ced251cd2b685ebef00605930130"
+    },
+    {
+      "path": "research/phase8/analysis/losses_theory_loss_table.md",
+      "size": 7609,
+      "sha256": "a82e9f13ffc2134dda0e20183caa36e81c2ce033079fddb84c10de0cec68c928"
+    },
+    {
+      "path": "research/phase8/analysis/losses_theory_per_game.json",
+      "size": 75052,
+      "sha256": "2b7523ef2ad55a554165f08efeac2676667b0671f058d2194f870f2f5e70920d"
+    },
+    {
+      "path": "research/phase8/analysis/losses_theory_summary.json",
+      "size": 19286,
+      "sha256": "e1e68d37a1e616191bf8d4c01dd05734fcfa37f3aa2b1fbf4c2a873ba7d9fd9a"
+    },
+    {
+      "path": "research/phase8/analysis/official_cv_paired.json",
+      "size": 3707,
+      "sha256": "72778f0ab5f211c2b98fa54fb26fa0f13c424f3b9d34faa3b1413778e59ebf15"
+    },
+    {
+      "path": "research/phase8/analysis/ranking_official.log",
+      "size": 2222,
+      "sha256": "d366e2b261c8069128db2cfde079d00fa6b375f8357e461f64b56a2dbd2bdd79"
+    },
+    {
+      "path": "research/phase8/analysis/ranking_official_cv.json",
+      "size": 11451,
+      "sha256": "f76d6084b4d98f7889d85a060665449682d7ccb4136ad165c231389f7a3052d1"
+    },
+    {
+      "path": "research/phase8/analysis/ranking_official_cv_preds.npz",
+      "size": 1713568,
+      "sha256": "387cfa3d2f58eee59c578d31fc45b9cb67053b92bdf5184cfeed04fd4d0fe12a"
+    },
+    {
+      "path": "research/phase8/analysis/ranking_official_final_models.json",
+      "size": 519,
+      "sha256": "a360b1ff660114297a44e20415acfe7a3804941e3ae3a7bae14676b5e246167d"
+    },
+    {
+      "path": "research/phase8/analyze_cv_paired_official.py",
+      "size": 2334,
+      "sha256": "1deac248bd91e9e7ee220132db3137e9233bb1883d253d06a64d63cedcf5f775"
+    },
+    {
+      "path": "research/phase8/analyze_online_official.py",
+      "size": 2200,
+      "sha256": "8363dbe6dc62522b5779b7962fec18948cb0524ecaf98758e538f49712dbbcc5"
+    },
+    {
+      "path": "research/phase8/code/analyze_cv_paired_official.py",
+      "size": 2334,
+      "sha256": "1deac248bd91e9e7ee220132db3137e9233bb1883d253d06a64d63cedcf5f775"
+    },
+    {
+      "path": "research/phase8/code/analyze_losses.py",
+      "size": 11845,
+      "sha256": "1a734b270ed11aba4f3e9a10af1d2deda1d645b57b2da6a5b309c02b95876c42"
+    },
+    {
+      "path": "research/phase8/code/analyze_online_official.py",
+      "size": 2200,
+      "sha256": "8363dbe6dc62522b5779b7962fec18948cb0524ecaf98758e538f49712dbbcc5"
+    },
+    {
+      "path": "research/phase8/code/diagnostic_value.py",
+      "size": 4098,
+      "sha256": "f55e7e7451426f72ccbe3d58fdf69efc9c3b0982fee5cf063a747a6f291ec333"
+    },
+    {
+      "path": "research/phase8/code/distilled_value.py",
+      "size": 5584,
+      "sha256": "9a62b21f4228cc6753c82d9df830253afb2afbd3629cb733d783dda87f16bed8"
+    },
+    {
+      "path": "research/phase8/code/loss_timeline.py",
+      "size": 4366,
+      "sha256": "0c78e74e76449a1c1a791037d34cb0ed51263a4947e19fa28d3917ba301689d2"
+    },
+    {
+      "path": "research/phase8/code/plot_official_cv.py",
+      "size": 1351,
+      "sha256": "1d9160e71f56716ae02bbe550f32581c20e71ecba78f4cb0339ac26819e55486"
+    },
+    {
+      "path": "research/phase8/code/q_features_official_probe.py",
+      "size": 6225,
+      "sha256": "fde67ef877d6130f34a2cf4b96e9948fd97dec47ebe8c85b378ff6686ad6a357"
+    },
+    {
+      "path": "research/phase8/code/train_ranking_official.py",
+      "size": 14169,
+      "sha256": "6cbd57bc460a8fb05e71b0cfcf2038267853477aeedcc2d71bf24cb4d365963e"
+    },
+    {
+      "path": "research/phase8/code/value_features.py",
+      "size": 26851,
+      "sha256": "ba5bf9801fe79419c736008566ac6c2a9b3179123193d9e11f48144dce48a335"
+    },
+    {
+      "path": "research/phase8/code/value_trajectory.py",
+      "size": 6832,
+      "sha256": "f1346a06c01ca8ca381e2c433c4c6f1375c3abf13e2c959f35fda475eab2fca9"
+    },
+    {
+      "path": "research/phase8/figures/loss_timeline.png",
+      "size": 102270,
+      "sha256": "a753fff94fb3679bc020a2d30b4c8ffd981fb226ed5865750ea87ae2a9c0c036"
+    },
+    {
+      "path": "research/phase8/figures/official_cv.png",
+      "size": 62201,
+      "sha256": "9dbbaffdcf6568f73469d4ec10b8b1bac261ac99a0646c7349a57aeef0668ba9"
+    },
+    {
+      "path": "research/phase8/loss_timeline.py",
+      "size": 4366,
+      "sha256": "0c78e74e76449a1c1a791037d34cb0ed51263a4947e19fa28d3917ba301689d2"
+    },
+    {
+      "path": "research/phase8/models/ranking_mse_q_official_linear.npz",
+      "size": 26558,
+      "sha256": "a2048baed41a5127888dc4a8456ed4b2a879b2ddd61c69897f7e35ed0fe9ee35"
+    },
+    {
+      "path": "research/phase8/models/ranking_pairwise_all_official_linear.npz",
+      "size": 26330,
+      "sha256": "5265bbc367d0e7adfd22cf8f181ac07d3b4a0b7f3d61d71af534c8b26070f637"
+    },
+    {
+      "path": "research/phase8/models/ranking_pairwise_margin_official_linear.npz",
+      "size": 26333,
+      "sha256": "6d1bc26374ac31201b553cdec8d2f006baf29cd892228bca535d588c6a292a13"
+    },
+    {
+      "path": "research/phase8/plot_official_cv.py",
+      "size": 1351,
+      "sha256": "1d9160e71f56716ae02bbe550f32581c20e71ecba78f4cb0339ac26819e55486"
+    },
+    {
+      "path": "research/phase8/results/q_features_official_dev.npz",
+      "size": 2051654,
+      "sha256": "bda737692a1efdf8c3790cef408ea50ff5ea304de3ca6054c045ed83b2c7e09a"
+    },
+    {
+      "path": "research/phase8/results/q_features_official_dev_meta.json",
+      "size": 1447493,
+      "sha256": "df3847f339650ba0db4b405aa6f3fc2b21163094f3e49be7b7f5b9dc272f98a5"
+    },
+    {
+      "path": "research/phase8/results/traj_holdout_ranked.jsonl",
+      "size": 9376561,
+      "sha256": "6ff5d775db714f53bc0875106d1c7dac7fc4f229368b6552d1907cd40656c5dd"
+    },
+    {
+      "path": "research/phase8/results/traj_holdout_theory.jsonl",
+      "size": 6727206,
+      "sha256": "51d2b40d526789528335de6f733bc73f879d9cf4b98ff45f167bb89e4ee78a12"
+    },
+    {
+      "path": "research/phase8/train_ranking_official.py",
+      "size": 14169,
+      "sha256": "6cbd57bc460a8fb05e71b0cfcf2038267853477aeedcc2d71bf24cb4d365963e"
+    },
+    {
+      "path": "research/phase9/CHECKSUMS.txt",
+      "size": 2826,
+      "sha256": "210699d4c81d1faf8f8e3e2eb84cbf0772e15881700d77867da02e0602d21a39"
+    },
+    {
+      "path": "research/phase9/MANIFEST.json",
+      "size": 4939,
+      "sha256": "88d841cb3b56311c3b1a30cc5f33523f3e44458526874d2fc6a443d69f120781"
+    },
+    {
+      "path": "research/phase9/README.md",
+      "size": 2179,
+      "sha256": "769c18bf45a1a15f3a9cdff3b5481982fba70c129e646a5c7752e5fe97df7c12"
+    },
+    {
+      "path": "research/phase9/REPORT.md",
+      "size": 9134,
+      "sha256": "9283c94c23c3379845ec90ce71aa4154834982074dfe53efbc61c69caa9eab83"
+    },
+    {
+      "path": "research/phase9/SUMMARY_FOR_FEISHU.md",
+      "size": 3055,
+      "sha256": "129a9a49507071334d5907f2a9c805dc8b96fd962593fe67adf1e72d186361ab"
+    },
+    {
+      "path": "research/phase9/analysis/online_onpolicy.log",
+      "size": 4869,
+      "sha256": "b260f9adbc64c87b7746e5f685704173432076915ebad23940ca720a79490efe"
+    },
+    {
+      "path": "research/phase9/analysis/online_onpolicy_finetune.json",
+      "size": 4868,
+      "sha256": "98ed871fc1794b782d6f4a2812e34af2f9215a4786f497f031e8183c42cd6486"
+    },
+    {
+      "path": "research/phase9/analysis/onpolicy_cv.json",
+      "size": 2182,
+      "sha256": "45ad2d1946ee101454b306268119ce25f250c2f6c2684114a0c7939a35997082"
+    },
+    {
+      "path": "research/phase9/analysis/onpolicy_diagnostic.json",
+      "size": 5266,
+      "sha256": "5a94e252be3630002dcbbf9213bcc7c1603055fbf200177e33791c52a446ae88"
+    },
+    {
+      "path": "research/phase9/analysis/onpolicy_diagnostic.log",
+      "size": 5267,
+      "sha256": "c14cf6aed4b7725533ecf4a5f262b1040ba4721e5b73ec340885175f7c9042e9"
+    },
+    {
+      "path": "research/phase9/analysis/onpolicy_finetune.log",
+      "size": 3001,
+      "sha256": "38a0135833ae235cca1d3ab3153f14e8eca185ebe30d94637ac1ca1e10b9a05d"
+    },
+    {
+      "path": "research/phase9/analysis/onpolicy_theory_init.log",
+      "size": 2033,
+      "sha256": "0523fba4c4038728614e34a5f3edfe153b9d475b997e3dfbe721643c3bfe47af"
+    },
+    {
+      "path": "research/phase9/analysis/onpolicy_theory_init_cv.json",
+      "size": 1712,
+      "sha256": "32d8ddb74575577a003cf425929f6c1aafacc43e3ebc0f39c5cdbbd74d93a692"
+    },
+    {
+      "path": "research/phase9/analyze_online_onpolicy.py",
+      "size": 2187,
+      "sha256": "12b4af86625ddf9ec00407e9770463e796d7888c7edea83a00f0c87428fc8b6d"
+    },
+    {
+      "path": "research/phase9/analyze_onpolicy.py",
+      "size": 4232,
+      "sha256": "6c07fef04cbaa0d075557e7b22c07bea195484cfaf7b17ac76bcc256f23c4109"
+    },
+    {
+      "path": "research/phase9/code/analyze_online_onpolicy.py",
+      "size": 2187,
+      "sha256": "12b4af86625ddf9ec00407e9770463e796d7888c7edea83a00f0c87428fc8b6d"
+    },
+    {
+      "path": "research/phase9/code/analyze_onpolicy.py",
+      "size": 4232,
+      "sha256": "6c07fef04cbaa0d075557e7b22c07bea195484cfaf7b17ac76bcc256f23c4109"
+    },
+    {
+      "path": "research/phase9/code/diagnostic_distilled.py",
+      "size": 4036,
+      "sha256": "ff8ff5a3c3333fe8781889f44d17e8fa3013d3072cdc740033dcc3f6fdd5215d"
+    },
+    {
+      "path": "research/phase9/code/plot_onpolicy.py",
+      "size": 1556,
+      "sha256": "4dbde853d8c853642b446346697706caf56ad86b51b50d5a81c21e6aff64ceae"
+    },
+    {
+      "path": "research/phase9/code/q_onpolicy_probe.py",
+      "size": 6320,
+      "sha256": "38de55fdcb0aa0d5c92e49bfbb774badb521e2a3a40cf2d6b5a361a7f797f171"
+    },
+    {
+      "path": "research/phase9/code/train_onpolicy_finetune.py",
+      "size": 7765,
+      "sha256": "87d6f7d277b3ee61f337db783720272c3ac303e5803662e67d52c8632e1e4138"
+    },
+    {
+      "path": "research/phase9/code/train_theory_init_onpolicy.py",
+      "size": 2896,
+      "sha256": "940e955bee9334440dbb8e6d2622473b7c74647001c3d1c129f6f5d7fc07ff27"
+    },
+    {
+      "path": "research/phase9/figures/onpolicy_models.png",
+      "size": 71131,
+      "sha256": "dad18a6ba5e7e57de3f3c6107ba19ff5d44235eda42a47637e95fb572078655c"
+    },
+    {
+      "path": "research/phase9/models/ranking_onpolicy_finetune_linear.npz",
+      "size": 14138,
+      "sha256": "125f8c00593be49f7dbdceca0b9ee52bfd17d47bee52d9d86aa774d561e78fc4"
+    },
+    {
+      "path": "research/phase9/models/ranking_onpolicy_theory_init_linear.npz",
+      "size": 13391,
+      "sha256": "7e5de30266b4ea04be390dfd0e47564f7b3e147757c631923c5cda0d58a925c4"
+    },
+    {
+      "path": "research/phase9/plot_onpolicy.py",
+      "size": 1556,
+      "sha256": "4dbde853d8c853642b446346697706caf56ad86b51b50d5a81c21e6aff64ceae"
+    },
+    {
+      "path": "research/phase9/results/holdout_ranking_onpolicy_finetune.jsonl",
+      "size": 153007,
+      "sha256": "ab998e436023913d913982f5299803772a3d529e0b2c60f8af3bad4683980a1e"
+    },
+    {
+      "path": "research/phase9/results/q_onpolicy_dev.npz",
+      "size": 1705185,
+      "sha256": "dba68574ba6198597df0dfd93cf7a6a0a17886d01f8a7348eefb7213947b593d"
+    },
+    {
+      "path": "research/phase9/results/q_onpolicy_dev_meta.json",
+      "size": 2293721,
+      "sha256": "44bfc3262c006f73c6b1bb4532db34faea57c72e1ed8b63754fc47969f8b8ccb"
+    },
+    {
+      "path": "research/phase9/train_onpolicy_finetune.py",
+      "size": 7765,
+      "sha256": "87d6f7d277b3ee61f337db783720272c3ac303e5803662e67d52c8632e1e4138"
+    },
+    {
+      "path": "research/phase9/train_theory_init_onpolicy.py",
+      "size": 2896,
+      "sha256": "940e955bee9334440dbb8e6d2622473b7c74647001c3d1c129f6f5d7fc07ff27"
     },
     {
       "path": "research/report.md",
@@ -2201,10 +3256,46 @@
       "sha256": "4144a3e30ae610dd5ba5670c0cfcda59464d4d6d83c357c542b41e0598d700b1"
     }
   ],
+  "snapshot": {
+    "main_events": 5148,
+    "main_first_event_time": "2026-12-23T07:04:57.194Z",
+    "main_last_event_time": "2026-12-23T11:41:50.860Z",
+    "subagent_sessions": 8,
+    "subagent_events": 12622,
+    "turns": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  "main_session_id": "session-b2aeab7a-67f0-454c-badb-8143a3562ee3",
+  "original_archive": {
+    "path": "ataraxos_research_session_2026-12-23.zip",
+    "schema": "ataraxos-research-session-archive-v1",
+    "file_count": 436,
+    "note": "Frozen 2026-12-23 archive; preserved inside the repo but excluded from this manifest/checksum set."
+  },
+  "phase5_9": {
+    "added": "2026-12-24",
+    "synthesis": "research/PHASE5_9_SYNTHESIS.md",
+    "phase_dirs": [
+      "research/phase5",
+      "research/phase6",
+      "research/phase7",
+      "research/phase8",
+      "research/phase9"
+    ],
+    "phase_files": 213,
+    "raw_session_events_added": false,
+    "note": "Phase 5-9 are research reports/code/data/model artifacts; original raw session events cover Phase 1-4 only."
+  },
   "notes": [
-    "research/ is the curated research deliverable (from deliverables.zip) plus full phase2/analysis/decision_events.jsonl.",
-    "session/ raw JSONL includes model reasoning and tool payloads; credential values redacted per session/redaction_report.json.",
-    "No Ataraxos repo / research source dumps included (too large); reports reference them."
-  ],
-  "main_session_id": "session-b2aeab7a-67f0-454c-badb-8143a3562ee3"
+    "Current repository includes Phase 1-4 archive and Phase 5-9 research deliverables.",
+    "research/ + session/ + README.md are covered by files[]; MANIFEST.json, SHA256SUMS.txt, .gitattributes, .git and the frozen archive zip are excluded.",
+    "Phase 5-9 teacher labels use the public Ataraxos value head (model access); deployed programs do not load the value head.",
+    "Phase 5-9 main holdouts are 30 pairs/60 games; several key differences are not statistically significant."
+  ]
 }
